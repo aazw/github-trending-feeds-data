@@ -5,15 +5,15 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/c/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-05T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:FRRouting:frr:1796342400</ns0:id>
+    <ns0:id>urn:github:FRRouting:frr:1796428800</ns0:id>
     <ns0:title>FRRouting/frr</ns0:title>
     <ns0:link href="https://github.com/FRRouting/frr"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/FRRouting/frr"&gt;https://github.com/FRRouting/frr&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
@@ -22,10 +22,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Gamer92000:echo-dot-assist:1796342400</ns0:id>
+    <ns0:id>urn:github:Gamer92000:echo-dot-assist:1796428800</ns0:id>
     <ns0:title>Gamer92000/echo-dot-assist</ns0:title>
     <ns0:link href="https://github.com/Gamer92000/echo-dot-assist"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Gamer92000/echo-dot-assist"&gt;https://github.com/Gamer92000/echo-dot-assist&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
@@ -34,22 +34,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:InterceptSuite:ProxyBridge:1796342400</ns0:id>
-    <ns0:title>InterceptSuite/ProxyBridge</ns0:title>
-    <ns0:link href="https://github.com/InterceptSuite/ProxyBridge"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/InterceptSuite/ProxyBridge"&gt;https://github.com/InterceptSuite/ProxyBridge&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Proxy Client to force proxy to any Windows, MacOS, Linux, Android &amp; iOS Application TCP and UDP traffic&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:JustVugg:colibri:1796342400</ns0:id>
+    <ns0:id>urn:github:JustVugg:colibri:1796428800</ns0:id>
     <ns0:title>JustVugg/colibri</ns0:title>
     <ns0:link href="https://github.com/JustVugg/colibri"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/JustVugg/colibri"&gt;https://github.com/JustVugg/colibri&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
@@ -58,58 +46,118 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:apache:nuttx:1796342400</ns0:id>
-    <ns0:title>apache/nuttx</ns0:title>
-    <ns0:link href="https://github.com/apache/nuttx"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:id>urn:github:Mbed-TLS:mbedtls:1796428800</ns0:id>
+    <ns0:title>Mbed-TLS/mbedtls</ns0:title>
+    <ns0:link href="https://github.com/Mbed-TLS/mbedtls"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/apache/nuttx"&gt;https://github.com/apache/nuttx&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Mbed-TLS/mbedtls"&gt;https://github.com/Mbed-TLS/mbedtls&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Apache NuttX is a mature, real-time embedded operating system (RTOS)&lt;/div&gt;
+&lt;div&gt;An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:containers:bubblewrap:1796342400</ns0:id>
-    <ns0:title>containers/bubblewrap</ns0:title>
-    <ns0:link href="https://github.com/containers/bubblewrap"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:id>urn:github:OISF:suricata:1796428800</ns0:id>
+    <ns0:title>OISF/suricata</ns0:title>
+    <ns0:link href="https://github.com/OISF/suricata"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/containers/bubblewrap"&gt;https://github.com/containers/bubblewrap&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/OISF/suricata"&gt;https://github.com/OISF/suricata&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Low-level unprivileged sandboxing tool used by Flatpak and similar projects&lt;/div&gt;
+&lt;div&gt;Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine developed by the OISF and the Suricata community.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:facebookincubator:muse-gadget-sdk:1796342400</ns0:id>
-    <ns0:title>facebookincubator/muse-gadget-sdk</ns0:title>
-    <ns0:link href="https://github.com/facebookincubator/muse-gadget-sdk"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:id>urn:github:ROCm:hrx-system:1796428800</ns0:id>
+    <ns0:title>ROCm/hrx-system</ns0:title>
+    <ns0:link href="https://github.com/ROCm/hrx-system"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/facebookincubator/muse-gadget-sdk"&gt;https://github.com/facebookincubator/muse-gadget-sdk&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ROCm/hrx-system"&gt;https://github.com/ROCm/hrx-system&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Open source SDK to build Muse gadgets&lt;/div&gt;
+&lt;div&gt;HRX: Hip Runtime Extended, and Loom&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:mcu-tools:mcuboot:1796342400</ns0:id>
-    <ns0:title>mcu-tools/mcuboot</ns0:title>
-    <ns0:link href="https://github.com/mcu-tools/mcuboot"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:id>urn:github:betaflight:betaflight:1796428800</ns0:id>
+    <ns0:title>betaflight/betaflight</ns0:title>
+    <ns0:link href="https://github.com/betaflight/betaflight"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mcu-tools/mcuboot"&gt;https://github.com/mcu-tools/mcuboot&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/betaflight/betaflight"&gt;https://github.com/betaflight/betaflight&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Secure boot for 32-bit Microcontrollers!&lt;/div&gt;
+&lt;div&gt;Open Source Flight Controller Firmware&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:meta:zstd:1796342400</ns0:id>
+    <ns0:id>urn:github:bol-van:zapret2:1796428800</ns0:id>
+    <ns0:title>bol-van/zapret2</ns0:title>
+    <ns0:link href="https://github.com/bol-van/zapret2"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bol-van/zapret2"&gt;https://github.com/bol-van/zapret2&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;anti-dpi software&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:duixcom:Duix-Avatar:1796428800</ns0:id>
+    <ns0:title>duixcom/Duix-Avatar</ns0:title>
+    <ns0:link href="https://github.com/duixcom/Duix-Avatar"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/duixcom/Duix-Avatar"&gt;https://github.com/duixcom/Duix-Avatar&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:git:git:1796428800</ns0:id>
+    <ns0:title>git/git</ns0:title>
+    <ns0:link href="https://github.com/git/git"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/git/git"&gt;https://github.com/git/git&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:memtest86plus:memtest86plus:1796428800</ns0:id>
+    <ns0:title>memtest86plus/memtest86plus</ns0:title>
+    <ns0:link href="https://github.com/memtest86plus/memtest86plus"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/memtest86plus/memtest86plus"&gt;https://github.com/memtest86plus/memtest86plus&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Official repo for Memtest86+&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:meshcore-dev:MeshCore:1796428800</ns0:id>
+    <ns0:title>meshcore-dev/MeshCore</ns0:title>
+    <ns0:link href="https://github.com/meshcore-dev/MeshCore"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/meshcore-dev/MeshCore"&gt;https://github.com/meshcore-dev/MeshCore&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A new lightweight, hybrid routing mesh protocol for packet radios&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:meta:zstd:1796428800</ns0:id>
     <ns0:title>meta/zstd</ns0:title>
     <ns0:link href="https://github.com/meta/zstd"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/meta/zstd"&gt;https://github.com/meta/zstd&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
@@ -118,51 +166,39 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:openssl:openssl:1796342400</ns0:id>
-    <ns0:title>openssl/openssl</ns0:title>
-    <ns0:link href="https://github.com/openssl/openssl"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:id>urn:github:open-quantum-safe:liboqs:1796428800</ns0:id>
+    <ns0:title>open-quantum-safe/liboqs</ns0:title>
+    <ns0:link href="https://github.com/open-quantum-safe/liboqs"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/openssl/openssl"&gt;https://github.com/openssl/openssl&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/open-quantum-safe/liboqs"&gt;https://github.com/open-quantum-safe/liboqs&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;General purpose TLS and crypto library&lt;/div&gt;
+&lt;div&gt;C library for prototyping and experimenting with quantum-resistant cryptography&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:sonic-net:sonic-buildimage:1796342400</ns0:id>
-    <ns0:title>sonic-net/sonic-buildimage</ns0:title>
-    <ns0:link href="https://github.com/sonic-net/sonic-buildimage"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:id>urn:github:tmux:tmux:1796428800</ns0:id>
+    <ns0:title>tmux/tmux</ns0:title>
+    <ns0:link href="https://github.com/tmux/tmux"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/sonic-net/sonic-buildimage"&gt;https://github.com/sonic-net/sonic-buildimage&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/tmux/tmux"&gt;https://github.com/tmux/tmux&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Scripts which perform an installable binary image build for SONiC&lt;/div&gt;
+&lt;div&gt;tmux source code&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:xiaojieonly:Ehviewer_CN_SXJ:1796342400</ns0:id>
-    <ns0:title>xiaojieonly/Ehviewer_CN_SXJ</ns0:title>
-    <ns0:link href="https://github.com/xiaojieonly/Ehviewer_CN_SXJ"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:id>urn:github:tursodatabase:libsql:1796428800</ns0:id>
+    <ns0:title>tursodatabase/libsql</ns0:title>
+    <ns0:link href="https://github.com/tursodatabase/libsql"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/xiaojieonly/Ehviewer_CN_SXJ"&gt;https://github.com/xiaojieonly/Ehviewer_CN_SXJ&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/tursodatabase/libsql"&gt;https://github.com/tursodatabase/libsql&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;ehviewer，用爱发电，快乐前行&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:zephyrproject-rtos:zephyr:1796342400</ns0:id>
-    <ns0:title>zephyrproject-rtos/zephyr</ns0:title>
-    <ns0:link href="https://github.com/zephyrproject-rtos/zephyr"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/zephyrproject-rtos/zephyr"&gt;https://github.com/zephyrproject-rtos/zephyr&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.&lt;/div&gt;
+&lt;div&gt;libSQL is a fork of SQLite that is both Open Source, and Open Contributions.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

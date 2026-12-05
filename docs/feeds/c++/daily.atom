@@ -5,27 +5,63 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/c++/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-05T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:MrNeRF:LichtFeld-Studio:1796342400</ns0:id>
-    <ns0:title>MrNeRF/LichtFeld-Studio</ns0:title>
-    <ns0:link href="https://github.com/MrNeRF/LichtFeld-Studio"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:id>urn:github:FreeCAD:FreeCAD:1796428800</ns0:id>
+    <ns0:title>FreeCAD/FreeCAD</ns0:title>
+    <ns0:link href="https://github.com/FreeCAD/FreeCAD"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/MrNeRF/LichtFeld-Studio"&gt;https://github.com/MrNeRF/LichtFeld-Studio&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/FreeCAD/FreeCAD"&gt;https://github.com/FreeCAD/FreeCAD&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.&lt;/div&gt;
+&lt;div&gt;Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:bitcoin:bitcoin:1796342400</ns0:id>
+    <ns0:id>urn:github:Helldez:BigMoeOnEdge:1796428800</ns0:id>
+    <ns0:title>Helldez/BigMoeOnEdge</ns0:title>
+    <ns0:link href="https://github.com/Helldez/BigMoeOnEdge"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Helldez/BigMoeOnEdge"&gt;https://github.com/Helldez/BigMoeOnEdge&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Niko1221:Strata:1796428800</ns0:id>
+    <ns0:title>Niko1221/Strata</ns0:title>
+    <ns0:link href="https://github.com/Niko1221/Strata"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Niko1221/Strata"&gt;https://github.com/Niko1221/Strata&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:ValveSoftware:source-sdk-2013:1796428800</ns0:id>
+    <ns0:title>ValveSoftware/source-sdk-2013</ns0:title>
+    <ns0:link href="https://github.com/ValveSoftware/source-sdk-2013"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ValveSoftware/source-sdk-2013"&gt;https://github.com/ValveSoftware/source-sdk-2013&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;The 2013 edition of the Source SDK&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:bitcoin:bitcoin:1796428800</ns0:id>
     <ns0:title>bitcoin/bitcoin</ns0:title>
     <ns0:link href="https://github.com/bitcoin/bitcoin"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bitcoin/bitcoin"&gt;https://github.com/bitcoin/bitcoin&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -34,22 +70,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:carla-simulator:carla:1796342400</ns0:id>
-    <ns0:title>carla-simulator/carla</ns0:title>
-    <ns0:link href="https://github.com/carla-simulator/carla"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/carla-simulator/carla"&gt;https://github.com/carla-simulator/carla&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Open-source simulator for autonomous driving research.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:cloudflare:workerd:1796342400</ns0:id>
+    <ns0:id>urn:github:cloudflare:workerd:1796428800</ns0:id>
     <ns0:title>cloudflare/workerd</ns0:title>
     <ns0:link href="https://github.com/cloudflare/workerd"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/cloudflare/workerd"&gt;https://github.com/cloudflare/workerd&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -58,22 +82,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:duckdb:duckdb:1796342400</ns0:id>
-    <ns0:title>duckdb/duckdb</ns0:title>
-    <ns0:link href="https://github.com/duckdb/duckdb"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:id>urn:github:ggml-org:llama.cpp:1796428800</ns0:id>
+    <ns0:title>ggml-org/llama.cpp</ns0:title>
+    <ns0:link href="https://github.com/ggml-org/llama.cpp"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/duckdb/duckdb"&gt;https://github.com/duckdb/duckdb&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ggml-org/llama.cpp"&gt;https://github.com/ggml-org/llama.cpp&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;DuckDB is a high-performance analytical database system&lt;/div&gt;
+&lt;div&gt;LLM inference in C/C++&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:google:googletest:1796342400</ns0:id>
+    <ns0:id>urn:github:google:googletest:1796428800</ns0:id>
     <ns0:title>google/googletest</ns0:title>
     <ns0:link href="https://github.com/google/googletest"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/google/googletest"&gt;https://github.com/google/googletest&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -82,51 +106,27 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:kunkundi:crossdesk:1796342400</ns0:id>
-    <ns0:title>kunkundi/crossdesk</ns0:title>
-    <ns0:link href="https://github.com/kunkundi/crossdesk"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:id>urn:github:microsoft:BitNet:1796428800</ns0:id>
+    <ns0:title>microsoft/BitNet</ns0:title>
+    <ns0:link href="https://github.com/microsoft/BitNet"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/kunkundi/crossdesk"&gt;https://github.com/kunkundi/crossdesk&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/microsoft/BitNet"&gt;https://github.com/microsoft/BitNet&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。&lt;/div&gt;
+&lt;div&gt;Official inference framework for 1-bit LLMs&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:mg-chao:snow-shot:1796342400</ns0:id>
-    <ns0:title>mg-chao/snow-shot</ns0:title>
-    <ns0:link href="https://github.com/mg-chao/snow-shot"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
+    <ns0:id>urn:github:yuan278501381:Tools3000:1796428800</ns0:id>
+    <ns0:title>yuan278501381/Tools3000</ns0:title>
+    <ns0:link href="https://github.com/yuan278501381/Tools3000"/>
+    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mg-chao/snow-shot"&gt;https://github.com/mg-chao/snow-shot&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/yuan278501381/Tools3000"&gt;https://github.com/yuan278501381/Tools3000&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:nlohmann:json:1796342400</ns0:id>
-    <ns0:title>nlohmann/json</ns0:title>
-    <ns0:link href="https://github.com/nlohmann/json"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/nlohmann/json"&gt;https://github.com/nlohmann/json&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;JSON for Modern C++&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:protocolbuffers:protobuf:1796342400</ns0:id>
-    <ns0:title>protocolbuffers/protobuf</ns0:title>
-    <ns0:link href="https://github.com/protocolbuffers/protobuf"/>
-    <ns0:updated>2026-12-04T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/protocolbuffers/protobuf"&gt;https://github.com/protocolbuffers/protobuf&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Protocol Buffers - Google's data interchange format&lt;/div&gt;
+&lt;div&gt;Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS &amp; content search (+ 350 KB MCP), SnapZones &amp; Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR &amp; 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures &amp; &lt;2 MB viewer.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>
