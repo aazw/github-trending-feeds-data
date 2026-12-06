@@ -5,344 +5,260 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/new-arrivals/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-05T22:37:37+00:00</ns0:updated>
+  <ns0:updated>2026-12-06T22:40:34+00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:edemaine:topp:1796428800</ns0:id>
-    <ns0:title>[tex] edemaine/topp</ns0:title>
-    <ns0:link href="https://github.com/edemaine/topp"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:id>urn:github:FroggMaster:CreamInstaller:1796515200</ns0:id>
+    <ns0:title>[c#] FroggMaster/CreamInstaller</ns0:title>
+    <ns0:link href="https://github.com/FroggMaster/CreamInstaller"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/edemaine/topp"&gt;https://github.com/edemaine/topp&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; tex&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/FroggMaster/CreamInstaller"&gt;https://github.com/FroggMaster/CreamInstaller&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;The Open Problems Project&lt;/div&gt;
+&lt;div&gt;Automatically finds all installed Steam, Epic and Ubisoft games with their respective DLC-related DLL locations on the user's computer, parses SteamCMD, Steam Store and Epic Games Store for user-selected games' DLCs, then provides a very simple graphical interface utilizing the gathered information for the maintenance of DLC unlockers.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:facebookarchive:WebDriverAgent:1796428800</ns0:id>
-    <ns0:title>[objective-c] facebookarchive/WebDriverAgent</ns0:title>
-    <ns0:link href="https://github.com/facebookarchive/WebDriverAgent"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:id>urn:github:clockworklabs:BitCraftPublic:1796515200</ns0:id>
+    <ns0:title>[c#] clockworklabs/BitCraftPublic</ns0:title>
+    <ns0:link href="https://github.com/clockworklabs/BitCraftPublic"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/facebookarchive/WebDriverAgent"&gt;https://github.com/facebookarchive/WebDriverAgent&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; objective-c&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/clockworklabs/BitCraftPublic"&gt;https://github.com/clockworklabs/BitCraftPublic&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A WebDriver server for iOS that runs inside the Simulator.&lt;/div&gt;
+&lt;div&gt;The open source server code for the BitCraft MMORPG&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:weicj:vLLM-2080Ti-Definitive:1796428800</ns0:id>
-    <ns0:title>[shell] weicj/vLLM-2080Ti-Definitive</ns0:title>
-    <ns0:link href="https://github.com/weicj/vLLM-2080Ti-Definitive"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:id>urn:github:selvoxel:corestrap:1796515200</ns0:id>
+    <ns0:title>[c#] selvoxel/corestrap</ns0:title>
+    <ns0:link href="https://github.com/selvoxel/corestrap"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/weicj/vLLM-2080Ti-Definitive"&gt;https://github.com/weicj/vLLM-2080Ti-Definitive&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; shell&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/selvoxel/corestrap"&gt;https://github.com/selvoxel/corestrap&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;The definitive vLLM runtime for dual RTX 2080 Ti 22GB + NVLink, delivering Qwen 27B local inference with maximum 200+ tok/s single-request decode with support of FP8 weight ( Join Discord :https://discord.gg/VFqVVySdMS )&lt;/div&gt;
+&lt;div&gt;An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap)&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Darkrp-community:OpenKeep:1796428800</ns0:id>
-    <ns0:title>[dm] Darkrp-community/OpenKeep</ns0:title>
-    <ns0:link href="https://github.com/Darkrp-community/OpenKeep"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:id>urn:github:teesofttech:SMSBridge:1796515200</ns0:id>
+    <ns0:title>[c#] teesofttech/SMSBridge</ns0:title>
+    <ns0:link href="https://github.com/teesofttech/SMSBridge"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Darkrp-community/OpenKeep"&gt;https://github.com/Darkrp-community/OpenKeep&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; dm&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/teesofttech/SMSBridge"&gt;https://github.com/teesofttech/SMSBridge&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Open source repository for StoneKeep&lt;/div&gt;
+&lt;div&gt;SMSBridge is a provider-agnostic .NET SDK for sending SMS through multiple providers with delivery tracking, inbound messages, and failover support.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:MultiMote:niimblue:1796428800</ns0:id>
-    <ns0:title>[svelte] MultiMote/niimblue</ns0:title>
-    <ns0:link href="https://github.com/MultiMote/niimblue"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:id>urn:github:server-status-project:server-status:1796515200</ns0:id>
+    <ns0:title>[php] server-status-project/server-status</ns0:title>
+    <ns0:link href="https://github.com/server-status-project/server-status"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/MultiMote/niimblue"&gt;https://github.com/MultiMote/niimblue&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; svelte&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/server-status-project/server-status"&gt;https://github.com/server-status-project/server-status&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;🖨 NIIMBOT custom web client/app. Design and print labels with NIIMBOT printers directly from your PC or mobile web browser!&lt;/div&gt;
+&lt;div&gt;Simple, modern looking server status page with administration and some nice features, that can run even on shared webhosting&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:RANH-F:Smartisan-original-launcher:1796428800</ns0:id>
-    <ns0:title>[smali] RANH-F/Smartisan-original-launcher</ns0:title>
-    <ns0:link href="https://github.com/RANH-F/Smartisan-original-launcher"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:id>urn:github:harmont-dev:hyper:1796515200</ns0:id>
+    <ns0:title>[elixir] harmont-dev/hyper</ns0:title>
+    <ns0:link href="https://github.com/harmont-dev/hyper"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/RANH-F/Smartisan-original-launcher"&gt;https://github.com/RANH-F/Smartisan-original-launcher&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; smali&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;这个项目想做的，不只是让原版 Smartisan Launcher 重新运行起来，而是希望在今天越来越复杂、花哨的 Android 系统上，让人们重新看见 Smartisan OS 那套简洁、精致、统一，并始终认真对待细节的设计美学。&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:ROCm:hrx-system:1796428800</ns0:id>
-    <ns0:title>[c] ROCm/hrx-system</ns0:title>
-    <ns0:link href="https://github.com/ROCm/hrx-system"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ROCm/hrx-system"&gt;https://github.com/ROCm/hrx-system&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;HRX: Hip Runtime Extended, and Loom&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:MorpheApp:morphe-manager:1796428800</ns0:id>
-    <ns0:title>[kotlin] MorpheApp/morphe-manager</ns0:title>
-    <ns0:link href="https://github.com/MorpheApp/morphe-manager"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/MorpheApp/morphe-manager"&gt;https://github.com/MorpheApp/morphe-manager&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; kotlin&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Morphe app patcher for Android&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:judofyr:spice:1796428800</ns0:id>
-    <ns0:title>[zig] judofyr/spice</ns0:title>
-    <ns0:link href="https://github.com/judofyr/spice"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/judofyr/spice"&gt;https://github.com/judofyr/spice&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; zig&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Fine-grained parallelism with sub-nanosecond overhead in Zig&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:Jakeschincariol:instagram-agent-skill:1796428800</ns0:id>
-    <ns0:title>[python] Jakeschincariol/instagram-agent-skill</ns0:title>
-    <ns0:link href="https://github.com/Jakeschincariol/instagram-agent-skill"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Jakeschincariol/instagram-agent-skill"&gt;https://github.com/Jakeschincariol/instagram-agent-skill&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:overextended:ox:1796428800</ns0:id>
-    <ns0:title>[lua] overextended/ox</ns0:title>
-    <ns0:link href="https://github.com/overextended/ox"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/overextended/ox"&gt;https://github.com/overextended/ox&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; lua&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;A development framework for FiveM, providing Lua and TypeScript developers with a modular runtime, reusable APIs, and UI components.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:MorpheApp:morphe-patches:1796428800</ns0:id>
-    <ns0:title>[java] MorpheApp/morphe-patches</ns0:title>
-    <ns0:link href="https://github.com/MorpheApp/morphe-patches"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/MorpheApp/morphe-patches"&gt;https://github.com/MorpheApp/morphe-patches&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; java&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Morphe Patches&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:SysAdminDoc:HushGram:1796428800</ns0:id>
-    <ns0:title>[java] SysAdminDoc/HushGram</ns0:title>
-    <ns0:link href="https://github.com/SysAdminDoc/HushGram"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/SysAdminDoc/HushGram"&gt;https://github.com/SysAdminDoc/HushGram&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; java&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;HushGram v0.0.23: Morphe patches for Instagram that hide ads, suggested posts and much more. 212 patches for Instagram 457.0.0.55.73.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:grafana:agento11y:1796428800</ns0:id>
-    <ns0:title>[go] grafana/agento11y</ns0:title>
-    <ns0:link href="https://github.com/grafana/agento11y"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/grafana/agento11y"&gt;https://github.com/grafana/agento11y&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Actually Useful Agent Observability&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:linguo2625469:workbuddy2api-panel:1796428800</ns0:id>
-    <ns0:title>[go] linguo2625469/workbuddy2api-panel</ns0:title>
-    <ns0:link href="https://github.com/linguo2625469/workbuddy2api-panel"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/linguo2625469/workbuddy2api-panel"&gt;https://github.com/linguo2625469/workbuddy2api-panel&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:misakano7545:workbuddy2api-panel:1796428800</ns0:id>
-    <ns0:title>[go] misakano7545/workbuddy2api-panel</ns0:title>
-    <ns0:link href="https://github.com/misakano7545/workbuddy2api-panel"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/misakano7545/workbuddy2api-panel"&gt;https://github.com/misakano7545/workbuddy2api-panel&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:fortran-lang:fplotlib:1796428800</ns0:id>
-    <ns0:title>[fortran] fortran-lang/fplotlib</ns0:title>
-    <ns0:link href="https://github.com/fortran-lang/fplotlib"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/fortran-lang/fplotlib"&gt;https://github.com/fortran-lang/fplotlib&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; fortran&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Fortran plotting library&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:braedonsaunders:codeflow:1796428800</ns0:id>
-    <ns0:title>[html] braedonsaunders/codeflow</ns0:title>
-    <ns0:link href="https://github.com/braedonsaunders/codeflow"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/braedonsaunders/codeflow"&gt;https://github.com/braedonsaunders/codeflow&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; html&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Paste any GitHub URL → interactive architecture map. See how files connect, find what breaks if you change something. No install, no accounts — runs entirely in your browser.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:Niko1221:Strata:1796428800</ns0:id>
-    <ns0:title>[c++] Niko1221/Strata</ns0:title>
-    <ns0:link href="https://github.com/Niko1221/Strata"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Niko1221/Strata"&gt;https://github.com/Niko1221/Strata&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:yuan278501381:Tools3000:1796428800</ns0:id>
-    <ns0:title>[c++] yuan278501381/Tools3000</ns0:title>
-    <ns0:link href="https://github.com/yuan278501381/Tools3000"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/yuan278501381/Tools3000"&gt;https://github.com/yuan278501381/Tools3000&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS &amp; content search (+ 350 KB MCP), SnapZones &amp; Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR &amp; 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures &amp; &lt;2 MB viewer.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:techlore:plexus:1796428800</ns0:id>
-    <ns0:title>[elixir] techlore/plexus</ns0:title>
-    <ns0:link href="https://github.com/techlore/plexus"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/techlore/plexus"&gt;https://github.com/techlore/plexus&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/harmont-dev/hyper"&gt;https://github.com/harmont-dev/hyper&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Remove the fear of Android app compatibility on de-Googled devices.&lt;/div&gt;
+&lt;div&gt;Distributed Firecracker VM Orchestrator written in Elixir&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:thewca:worldcubeassociation.org:1796428800</ns0:id>
-    <ns0:title>[ruby] thewca/worldcubeassociation.org</ns0:title>
-    <ns0:link href="https://github.com/thewca/worldcubeassociation.org"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:id>urn:github:JuliaPy:CondaPkg.jl:1796515200</ns0:id>
+    <ns0:title>[julia] JuliaPy/CondaPkg.jl</ns0:title>
+    <ns0:link href="https://github.com/JuliaPy/CondaPkg.jl"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/thewca/worldcubeassociation.org"&gt;https://github.com/thewca/worldcubeassociation.org&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/JuliaPy/CondaPkg.jl"&gt;https://github.com/JuliaPy/CondaPkg.jl&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; julia&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;All of the code that runs on worldcubeassociation.org&lt;/div&gt;
+&lt;div&gt;Add Conda dependencies to your Julia project&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:GTAI-1:flow-mcp:1796428800</ns0:id>
-    <ns0:title>[typescript] GTAI-1/flow-mcp</ns0:title>
-    <ns0:link href="https://github.com/GTAI-1/flow-mcp"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:id>urn:github:cpdx4:RDPWrapKit:1796515200</ns0:id>
+    <ns0:title>[inno-setup] cpdx4/RDPWrapKit</ns0:title>
+    <ns0:link href="https://github.com/cpdx4/RDPWrapKit"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/GTAI-1/flow-mcp"&gt;https://github.com/GTAI-1/flow-mcp&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/cpdx4/RDPWrapKit"&gt;https://github.com/cpdx4/RDPWrapKit&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; inno-setup&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;An all-in-one local RDP installer, combining work from TermWrap and adding community fixes.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:bmdhacks:malisx2:1796515200</ns0:id>
+    <ns0:title>[c] bmdhacks/malisx2</ns0:title>
+    <ns0:link href="https://github.com/bmdhacks/malisx2"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bmdhacks/malisx2"&gt;https://github.com/bmdhacks/malisx2&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:bflycomputer:pond-interface:1796515200</ns0:id>
+    <ns0:title>[qml] bflycomputer/pond-interface</ns0:title>
+    <ns0:link href="https://github.com/bflycomputer/pond-interface"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bflycomputer/pond-interface"&gt;https://github.com/bflycomputer/pond-interface&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; qml&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Interface for Pond&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:apache:incubator-s2graph:1796515200</ns0:id>
+    <ns0:title>[scala] apache/incubator-s2graph</ns0:title>
+    <ns0:link href="https://github.com/apache/incubator-s2graph"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/apache/incubator-s2graph"&gt;https://github.com/apache/incubator-s2graph&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; scala&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Mirror of Apache S2Graph (Incubating)&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Ryze-AI-Adgent:open-seo-mcp-claude-skills:1796515200</ns0:id>
+    <ns0:title>[shell] Ryze-AI-Adgent/open-seo-mcp-claude-skills</ns0:title>
+    <ns0:link href="https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills"&gt;https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; shell&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:archtaurus:RetroPieBIOS:1796515200</ns0:id>
+    <ns0:title>[makefile] archtaurus/RetroPieBIOS</ns0:title>
+    <ns0:link href="https://github.com/archtaurus/RetroPieBIOS"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/archtaurus/RetroPieBIOS"&gt;https://github.com/archtaurus/RetroPieBIOS&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Full BIOS collection for RetroPie&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:romanvht:ByeByeDPI:1796515200</ns0:id>
+    <ns0:title>[kotlin] romanvht/ByeByeDPI</ns0:title>
+    <ns0:link href="https://github.com/romanvht/ByeByeDPI"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/romanvht/ByeByeDPI"&gt;https://github.com/romanvht/ByeByeDPI&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; kotlin&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Приложение локально запускает ByeDPI и перенаправляет весь трафик через него&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:RinDig:icm-architect:1796515200</ns0:id>
+    <ns0:title>[python] RinDig/icm-architect</ns0:title>
+    <ns0:link href="https://github.com/RinDig/icm-architect"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/RinDig/icm-architect"&gt;https://github.com/RinDig/icm-architect&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:nickrunning:wechat-selkies:1796515200</ns0:id>
+    <ns0:title>[python] nickrunning/wechat-selkies</ns0:title>
+    <ns0:link href="https://github.com/nickrunning/wechat-selkies"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/nickrunning/wechat-selkies"&gt;https://github.com/nickrunning/wechat-selkies&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;基于Selkies的Linux网页版微信/QQ，支持AI Agent Skills操作微信，支持本地中文输入法，支持AMD64和ARM64。&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Priyanshu-byte-coder:devtrack:1796515200</ns0:id>
+    <ns0:title>[typescript] Priyanshu-byte-coder/devtrack</ns0:title>
+    <ns0:link href="https://github.com/Priyanshu-byte-coder/devtrack"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Priyanshu-byte-coder/devtrack"&gt;https://github.com/Priyanshu-byte-coder/devtrack&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension.&lt;/div&gt;
+&lt;div&gt;Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks &amp; goals.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:m14r41:PentestingEverything:1796428800</ns0:id>
-    <ns0:title>[typescript] m14r41/PentestingEverything</ns0:title>
-    <ns0:link href="https://github.com/m14r41/PentestingEverything"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:id>urn:github:jesdga95:basalt:1796515200</ns0:id>
+    <ns0:title>[c++] jesdga95/basalt</ns0:title>
+    <ns0:link href="https://github.com/jesdga95/basalt"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/m14r41/PentestingEverything"&gt;https://github.com/m14r41/PentestingEverything&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/jesdga95/basalt"&gt;https://github.com/jesdga95/basalt&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Complete Solution for VAPT/AppSec and Pentesting Guide: Web | Mobile | API | Thick Client | Source Code Review | DevSecOps | Wireless | Network Pentesting | SAST | DAST etc...&lt;/div&gt;
+&lt;div&gt;Local inference engine optimized for NVIDIA Blackwell&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:trailhq:Trail-Code:1796428800</ns0:id>
-    <ns0:title>[typescript] trailhq/Trail-Code</ns0:title>
-    <ns0:link href="https://github.com/trailhq/Trail-Code"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:id>urn:github:melissawm:open-source-ai-contribution-policies:1796515200</ns0:id>
+    <ns0:title>[vue] melissawm/open-source-ai-contribution-policies</ns0:title>
+    <ns0:link href="https://github.com/melissawm/open-source-ai-contribution-policies"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/trailhq/Trail-Code"&gt;https://github.com/trailhq/Trail-Code&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/melissawm/open-source-ai-contribution-policies"&gt;https://github.com/melissawm/open-source-ai-contribution-policies&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.&lt;/div&gt;
+&lt;div&gt;A list of policies by different open source projects about how to engage with AI-generated contributions.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:gwern:gwern.net:1796428800</ns0:id>
-    <ns0:title>[haskell] gwern/gwern.net</ns0:title>
-    <ns0:link href="https://github.com/gwern/gwern.net"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:id>urn:github:brandomoore:Plozz:1796515200</ns0:id>
+    <ns0:title>[swift] brandomoore/Plozz</ns0:title>
+    <ns0:link href="https://github.com/brandomoore/Plozz"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/gwern/gwern.net"&gt;https://github.com/gwern/gwern.net&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; haskell&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/brandomoore/Plozz"&gt;https://github.com/brandomoore/Plozz&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; swift&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Site infrastructure for gwern.net. Custom Hakyll website with unique link archiving, popup UX, transclusions/collapses, dark+reader mode, bidirectional backlinks, and typography (sidenotes, dropcaps, link icons, inflation-adjustment, subscripted-citations).&lt;/div&gt;
+&lt;div&gt;Free, open-source native Apple TV, iOS, and iPadOS app for Jellyfin, Plex, Emby, Silo, and local shares (SMB, NFS, WebDAV, SFTP, FTP). Stream your movies, shows, and music on all devices with auto skip, full subtitle support, dark/light modes, customizable UI, multi-server sync, supports all trackers (Last.fm, AniList, MyAnimeList, Trakt, Simkl).&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:snoyberg:conduit:1796428800</ns0:id>
-    <ns0:title>[haskell] snoyberg/conduit</ns0:title>
-    <ns0:link href="https://github.com/snoyberg/conduit"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:id>urn:github:seanpm2001:WacOS:1796515200</ns0:id>
+    <ns0:title>[swift] seanpm2001/WacOS</ns0:title>
+    <ns0:link href="https://github.com/seanpm2001/WacOS"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/snoyberg/conduit"&gt;https://github.com/snoyberg/conduit&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; haskell&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/seanpm2001/WacOS"&gt;https://github.com/seanpm2001/WacOS&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; swift&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A streaming data library&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:donutbrowser:donutbrowser:1796428800</ns0:id>
-    <ns0:title>[rust] donutbrowser/donutbrowser</ns0:title>
-    <ns0:link href="https://github.com/donutbrowser/donutbrowser"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/donutbrowser/donutbrowser"&gt;https://github.com/donutbrowser/donutbrowser&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;The Most Private Anti-Detect Browser 🍩&lt;/div&gt;
+&lt;div&gt;🍏️🐧️🍎️ A Linux distribution that mimics MacOS (modern and classic) iOS, and other Apple operating systems, but is open, customizable, and free to use on non-apple hardware.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>
