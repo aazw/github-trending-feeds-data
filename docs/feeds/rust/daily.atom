@@ -5,15 +5,27 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/rust/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-06T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:dmtrKovalenko:fframes:1796428800</ns0:id>
+    <ns0:id>urn:github:LadybirdBrowser:ladybird:1796515200</ns0:id>
+    <ns0:title>LadybirdBrowser/ladybird</ns0:title>
+    <ns0:link href="https://github.com/LadybirdBrowser/ladybird"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/LadybirdBrowser/ladybird"&gt;https://github.com/LadybirdBrowser/ladybird&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Truly independent web browser&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:dmtrKovalenko:fframes:1796515200</ns0:id>
     <ns0:title>dmtrKovalenko/fframes</ns0:title>
     <ns0:link href="https://github.com/dmtrKovalenko/fframes"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/dmtrKovalenko/fframes"&gt;https://github.com/dmtrKovalenko/fframes&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
@@ -22,75 +34,15 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:donutbrowser:donutbrowser:1796428800</ns0:id>
+    <ns0:id>urn:github:donutbrowser:donutbrowser:1796515200</ns0:id>
     <ns0:title>donutbrowser/donutbrowser</ns0:title>
     <ns0:link href="https://github.com/donutbrowser/donutbrowser"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/donutbrowser/donutbrowser"&gt;https://github.com/donutbrowser/donutbrowser&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;The Most Private Anti-Detect Browser 🍩&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:google:comprehensive-rust:1796428800</ns0:id>
-    <ns0:title>google/comprehensive-rust</ns0:title>
-    <ns0:link href="https://github.com/google/comprehensive-rust"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/google/comprehensive-rust"&gt;https://github.com/google/comprehensive-rust&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:hydra-db:hydradb:1796428800</ns0:id>
-    <ns0:title>hydra-db/hydradb</ns0:title>
-    <ns0:link href="https://github.com/hydra-db/hydradb"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/hydra-db/hydradb"&gt;https://github.com/hydra-db/hydradb&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;HydraDB - fast graph database on object storage&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:rustls:rustls:1796428800</ns0:id>
-    <ns0:title>rustls/rustls</ns0:title>
-    <ns0:link href="https://github.com/rustls/rustls"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/rustls/rustls"&gt;https://github.com/rustls/rustls&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;A modern TLS library in Rust&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:trycua:cua:1796428800</ns0:id>
-    <ns0:title>trycua/cua</ns0:title>
-    <ns0:link href="https://github.com/trycua/cua"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/trycua/cua"&gt;https://github.com/trycua/cua&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:xai-org:x-algorithm:1796428800</ns0:id>
-    <ns0:title>xai-org/x-algorithm</ns0:title>
-    <ns0:link href="https://github.com/xai-org/x-algorithm"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/xai-org/x-algorithm"&gt;https://github.com/xai-org/x-algorithm&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Algorithm powering the For You feed on X&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

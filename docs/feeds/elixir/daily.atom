@@ -5,27 +5,15 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/elixir/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-06T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:Tymeslot:tymeslot:1796428800</ns0:id>
-    <ns0:title>Tymeslot/tymeslot</ns0:title>
-    <ns0:link href="https://github.com/Tymeslot/tymeslot"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Tymeslot/tymeslot"&gt;https://github.com/Tymeslot/tymeslot&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Open-source meeting scheduling platform built with Elixir/Phoenix LiveView. Self-host or use the managed cloud at tymeslot.app.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:elixir-lang:elixir:1796428800</ns0:id>
+    <ns0:id>urn:github:elixir-lang:elixir:1796515200</ns0:id>
     <ns0:title>elixir-lang/elixir</ns0:title>
     <ns0:link href="https://github.com/elixir-lang/elixir"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/elixir-lang/elixir"&gt;https://github.com/elixir-lang/elixir&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
@@ -34,34 +22,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:firezone:firezone:1796428800</ns0:id>
-    <ns0:title>firezone/firezone</ns0:title>
-    <ns0:link href="https://github.com/firezone/firezone"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:id>urn:github:harmont-dev:hyper:1796515200</ns0:id>
+    <ns0:title>harmont-dev/hyper</ns0:title>
+    <ns0:link href="https://github.com/harmont-dev/hyper"/>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/firezone/firezone"&gt;https://github.com/firezone/firezone&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/harmont-dev/hyper"&gt;https://github.com/harmont-dev/hyper&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Blazing-fast remote access&lt;/div&gt;
+&lt;div&gt;Distributed Firecracker VM Orchestrator written in Elixir&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:hexlet-codebattle:codebattle:1796428800</ns0:id>
-    <ns0:title>hexlet-codebattle/codebattle</ns0:title>
-    <ns0:link href="https://github.com/hexlet-codebattle/codebattle"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/hexlet-codebattle/codebattle"&gt;https://github.com/hexlet-codebattle/codebattle&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Codebattle - Game for programmers, where you solved algorithmic problems with other players in real time. You can fight with other players in single player mode or join massive tournaments.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:operately:operately:1796428800</ns0:id>
+    <ns0:id>urn:github:operately:operately:1796515200</ns0:id>
     <ns0:title>operately/operately</ns0:title>
     <ns0:link href="https://github.com/operately/operately"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/operately/operately"&gt;https://github.com/operately/operately&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
@@ -70,22 +46,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:pentacent:keila:1796428800</ns0:id>
-    <ns0:title>pentacent/keila</ns0:title>
-    <ns0:link href="https://github.com/pentacent/keila"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/pentacent/keila"&gt;https://github.com/pentacent/keila&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Open Source Newsletter Tool.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:phoenixframework:phoenix:1796428800</ns0:id>
+    <ns0:id>urn:github:phoenixframework:phoenix:1796515200</ns0:id>
     <ns0:title>phoenixframework/phoenix</ns0:title>
     <ns0:link href="https://github.com/phoenixframework/phoenix"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/phoenixframework/phoenix"&gt;https://github.com/phoenixframework/phoenix&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
@@ -94,10 +58,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:plausible:analytics:1796428800</ns0:id>
+    <ns0:id>urn:github:plausible:analytics:1796515200</ns0:id>
     <ns0:title>plausible/analytics</ns0:title>
     <ns0:link href="https://github.com/plausible/analytics"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/plausible/analytics"&gt;https://github.com/plausible/analytics&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
@@ -106,10 +70,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:supabase:realtime:1796428800</ns0:id>
+    <ns0:id>urn:github:supabase:realtime:1796515200</ns0:id>
     <ns0:title>supabase/realtime</ns0:title>
     <ns0:link href="https://github.com/supabase/realtime"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/supabase/realtime"&gt;https://github.com/supabase/realtime&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
@@ -118,34 +82,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:supabase:supavisor:1796428800</ns0:id>
-    <ns0:title>supabase/supavisor</ns0:title>
-    <ns0:link href="https://github.com/supabase/supavisor"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/supabase/supavisor"&gt;https://github.com/supabase/supavisor&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;A cloud-native, multi-tenant Postgres connection pooler.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:techlore:plexus:1796428800</ns0:id>
-    <ns0:title>techlore/plexus</ns0:title>
-    <ns0:link href="https://github.com/techlore/plexus"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/techlore/plexus"&gt;https://github.com/techlore/plexus&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Remove the fear of Android app compatibility on de-Googled devices.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:teslamate-org:teslamate:1796428800</ns0:id>
+    <ns0:id>urn:github:teslamate-org:teslamate:1796515200</ns0:id>
     <ns0:title>teslamate-org/teslamate</ns0:title>
     <ns0:link href="https://github.com/teslamate-org/teslamate"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/teslamate-org/teslamate"&gt;https://github.com/teslamate-org/teslamate&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
@@ -154,10 +94,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:tuist:tuist:1796428800</ns0:id>
+    <ns0:id>urn:github:tuist:tuist:1796515200</ns0:id>
     <ns0:title>tuist/tuist</ns0:title>
     <ns0:link href="https://github.com/tuist/tuist"/>
-    <ns0:updated>2026-12-05T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-06T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/tuist/tuist"&gt;https://github.com/tuist/tuist&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
