@@ -5,15 +5,15 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/v/weekly.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-08T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:vlang:v:1796083200</ns0:id>
+    <ns0:id>urn:github:vlang:v:1796688000</ns0:id>
     <ns0:title>vlang/v</ns0:title>
     <ns0:link href="https://github.com/vlang/v"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/vlang/v"&gt;https://github.com/vlang/v&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; v&lt;/div&gt;
@@ -22,15 +22,15 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:vox-browser:vox:1796083200</ns0:id>
-    <ns0:title>vox-browser/vox</ns0:title>
-    <ns0:link href="https://github.com/vox-browser/vox"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:id>urn:github:vlang:v-analyzer:1796688000</ns0:id>
+    <ns0:title>vlang/v-analyzer</ns0:title>
+    <ns0:link href="https://github.com/vlang/v-analyzer"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/vox-browser/vox"&gt;https://github.com/vox-browser/vox&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/vlang/v-analyzer"&gt;https://github.com/vlang/v-analyzer&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; v&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A new browser engine written 100% in V + UI2&lt;/div&gt;
+&lt;div&gt;The @vlang language server, for all your editing needs like go-to-definition, code completion, type hints, and more.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

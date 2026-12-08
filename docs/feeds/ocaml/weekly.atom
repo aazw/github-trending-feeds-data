@@ -5,15 +5,39 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/ocaml/weekly.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-08T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:bcpierce00:unison:1796083200</ns0:id>
+    <ns0:id>urn:github:AeneasVerif:aeneas:1796688000</ns0:id>
+    <ns0:title>AeneasVerif/aeneas</ns0:title>
+    <ns0:link href="https://github.com/AeneasVerif/aeneas"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/AeneasVerif/aeneas"&gt;https://github.com/AeneasVerif/aeneas&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ocaml&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A verification toolchain for Rust programs&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:MinaProtocol:mina:1796688000</ns0:id>
+    <ns0:title>MinaProtocol/mina</ns0:title>
+    <ns0:link href="https://github.com/MinaProtocol/mina"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/MinaProtocol/mina"&gt;https://github.com/MinaProtocol/mina&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ocaml&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Mina is a cryptocurrency protocol with a constant size blockchain, improving scaling while maintaining decentralization and security.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:bcpierce00:unison:1796688000</ns0:id>
     <ns0:title>bcpierce00/unison</ns0:title>
     <ns0:link href="https://github.com/bcpierce00/unison"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bcpierce00/unison"&gt;https://github.com/bcpierce00/unison&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ocaml&lt;/div&gt;
@@ -22,10 +46,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:janestreet:magic-trace:1796083200</ns0:id>
+    <ns0:id>urn:github:caffeinelabs:motoko:1796688000</ns0:id>
+    <ns0:title>caffeinelabs/motoko</ns0:title>
+    <ns0:link href="https://github.com/caffeinelabs/motoko"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/caffeinelabs/motoko"&gt;https://github.com/caffeinelabs/motoko&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ocaml&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Simple high-level language for writing Internet Computer canisters&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:janestreet:magic-trace:1796688000</ns0:id>
     <ns0:title>janestreet/magic-trace</ns0:title>
     <ns0:link href="https://github.com/janestreet/magic-trace"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/janestreet/magic-trace"&gt;https://github.com/janestreet/magic-trace&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ocaml&lt;/div&gt;
@@ -34,10 +70,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:ocaml:dune:1796083200</ns0:id>
+    <ns0:id>urn:github:meta:infer:1796688000</ns0:id>
+    <ns0:title>meta/infer</ns0:title>
+    <ns0:link href="https://github.com/meta/infer"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/meta/infer"&gt;https://github.com/meta/infer&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ocaml&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A static analyzer for Java, C, C++, and Objective-C&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:ocaml:dune:1796688000</ns0:id>
     <ns0:title>ocaml/dune</ns0:title>
     <ns0:link href="https://github.com/ocaml/dune"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ocaml/dune"&gt;https://github.com/ocaml/dune&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ocaml&lt;/div&gt;
@@ -46,10 +94,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:opengrep:opengrep:1796083200</ns0:id>
+    <ns0:id>urn:github:ocaml:ocaml:1796688000</ns0:id>
+    <ns0:title>ocaml/ocaml</ns0:title>
+    <ns0:link href="https://github.com/ocaml/ocaml"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ocaml/ocaml"&gt;https://github.com/ocaml/ocaml&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ocaml&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;The core OCaml system: compilers, runtime system, base libraries&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:opengrep:opengrep:1796688000</ns0:id>
     <ns0:title>opengrep/opengrep</ns0:title>
     <ns0:link href="https://github.com/opengrep/opengrep"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/opengrep/opengrep"&gt;https://github.com/opengrep/opengrep&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ocaml&lt;/div&gt;
@@ -58,15 +118,27 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:oxcaml:oxcaml:1796083200</ns0:id>
+    <ns0:id>urn:github:oxcaml:oxcaml:1796688000</ns0:id>
     <ns0:title>oxcaml/oxcaml</ns0:title>
     <ns0:link href="https://github.com/oxcaml/oxcaml"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/oxcaml/oxcaml"&gt;https://github.com/oxcaml/oxcaml&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ocaml&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;OCaml - Oxidized!&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:rescript-lang:rescript:1796688000</ns0:id>
+    <ns0:title>rescript-lang/rescript</ns0:title>
+    <ns0:link href="https://github.com/rescript-lang/rescript"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/rescript-lang/rescript"&gt;https://github.com/rescript-lang/rescript&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ocaml&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;ReScript is a robustly typed language that compiles to efficient and human-readable JavaScript.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

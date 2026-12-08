@@ -5,15 +5,27 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/ruby/weekly.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-08T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:Homebrew:homebrew-cask:1796083200</ns0:id>
+    <ns0:id>urn:github:DataDog:dd-trace-rb:1796688000</ns0:id>
+    <ns0:title>DataDog/dd-trace-rb</ns0:title>
+    <ns0:link href="https://github.com/DataDog/dd-trace-rb"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/DataDog/dd-trace-rb"&gt;https://github.com/DataDog/dd-trace-rb&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Datadog's client library for Ruby&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Homebrew:homebrew-cask:1796688000</ns0:id>
     <ns0:title>Homebrew/homebrew-cask</ns0:title>
     <ns0:link href="https://github.com/Homebrew/homebrew-cask"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Homebrew/homebrew-cask"&gt;https://github.com/Homebrew/homebrew-cask&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
@@ -22,34 +34,106 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Homebrew:homebrew-core:1796083200</ns0:id>
-    <ns0:title>Homebrew/homebrew-core</ns0:title>
-    <ns0:link href="https://github.com/Homebrew/homebrew-core"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:id>urn:github:antiwork:gumroad:1796688000</ns0:id>
+    <ns0:title>antiwork/gumroad</ns0:title>
+    <ns0:link href="https://github.com/antiwork/gumroad"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Homebrew/homebrew-core"&gt;https://github.com/Homebrew/homebrew-core&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/antiwork/gumroad"&gt;https://github.com/antiwork/gumroad&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere&lt;/div&gt;
+&lt;div&gt;See what sticks&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:chatwoot:chatwoot:1796083200</ns0:id>
-    <ns0:title>chatwoot/chatwoot</ns0:title>
-    <ns0:link href="https://github.com/chatwoot/chatwoot"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:id>urn:github:chromebrew:chromebrew:1796688000</ns0:id>
+    <ns0:title>chromebrew/chromebrew</ns0:title>
+    <ns0:link href="https://github.com/chromebrew/chromebrew"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/chatwoot/chatwoot"&gt;https://github.com/chatwoot/chatwoot&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/chromebrew/chromebrew"&gt;https://github.com/chromebrew/chromebrew&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬&lt;/div&gt;
+&lt;div&gt;Package manager for Chrome OS&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:forem:forem:1796083200</ns0:id>
+    <ns0:id>urn:github:citation-style-language:styles:1796688000</ns0:id>
+    <ns0:title>citation-style-language/styles</ns0:title>
+    <ns0:link href="https://github.com/citation-style-language/styles"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/citation-style-language/styles"&gt;https://github.com/citation-style-language/styles&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Official repository for Citation Style Language (CSL) citation styles.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:dependabot:dependabot-core:1796688000</ns0:id>
+    <ns0:title>dependabot/dependabot-core</ns0:title>
+    <ns0:link href="https://github.com/dependabot/dependabot-core"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/dependabot/dependabot-core"&gt;https://github.com/dependabot/dependabot-core&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;🤖 Dependabot's core logic for creating update PRs.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:discourse:discourse:1796688000</ns0:id>
+    <ns0:title>discourse/discourse</ns0:title>
+    <ns0:link href="https://github.com/discourse/discourse"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/discourse/discourse"&gt;https://github.com/discourse/discourse&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A platform for community discussion. Free, open, simple.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:docusealco:docuseal:1796688000</ns0:id>
+    <ns0:title>docusealco/docuseal</ns0:title>
+    <ns0:link href="https://github.com/docusealco/docuseal"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/docusealco/docuseal"&gt;https://github.com/docusealco/docuseal&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Open source DocuSign alternative. Create, fill, and sign digital documents ✍️&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:endoflife-date:endoflife.date:1796688000</ns0:id>
+    <ns0:title>endoflife-date/endoflife.date</ns0:title>
+    <ns0:link href="https://github.com/endoflife-date/endoflife.date"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/endoflife-date/endoflife.date"&gt;https://github.com/endoflife-date/endoflife.date&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Informative site with EoL dates of everything&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:eventmachine:eventmachine:1796688000</ns0:id>
+    <ns0:title>eventmachine/eventmachine</ns0:title>
+    <ns0:link href="https://github.com/eventmachine/eventmachine"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/eventmachine/eventmachine"&gt;https://github.com/eventmachine/eventmachine&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;EventMachine: fast, simple event-processing library for Ruby programs&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:forem:forem:1796688000</ns0:id>
     <ns0:title>forem/forem</ns0:title>
     <ns0:link href="https://github.com/forem/forem"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/forem/forem"&gt;https://github.com/forem/forem&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
@@ -58,10 +142,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:freeCodeCamp:devdocs:1796083200</ns0:id>
+    <ns0:id>urn:github:freeCodeCamp:devdocs:1796688000</ns0:id>
     <ns0:title>freeCodeCamp/devdocs</ns0:title>
     <ns0:link href="https://github.com/freeCodeCamp/devdocs"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/freeCodeCamp/devdocs"&gt;https://github.com/freeCodeCamp/devdocs&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
@@ -70,10 +154,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:github-linguist:linguist:1796083200</ns0:id>
+    <ns0:id>urn:github:github-linguist:linguist:1796688000</ns0:id>
     <ns0:title>github-linguist/linguist</ns0:title>
     <ns0:link href="https://github.com/github-linguist/linguist"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/github-linguist/linguist"&gt;https://github.com/github-linguist/linguist&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
@@ -82,22 +166,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:jekyll:jekyll:1796083200</ns0:id>
-    <ns0:title>jekyll/jekyll</ns0:title>
-    <ns0:link href="https://github.com/jekyll/jekyll"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/jekyll/jekyll"&gt;https://github.com/jekyll/jekyll&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;🌐 Jekyll is a blog-aware static site generator in Ruby&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:mastodon:mastodon:1796083200</ns0:id>
+    <ns0:id>urn:github:mastodon:mastodon:1796688000</ns0:id>
     <ns0:title>mastodon/mastodon</ns0:title>
     <ns0:link href="https://github.com/mastodon/mastodon"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mastodon/mastodon"&gt;https://github.com/mastodon/mastodon&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
@@ -106,22 +178,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:opf:openproject:1796083200</ns0:id>
-    <ns0:title>opf/openproject</ns0:title>
-    <ns0:link href="https://github.com/opf/openproject"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:id>urn:github:openstreetmap:openstreetmap-website:1796688000</ns0:id>
+    <ns0:title>openstreetmap/openstreetmap-website</ns0:title>
+    <ns0:link href="https://github.com/openstreetmap/openstreetmap-website"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/opf/openproject"&gt;https://github.com/opf/openproject&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/openstreetmap/openstreetmap-website"&gt;https://github.com/openstreetmap/openstreetmap-website&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub&lt;/div&gt;
+&lt;div&gt;The Rails application that powers OpenStreetMap&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:otwcode:otwarchive:1796083200</ns0:id>
+    <ns0:id>urn:github:otwcode:otwarchive:1796688000</ns0:id>
     <ns0:title>otwcode/otwarchive</ns0:title>
     <ns0:link href="https://github.com/otwcode/otwarchive"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/otwcode/otwarchive"&gt;https://github.com/otwcode/otwarchive&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
@@ -130,34 +202,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:puma:puma:1796083200</ns0:id>
-    <ns0:title>puma/puma</ns0:title>
-    <ns0:link href="https://github.com/puma/puma"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:id>urn:github:ruby:gem_rbs_collection:1796688000</ns0:id>
+    <ns0:title>ruby/gem_rbs_collection</ns0:title>
+    <ns0:link href="https://github.com/ruby/gem_rbs_collection"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/puma/puma"&gt;https://github.com/puma/puma&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ruby/gem_rbs_collection"&gt;https://github.com/ruby/gem_rbs_collection&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A Ruby/Rack web server built for parallelism&lt;/div&gt;
+&lt;div&gt;A collection of RBS for gems.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:rapid7:metasploit-framework:1796083200</ns0:id>
-    <ns0:title>rapid7/metasploit-framework</ns0:title>
-    <ns0:link href="https://github.com/rapid7/metasploit-framework"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/rapid7/metasploit-framework"&gt;https://github.com/rapid7/metasploit-framework&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Metasploit Framework&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:ruby:ruby:1796083200</ns0:id>
+    <ns0:id>urn:github:ruby:ruby:1796688000</ns0:id>
     <ns0:title>ruby/ruby</ns0:title>
     <ns0:link href="https://github.com/ruby/ruby"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ruby/ruby"&gt;https://github.com/ruby/ruby&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
@@ -166,15 +226,51 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:we-promise:sure:1796083200</ns0:id>
-    <ns0:title>we-promise/sure</ns0:title>
-    <ns0:link href="https://github.com/we-promise/sure"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:id>urn:github:spree:spree:1796688000</ns0:id>
+    <ns0:title>spree/spree</ns0:title>
+    <ns0:link href="https://github.com/spree/spree"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/we-promise/sure"&gt;https://github.com/we-promise/sure&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/spree/spree"&gt;https://github.com/spree/spree&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;The personal finance app for everyone (by everyone)&lt;/div&gt;
+&lt;div&gt;Open Source Platform for DTC, B2B Commerce, Marketplaces &amp; Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:stripe:stripe-ruby:1796688000</ns0:id>
+    <ns0:title>stripe/stripe-ruby</ns0:title>
+    <ns0:link href="https://github.com/stripe/stripe-ruby"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/stripe/stripe-ruby"&gt;https://github.com/stripe/stripe-ruby&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Ruby library for the Stripe API.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:tmm1:rbtrace:1796688000</ns0:id>
+    <ns0:title>tmm1/rbtrace</ns0:title>
+    <ns0:link href="https://github.com/tmm1/rbtrace"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/tmm1/rbtrace"&gt;https://github.com/tmm1/rbtrace&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;like strace, but for ruby code&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:ubicloud:ubicloud:1796688000</ns0:id>
+    <ns0:title>ubicloud/ubicloud</ns0:title>
+    <ns0:link href="https://github.com/ubicloud/ubicloud"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ubicloud/ubicloud"&gt;https://github.com/ubicloud/ubicloud&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed Postgres, K8s, AI inference, and IAM services.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

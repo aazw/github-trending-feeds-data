@@ -5,15 +5,15 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/perl/weekly.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-08T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:AlDanial:cloc:1796083200</ns0:id>
+    <ns0:id>urn:github:AlDanial:cloc:1796688000</ns0:id>
     <ns0:title>AlDanial/cloc</ns0:title>
     <ns0:link href="https://github.com/AlDanial/cloc"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/AlDanial/cloc"&gt;https://github.com/AlDanial/cloc&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; perl&lt;/div&gt;
@@ -22,10 +22,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:OpenKore:openkore:1796083200</ns0:id>
+    <ns0:id>urn:github:Difegue:LANraragi:1796688000</ns0:id>
+    <ns0:title>Difegue/LANraragi</ns0:title>
+    <ns0:link href="https://github.com/Difegue/LANraragi"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Difegue/LANraragi"&gt;https://github.com/Difegue/LANraragi&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; perl&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Web application for archival and reading of manga/doujinshi. Lightweight and Docker-ready for NAS/servers.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:OpenKore:openkore:1796688000</ns0:id>
     <ns0:title>OpenKore/openkore</ns0:title>
     <ns0:link href="https://github.com/OpenKore/openkore"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/OpenKore/openkore"&gt;https://github.com/OpenKore/openkore&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; perl&lt;/div&gt;
@@ -34,10 +46,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:brendangregg:FlameGraph:1796083200</ns0:id>
+    <ns0:id>urn:github:Perl:perl5:1796688000</ns0:id>
+    <ns0:title>Perl/perl5</ns0:title>
+    <ns0:link href="https://github.com/Perl/perl5"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Perl/perl5"&gt;https://github.com/Perl/perl5&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; perl&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;🐪 The Perl programming language&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:brendangregg:FlameGraph:1796688000</ns0:id>
     <ns0:title>brendangregg/FlameGraph</ns0:title>
     <ns0:link href="https://github.com/brendangregg/FlameGraph"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/brendangregg/FlameGraph"&gt;https://github.com/brendangregg/FlameGraph&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; perl&lt;/div&gt;
@@ -46,22 +70,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:docker-library:repo-info:1796083200</ns0:id>
-    <ns0:title>docker-library/repo-info</ns0:title>
-    <ns0:link href="https://github.com/docker-library/repo-info"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/docker-library/repo-info"&gt;https://github.com/docker-library/repo-info&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; perl&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Extended information (especially license and layer details) about the published Official Images&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:exiftool:exiftool:1796083200</ns0:id>
+    <ns0:id>urn:github:exiftool:exiftool:1796688000</ns0:id>
     <ns0:title>exiftool/exiftool</ns0:title>
     <ns0:link href="https://github.com/exiftool/exiftool"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/exiftool/exiftool"&gt;https://github.com/exiftool/exiftool&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; perl&lt;/div&gt;
@@ -70,10 +82,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:glpi-project:glpi-agent:1796083200</ns0:id>
+    <ns0:id>urn:github:glpi-project:glpi-agent:1796688000</ns0:id>
     <ns0:title>glpi-project/glpi-agent</ns0:title>
     <ns0:link href="https://github.com/glpi-project/glpi-agent"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/glpi-project/glpi-agent"&gt;https://github.com/glpi-project/glpi-agent&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; perl&lt;/div&gt;
@@ -82,15 +94,51 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:netdisco:netdisco:1796083200</ns0:id>
-    <ns0:title>netdisco/netdisco</ns0:title>
-    <ns0:link href="https://github.com/netdisco/netdisco"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:id>urn:github:holzschu:a-shell:1796688000</ns0:id>
+    <ns0:title>holzschu/a-shell</ns0:title>
+    <ns0:link href="https://github.com/holzschu/a-shell"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/netdisco/netdisco"&gt;https://github.com/netdisco/netdisco&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/holzschu/a-shell"&gt;https://github.com/holzschu/a-shell&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; perl&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A web-based network management tool.&lt;/div&gt;
+&lt;div&gt;A terminal for iOS, with multiple windows&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:theos:logos:1796688000</ns0:id>
+    <ns0:title>theos/logos</ns0:title>
+    <ns0:link href="https://github.com/theos/logos"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/theos/logos"&gt;https://github.com/theos/logos&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; perl&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Preprocessor that simplifies Objective-C hooking.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:yaml:yaml-test-suite:1796688000</ns0:id>
+    <ns0:title>yaml/yaml-test-suite</ns0:title>
+    <ns0:link href="https://github.com/yaml/yaml-test-suite"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/yaml/yaml-test-suite"&gt;https://github.com/yaml/yaml-test-suite&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; perl&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Comprehensive, language independent Test Suite for YAML&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:znuny:Znuny:1796688000</ns0:id>
+    <ns0:title>znuny/Znuny</ns0:title>
+    <ns0:link href="https://github.com/znuny/Znuny"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/znuny/Znuny"&gt;https://github.com/znuny/Znuny&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; perl&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Znuny is a free, open-source, and versatile web-based ticketing system for Customer Service, Help Desk, IT Service Management, and more. It is built for transparency and long-term sustainability and is highly tailorable to your organization's needs.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

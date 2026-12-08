@@ -5,51 +5,87 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/hcl/weekly.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-08T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:GoogleCloudPlatform:cloud-foundation-fabric:1796083200</ns0:id>
-    <ns0:title>GoogleCloudPlatform/cloud-foundation-fabric</ns0:title>
-    <ns0:link href="https://github.com/GoogleCloudPlatform/cloud-foundation-fabric"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:id>urn:github:bridgecrewio:checkov-action:1796688000</ns0:id>
+    <ns0:title>bridgecrewio/checkov-action</ns0:title>
+    <ns0:link href="https://github.com/bridgecrewio/checkov-action"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/GoogleCloudPlatform/cloud-foundation-fabric"&gt;https://github.com/GoogleCloudPlatform/cloud-foundation-fabric&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bridgecrewio/checkov-action"&gt;https://github.com/bridgecrewio/checkov-action&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;End-to-end modular samples and landing zones toolkit for Terraform on GCP.&lt;/div&gt;
+&lt;div&gt;This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:cloudposse:terraform-aws-security-group:1796083200</ns0:id>
-    <ns0:title>cloudposse/terraform-aws-security-group</ns0:title>
-    <ns0:link href="https://github.com/cloudposse/terraform-aws-security-group"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:id>urn:github:cloudposse:terraform-aws-ecs-container-definition:1796688000</ns0:id>
+    <ns0:title>cloudposse/terraform-aws-ecs-container-definition</ns0:title>
+    <ns0:link href="https://github.com/cloudposse/terraform-aws-ecs-container-definition"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/cloudposse/terraform-aws-security-group"&gt;https://github.com/cloudposse/terraform-aws-security-group&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/cloudposse/terraform-aws-ecs-container-definition"&gt;https://github.com/cloudposse/terraform-aws-ecs-container-definition&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Terraform module to provision an AWS Security Group&lt;/div&gt;
+&lt;div&gt;Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:techiescamp:devops-projects:1796083200</ns0:id>
-    <ns0:title>techiescamp/devops-projects</ns0:title>
-    <ns0:link href="https://github.com/techiescamp/devops-projects"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:id>urn:github:cloudposse:terraform-aws-iam-s3-user:1796688000</ns0:id>
+    <ns0:title>cloudposse/terraform-aws-iam-s3-user</ns0:title>
+    <ns0:link href="https://github.com/cloudposse/terraform-aws-iam-s3-user"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/techiescamp/devops-projects"&gt;https://github.com/techiescamp/devops-projects&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/cloudposse/terraform-aws-iam-s3-user"&gt;https://github.com/cloudposse/terraform-aws-iam-s3-user&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;DevOps Real World Projects for Aspiring DevOps Engineers [Beginner to Advanced]&lt;/div&gt;
+&lt;div&gt;Terraform module to provision a basic IAM user with permissions to access S3 resources, e.g. to give the user read/write/delete access to the objects in an S3 bucket&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:terraform-aws-modules:terraform-aws-eks:1796083200</ns0:id>
+    <ns0:id>urn:github:cloudposse:terraform-yaml-config:1796688000</ns0:id>
+    <ns0:title>cloudposse/terraform-yaml-config</ns0:title>
+    <ns0:link href="https://github.com/cloudposse/terraform-yaml-config"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/cloudposse/terraform-yaml-config"&gt;https://github.com/cloudposse/terraform-yaml-config&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Terraform module to convert local and remote YAML configuration templates into Terraform lists and maps&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:ministryofjustice:cloud-platform-environments:1796688000</ns0:id>
+    <ns0:title>ministryofjustice/cloud-platform-environments</ns0:title>
+    <ns0:link href="https://github.com/ministryofjustice/cloud-platform-environments"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ministryofjustice/cloud-platform-environments"&gt;https://github.com/ministryofjustice/cloud-platform-environments&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Environment configuration for the Cloud Platform&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:semgrep:semgrep-rules:1796688000</ns0:id>
+    <ns0:title>semgrep/semgrep-rules</ns0:title>
+    <ns0:link href="https://github.com/semgrep/semgrep-rules"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/semgrep/semgrep-rules"&gt;https://github.com/semgrep/semgrep-rules&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:terraform-aws-modules:terraform-aws-eks:1796688000</ns0:id>
     <ns0:title>terraform-aws-modules/terraform-aws-eks</ns0:title>
     <ns0:link href="https://github.com/terraform-aws-modules/terraform-aws-eks"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/terraform-aws-modules/terraform-aws-eks"&gt;https://github.com/terraform-aws-modules/terraform-aws-eks&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
@@ -58,34 +94,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:terraform-aws-modules:terraform-aws-eks-pod-identity:1796083200</ns0:id>
-    <ns0:title>terraform-aws-modules/terraform-aws-eks-pod-identity</ns0:title>
-    <ns0:link href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity"&gt;https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Terraform module to create AWS EKS Pod Identity resources 🇺🇦&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:terraform-aws-modules:terraform-aws-elasticache:1796083200</ns0:id>
-    <ns0:title>terraform-aws-modules/terraform-aws-elasticache</ns0:title>
-    <ns0:link href="https://github.com/terraform-aws-modules/terraform-aws-elasticache"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/terraform-aws-modules/terraform-aws-elasticache"&gt;https://github.com/terraform-aws-modules/terraform-aws-elasticache&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Terraform module to create AWS ElastiCache resources 🇺🇦&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:terraform-aws-modules:terraform-aws-vpc:1796083200</ns0:id>
+    <ns0:id>urn:github:terraform-aws-modules:terraform-aws-vpc:1796688000</ns0:id>
     <ns0:title>terraform-aws-modules/terraform-aws-vpc</ns0:title>
     <ns0:link href="https://github.com/terraform-aws-modules/terraform-aws-vpc"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/terraform-aws-modules/terraform-aws-vpc"&gt;https://github.com/terraform-aws-modules/terraform-aws-vpc&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
@@ -94,15 +106,15 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:terraform-google-modules:terraform-google-project-factory:1796083200</ns0:id>
-    <ns0:title>terraform-google-modules/terraform-google-project-factory</ns0:title>
-    <ns0:link href="https://github.com/terraform-google-modules/terraform-google-project-factory"/>
-    <ns0:updated>2026-12-01T00:00:00</ns0:updated>
+    <ns0:id>urn:github:terraform-google-modules:terraform-google-kubernetes-engine:1796688000</ns0:id>
+    <ns0:title>terraform-google-modules/terraform-google-kubernetes-engine</ns0:title>
+    <ns0:link href="https://github.com/terraform-google-modules/terraform-google-kubernetes-engine"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/terraform-google-modules/terraform-google-project-factory"&gt;https://github.com/terraform-google-modules/terraform-google-project-factory&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/terraform-google-modules/terraform-google-kubernetes-engine"&gt;https://github.com/terraform-google-modules/terraform-google-kubernetes-engine&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Creates an opinionated Google Cloud project by using Shared VPC, IAM, and Google Cloud APIs&lt;/div&gt;
+&lt;div&gt;Configures opinionated GKE clusters&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

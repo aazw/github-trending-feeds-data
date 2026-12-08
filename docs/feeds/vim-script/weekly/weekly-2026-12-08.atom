@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom" xml:lang="en">
+  <ns0:id>https://aazw.github.io/github-trending-feeds/feeds/vim-script/weekly.atom</ns0:id>
+  <ns0:title>GitHub Trending - vim-script (weekly)</ns0:title>
+  <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/vim-script/weekly.atom" rel="self"/>
+  <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
+  <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
+  <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+  <ns0:author>
+    <ns0:name>aazw</ns0:name>
+  </ns0:author>
+  <ns0:entry>
+    <ns0:id>urn:github:VundleVim:Vundle.vim:1796688000</ns0:id>
+    <ns0:title>VundleVim/Vundle.vim</ns0:title>
+    <ns0:link href="https://github.com/VundleVim/Vundle.vim"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/VundleVim/Vundle.vim"&gt;https://github.com/VundleVim/Vundle.vim&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vim-script&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Vundle, the plug-in manager for Vim&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:github:copilot.vim:1796688000</ns0:id>
+    <ns0:title>github/copilot.vim</ns0:title>
+    <ns0:link href="https://github.com/github/copilot.vim"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/github/copilot.vim"&gt;https://github.com/github/copilot.vim&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vim-script&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Neovim plugin for GitHub Copilot&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:junegunn:vim-plug:1796688000</ns0:id>
+    <ns0:title>junegunn/vim-plug</ns0:title>
+    <ns0:link href="https://github.com/junegunn/vim-plug"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/junegunn/vim-plug"&gt;https://github.com/junegunn/vim-plug&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vim-script&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;🌺 Minimalist Vim Plugin Manager&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:kristijanhusak:vim-dadbod-ui:1796688000</ns0:id>
+    <ns0:title>kristijanhusak/vim-dadbod-ui</ns0:title>
+    <ns0:link href="https://github.com/kristijanhusak/vim-dadbod-ui"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/kristijanhusak/vim-dadbod-ui"&gt;https://github.com/kristijanhusak/vim-dadbod-ui&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vim-script&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Simple UI for https://github.com/tpope/vim-dadbod&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:neovim:neovim:1796688000</ns0:id>
+    <ns0:title>neovim/neovim</ns0:title>
+    <ns0:link href="https://github.com/neovim/neovim"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/neovim/neovim"&gt;https://github.com/neovim/neovim&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vim-script&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Vim-fork focused on extensibility and usability&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:preservim:nerdcommenter:1796688000</ns0:id>
+    <ns0:title>preservim/nerdcommenter</ns0:title>
+    <ns0:link href="https://github.com/preservim/nerdcommenter"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/preservim/nerdcommenter"&gt;https://github.com/preservim/nerdcommenter&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vim-script&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Vim plugin for intensely nerdy commenting powers&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:vim-airline:vim-airline-themes:1796688000</ns0:id>
+    <ns0:title>vim-airline/vim-airline-themes</ns0:title>
+    <ns0:link href="https://github.com/vim-airline/vim-airline-themes"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/vim-airline/vim-airline-themes"&gt;https://github.com/vim-airline/vim-airline-themes&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vim-script&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A collection of themes for vim-airline&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:vim-test:vim-test:1796688000</ns0:id>
+    <ns0:title>vim-test/vim-test</ns0:title>
+    <ns0:link href="https://github.com/vim-test/vim-test"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/vim-test/vim-test"&gt;https://github.com/vim-test/vim-test&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vim-script&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Run your tests at the speed of thought&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:vim:vim:1796688000</ns0:id>
+    <ns0:title>vim/vim</ns0:title>
+    <ns0:link href="https://github.com/vim/vim"/>
+    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/vim/vim"&gt;https://github.com/vim/vim&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vim-script&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;The official Vim repository&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+</ns0:feed>
