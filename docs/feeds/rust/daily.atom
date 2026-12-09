@@ -5,51 +5,27 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/rust/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-09T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:GeorgeXie2333:usque-app:1796688000</ns0:id>
-    <ns0:title>GeorgeXie2333/usque-app</ns0:title>
-    <ns0:link href="https://github.com/GeorgeXie2333/usque-app"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:BurntSushi:ripgrep:1796774400</ns0:id>
+    <ns0:title>BurntSushi/ripgrep</ns0:title>
+    <ns0:link href="https://github.com/BurntSushi/ripgrep"/>
+    <ns0:updated>2026-12-09T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/GeorgeXie2333/usque-app"&gt;https://github.com/GeorgeXie2333/usque-app&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/BurntSushi/ripgrep"&gt;https://github.com/BurntSushi/ripgrep&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.&lt;/div&gt;
+&lt;div&gt;ripgrep recursively searches directories for a regex pattern while respecting your gitignore&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:dmtrKovalenko:fframes:1796688000</ns0:id>
-    <ns0:title>dmtrKovalenko/fframes</ns0:title>
-    <ns0:link href="https://github.com/dmtrKovalenko/fframes"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/dmtrKovalenko/fframes"&gt;https://github.com/dmtrKovalenko/fframes&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;programmatic video rendering framework that is actually fast&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:donutbrowser:donutbrowser:1796688000</ns0:id>
-    <ns0:title>donutbrowser/donutbrowser</ns0:title>
-    <ns0:link href="https://github.com/donutbrowser/donutbrowser"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/donutbrowser/donutbrowser"&gt;https://github.com/donutbrowser/donutbrowser&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;The Most Private Anti-Detect Browser 🍩&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:flectar:mail:1796688000</ns0:id>
+    <ns0:id>urn:github:flectar:mail:1796774400</ns0:id>
     <ns0:title>flectar/mail</ns0:title>
     <ns0:link href="https://github.com/flectar/mail"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-09T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/flectar/mail"&gt;https://github.com/flectar/mail&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
@@ -58,10 +34,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:magnitudedev:magnitude:1796688000</ns0:id>
+    <ns0:id>urn:github:hyperium:hyper:1796774400</ns0:id>
+    <ns0:title>hyperium/hyper</ns0:title>
+    <ns0:link href="https://github.com/hyperium/hyper"/>
+    <ns0:updated>2026-12-09T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/hyperium/hyper"&gt;https://github.com/hyperium/hyper&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;An HTTP library for Rust&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:magnitudedev:magnitude:1796774400</ns0:id>
     <ns0:title>magnitudedev/magnitude</ns0:title>
     <ns0:link href="https://github.com/magnitudedev/magnitude"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-09T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/magnitudedev/magnitude"&gt;https://github.com/magnitudedev/magnitude&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
@@ -70,22 +58,58 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:storytold:photocraft:1796688000</ns0:id>
-    <ns0:title>storytold/photocraft</ns0:title>
-    <ns0:link href="https://github.com/storytold/photocraft"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:matthart1983:netwatch:1796774400</ns0:id>
+    <ns0:title>matthart1983/netwatch</ns0:title>
+    <ns0:link href="https://github.com/matthart1983/netwatch"/>
+    <ns0:updated>2026-12-09T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/storytold/photocraft"&gt;https://github.com/storytold/photocraft&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/matthart1983/netwatch"&gt;https://github.com/matthart1983/netwatch&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;PhotoCraft: An open-source photo editor written from scratch in pure Rust&lt;/div&gt;
+&lt;div&gt;Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:trycua:cua:1796688000</ns0:id>
+    <ns0:id>urn:github:rust-lang:cargo:1796774400</ns0:id>
+    <ns0:title>rust-lang/cargo</ns0:title>
+    <ns0:link href="https://github.com/rust-lang/cargo"/>
+    <ns0:updated>2026-12-09T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/rust-lang/cargo"&gt;https://github.com/rust-lang/cargo&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;The Rust package manager&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:rust-lang:rust:1796774400</ns0:id>
+    <ns0:title>rust-lang/rust</ns0:title>
+    <ns0:link href="https://github.com/rust-lang/rust"/>
+    <ns0:updated>2026-12-09T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/rust-lang/rust"&gt;https://github.com/rust-lang/rust&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Empowering everyone to build reliable and efficient software.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:rustdesk:rustdesk:1796774400</ns0:id>
+    <ns0:title>rustdesk/rustdesk</ns0:title>
+    <ns0:link href="https://github.com/rustdesk/rustdesk"/>
+    <ns0:updated>2026-12-09T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/rustdesk/rustdesk"&gt;https://github.com/rustdesk/rustdesk&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:trycua:cua:1796774400</ns0:id>
     <ns0:title>trycua/cua</ns0:title>
     <ns0:link href="https://github.com/trycua/cua"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-09T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/trycua/cua"&gt;https://github.com/trycua/cua&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
@@ -94,15 +118,15 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:trymirai:uzu:1796688000</ns0:id>
-    <ns0:title>trymirai/uzu</ns0:title>
-    <ns0:link href="https://github.com/trymirai/uzu"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:vercel:turborepo:1796774400</ns0:id>
+    <ns0:title>vercel/turborepo</ns0:title>
+    <ns0:link href="https://github.com/vercel/turborepo"/>
+    <ns0:updated>2026-12-09T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/trymirai/uzu"&gt;https://github.com/trymirai/uzu&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/vercel/turborepo"&gt;https://github.com/vercel/turborepo&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A high-performance inference engine for AI models&lt;/div&gt;
+&lt;div&gt;The build system for coding agents.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>
