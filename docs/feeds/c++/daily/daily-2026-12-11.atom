@@ -1,0 +1,204 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom" xml:lang="en">
+  <ns0:id>https://aazw.github.io/github-trending-feeds/feeds/c++/daily.atom</ns0:id>
+  <ns0:title>GitHub Trending - c++ (daily)</ns0:title>
+  <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/c++/daily.atom" rel="self"/>
+  <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
+  <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
+  <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+  <ns0:author>
+    <ns0:name>aazw</ns0:name>
+  </ns0:author>
+  <ns0:entry>
+    <ns0:id>urn:github:ArduPilot:ardupilot:1796947200</ns0:id>
+    <ns0:title>ArduPilot/ardupilot</ns0:title>
+    <ns0:link href="https://github.com/ArduPilot/ardupilot"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ArduPilot/ardupilot"&gt;https://github.com/ArduPilot/ardupilot&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;ArduPlane, ArduCopter, ArduRover, ArduSub source&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:JakeATX:llamAmpere:1796947200</ns0:id>
+    <ns0:title>JakeATX/llamAmpere</ns0:title>
+    <ns0:link href="https://github.com/JakeATX/llamAmpere"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/JakeATX/llamAmpere"&gt;https://github.com/JakeATX/llamAmpere&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp=1): 340TPS (5.9K prefill) at 100k depth on qwen4 35a3b; 120+ tok/s at 100k depth for qwen 27b; Supports low memory (8-12gb) configs for 200k+ ctx. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS @100k depth&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:LingCore:WinShun:1796947200</ns0:id>
+    <ns0:title>LingCore/WinShun</ns0:title>
+    <ns0:link href="https://github.com/LingCore/WinShun"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/LingCore/WinShun"&gt;https://github.com/LingCore/WinShun&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:aseprite:aseprite:1796947200</ns0:id>
+    <ns0:title>aseprite/aseprite</ns0:title>
+    <ns0:link href="https://github.com/aseprite/aseprite"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/aseprite/aseprite"&gt;https://github.com/aseprite/aseprite&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Animated sprite editor &amp; pixel art tool (Windows, macOS, Linux)&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:google:googletest:1796947200</ns0:id>
+    <ns0:title>google/googletest</ns0:title>
+    <ns0:link href="https://github.com/google/googletest"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/google/googletest"&gt;https://github.com/google/googletest&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;GoogleTest - Google Testing and Mocking Framework&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:incoai:splash:1796947200</ns0:id>
+    <ns0:title>incoai/splash</ns0:title>
+    <ns0:link href="https://github.com/incoai/splash"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/incoai/splash"&gt;https://github.com/incoai/splash&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A local inference engine for Apple silicon, built around the model.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:jesdga95:basalt:1796947200</ns0:id>
+    <ns0:title>jesdga95/basalt</ns0:title>
+    <ns0:link href="https://github.com/jesdga95/basalt"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/jesdga95/basalt"&gt;https://github.com/jesdga95/basalt&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Local inference engine optimized for NVIDIA Blackwell&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:kvcache-ai:Mooncake:1796947200</ns0:id>
+    <ns0:title>kvcache-ai/Mooncake</ns0:title>
+    <ns0:link href="https://github.com/kvcache-ai/Mooncake"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/kvcache-ai/Mooncake"&gt;https://github.com/kvcache-ai/Mooncake&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:man-group:ArcticDB:1796947200</ns0:id>
+    <ns0:title>man-group/ArcticDB</ns0:title>
+    <ns0:link href="https://github.com/man-group/ArcticDB"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/man-group/ArcticDB"&gt;https://github.com/man-group/ArcticDB&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:noctalia-dev:noctalia:1796947200</ns0:id>
+    <ns0:title>noctalia-dev/noctalia</ns0:title>
+    <ns0:link href="https://github.com/noctalia-dev/noctalia"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/noctalia-dev/noctalia"&gt;https://github.com/noctalia-dev/noctalia&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A sleek, customizable desktop shell crafted for Wayland.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:noctalia-dev:umbriel:1796947200</ns0:id>
+    <ns0:title>noctalia-dev/umbriel</ns0:title>
+    <ns0:link href="https://github.com/noctalia-dev/umbriel"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/noctalia-dev/umbriel"&gt;https://github.com/noctalia-dev/umbriel&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:optiscaler:OptiScaler:1796947200</ns0:id>
+    <ns0:title>optiscaler/OptiScaler</ns0:title>
+    <ns0:link href="https://github.com/optiscaler/OptiScaler"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/optiscaler/OptiScaler"&gt;https://github.com/optiscaler/OptiScaler&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:phforner0:Xendroid-Plus:1796947200</ns0:id>
+    <ns0:title>phforner0/Xendroid-Plus</ns0:title>
+    <ns0:link href="https://github.com/phforner0/Xendroid-Plus"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/phforner0/Xendroid-Plus"&gt;https://github.com/phforner0/Xendroid-Plus&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It expands on the original project with a focus on better performance, broader game compatibility, improved graphics and audio, and a more polished user experience.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:protocolbuffers:protobuf:1796947200</ns0:id>
+    <ns0:title>protocolbuffers/protobuf</ns0:title>
+    <ns0:link href="https://github.com/protocolbuffers/protobuf"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/protocolbuffers/protobuf"&gt;https://github.com/protocolbuffers/protobuf&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Protocol Buffers - Google's data interchange format&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:simplefoc:Arduino-FOC:1796947200</ns0:id>
+    <ns0:title>simplefoc/Arduino-FOC</ns0:title>
+    <ns0:link href="https://github.com/simplefoc/Arduino-FOC"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/simplefoc/Arduino-FOC"&gt;https://github.com/simplefoc/Arduino-FOC&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Arduino FOC for BLDC and Stepper motors - Arduino Based Field Oriented Control Algorithm Library&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:zeux:meshoptimizer:1796947200</ns0:id>
+    <ns0:title>zeux/meshoptimizer</ns0:title>
+    <ns0:link href="https://github.com/zeux/meshoptimizer"/>
+    <ns0:updated>2026-12-11T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/zeux/meshoptimizer"&gt;https://github.com/zeux/meshoptimizer&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Mesh optimization library that makes meshes smaller and faster to render&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+</ns0:feed>
