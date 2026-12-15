@@ -5,99 +5,51 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/hcl/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-14T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-15T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:Azure:terraform-azurerm-avm-res-keyvault-vault:1797206400</ns0:id>
-    <ns0:title>Azure/terraform-azurerm-avm-res-keyvault-vault</ns0:title>
-    <ns0:link href="https://github.com/Azure/terraform-azurerm-avm-res-keyvault-vault"/>
-    <ns0:updated>2026-12-14T00:00:00</ns0:updated>
+    <ns0:id>urn:github:GoogleCloudPlatform:cloud-foundation-fabric:1797292800</ns0:id>
+    <ns0:title>GoogleCloudPlatform/cloud-foundation-fabric</ns0:title>
+    <ns0:link href="https://github.com/GoogleCloudPlatform/cloud-foundation-fabric"/>
+    <ns0:updated>2026-12-15T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Azure/terraform-azurerm-avm-res-keyvault-vault"&gt;https://github.com/Azure/terraform-azurerm-avm-res-keyvault-vault&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/GoogleCloudPlatform/cloud-foundation-fabric"&gt;https://github.com/GoogleCloudPlatform/cloud-foundation-fabric&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Terraform Azure Verified Resource Module for Key Vault&lt;/div&gt;
+&lt;div&gt;End-to-end modular samples and landing zones toolkit for Terraform on GCP.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Azure:terraform-azurerm-avm-res-storage-storageaccount:1797206400</ns0:id>
-    <ns0:title>Azure/terraform-azurerm-avm-res-storage-storageaccount</ns0:title>
-    <ns0:link href="https://github.com/Azure/terraform-azurerm-avm-res-storage-storageaccount"/>
-    <ns0:updated>2026-12-14T00:00:00</ns0:updated>
+    <ns0:id>urn:github:bridgecrewio:checkov-action:1797292800</ns0:id>
+    <ns0:title>bridgecrewio/checkov-action</ns0:title>
+    <ns0:link href="https://github.com/bridgecrewio/checkov-action"/>
+    <ns0:updated>2026-12-15T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Azure/terraform-azurerm-avm-res-storage-storageaccount"&gt;https://github.com/Azure/terraform-azurerm-avm-res-storage-storageaccount&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bridgecrewio/checkov-action"&gt;https://github.com/bridgecrewio/checkov-action&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Terraform Azure Verified Resource Module for Storage Account&lt;/div&gt;
+&lt;div&gt;This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:GoogleCloudPlatform:terraform-google-secret-manager:1797206400</ns0:id>
-    <ns0:title>GoogleCloudPlatform/terraform-google-secret-manager</ns0:title>
-    <ns0:link href="https://github.com/GoogleCloudPlatform/terraform-google-secret-manager"/>
-    <ns0:updated>2026-12-14T00:00:00</ns0:updated>
+    <ns0:id>urn:github:iam-veeramalla:ultimate-devops-project-aws:1797292800</ns0:id>
+    <ns0:title>iam-veeramalla/ultimate-devops-project-aws</ns0:title>
+    <ns0:link href="https://github.com/iam-veeramalla/ultimate-devops-project-aws"/>
+    <ns0:updated>2026-12-15T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/GoogleCloudPlatform/terraform-google-secret-manager"&gt;https://github.com/GoogleCloudPlatform/terraform-google-secret-manager&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/iam-veeramalla/ultimate-devops-project-aws"&gt;https://github.com/iam-veeramalla/ultimate-devops-project-aws&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Creates one or more Google Secret Manager secrets and manages basic permissions for them&lt;/div&gt;
+&lt;div&gt;End to End DevOps project&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:chainguard-images:images:1797206400</ns0:id>
-    <ns0:title>chainguard-images/images</ns0:title>
-    <ns0:link href="https://github.com/chainguard-images/images"/>
-    <ns0:updated>2026-12-14T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/chainguard-images/images"&gt;https://github.com/chainguard-images/images&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Public Chainguard Images&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:cloudposse:terraform-aws-iam-policy:1797206400</ns0:id>
-    <ns0:title>cloudposse/terraform-aws-iam-policy</ns0:title>
-    <ns0:link href="https://github.com/cloudposse/terraform-aws-iam-policy"/>
-    <ns0:updated>2026-12-14T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/cloudposse/terraform-aws-iam-policy"&gt;https://github.com/cloudposse/terraform-aws-iam-policy&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Create an IAM policy from Terraform input&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:kubernetes:k8s.io:1797206400</ns0:id>
-    <ns0:title>kubernetes/k8s.io</ns0:title>
-    <ns0:link href="https://github.com/kubernetes/k8s.io"/>
-    <ns0:updated>2026-12-14T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/kubernetes/k8s.io"&gt;https://github.com/kubernetes/k8s.io&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Code and configuration to manage Kubernetes project infrastructure, including various *.k8s.io sites&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:ministryofjustice:cloud-platform-environments:1797206400</ns0:id>
-    <ns0:title>ministryofjustice/cloud-platform-environments</ns0:title>
-    <ns0:link href="https://github.com/ministryofjustice/cloud-platform-environments"/>
-    <ns0:updated>2026-12-14T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ministryofjustice/cloud-platform-environments"&gt;https://github.com/ministryofjustice/cloud-platform-environments&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Environment configuration for the Cloud Platform&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:semgrep:semgrep-rules:1797206400</ns0:id>
+    <ns0:id>urn:github:semgrep:semgrep-rules:1797292800</ns0:id>
     <ns0:title>semgrep/semgrep-rules</ns0:title>
     <ns0:link href="https://github.com/semgrep/semgrep-rules"/>
-    <ns0:updated>2026-12-14T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-15T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/semgrep/semgrep-rules"&gt;https://github.com/semgrep/semgrep-rules&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
@@ -106,15 +58,75 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:terraform-aws-modules:terraform-aws-eks:1797206400</ns0:id>
+    <ns0:id>urn:github:terraform-aws-modules:terraform-aws-eks:1797292800</ns0:id>
     <ns0:title>terraform-aws-modules/terraform-aws-eks</ns0:title>
     <ns0:link href="https://github.com/terraform-aws-modules/terraform-aws-eks"/>
-    <ns0:updated>2026-12-14T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-15T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/terraform-aws-modules/terraform-aws-eks"&gt;https://github.com/terraform-aws-modules/terraform-aws-eks&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:terraform-aws-modules:terraform-aws-vpc:1797292800</ns0:id>
+    <ns0:title>terraform-aws-modules/terraform-aws-vpc</ns0:title>
+    <ns0:link href="https://github.com/terraform-aws-modules/terraform-aws-vpc"/>
+    <ns0:updated>2026-12-15T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/terraform-aws-modules/terraform-aws-vpc"&gt;https://github.com/terraform-aws-modules/terraform-aws-vpc&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Terraform module to create AWS VPC resources 🇺🇦&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:terraform-google-modules:terraform-google-cloud-storage:1797292800</ns0:id>
+    <ns0:title>terraform-google-modules/terraform-google-cloud-storage</ns0:title>
+    <ns0:link href="https://github.com/terraform-google-modules/terraform-google-cloud-storage"/>
+    <ns0:updated>2026-12-15T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/terraform-google-modules/terraform-google-cloud-storage"&gt;https://github.com/terraform-google-modules/terraform-google-cloud-storage&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Creates one or more Cloud Storage buckets and assigns basic permissions on them to arbitrary users&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:terraform-google-modules:terraform-google-kms:1797292800</ns0:id>
+    <ns0:title>terraform-google-modules/terraform-google-kms</ns0:title>
+    <ns0:link href="https://github.com/terraform-google-modules/terraform-google-kms"/>
+    <ns0:updated>2026-12-15T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/terraform-google-modules/terraform-google-kms"&gt;https://github.com/terraform-google-modules/terraform-google-kms&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Allows managing a keyring, zero or more keys in the keyring, and IAM role bindings on individual keys&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:terraform-google-modules:terraform-google-kubernetes-engine:1797292800</ns0:id>
+    <ns0:title>terraform-google-modules/terraform-google-kubernetes-engine</ns0:title>
+    <ns0:link href="https://github.com/terraform-google-modules/terraform-google-kubernetes-engine"/>
+    <ns0:updated>2026-12-15T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/terraform-google-modules/terraform-google-kubernetes-engine"&gt;https://github.com/terraform-google-modules/terraform-google-kubernetes-engine&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Configures opinionated GKE clusters&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:terraform-google-modules:terraform-google-network:1797292800</ns0:id>
+    <ns0:title>terraform-google-modules/terraform-google-network</ns0:title>
+    <ns0:link href="https://github.com/terraform-google-modules/terraform-google-network"/>
+    <ns0:updated>2026-12-15T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/terraform-google-modules/terraform-google-network"&gt;https://github.com/terraform-google-modules/terraform-google-network&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Sets up a new VPC network on Google Cloud&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>
