@@ -10,18 +10,6 @@
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:Gamer92000:echo-dot-assist:1797379200</ns0:id>
-    <ns0:title>Gamer92000/echo-dot-assist</ns0:title>
-    <ns0:link href="https://github.com/Gamer92000/echo-dot-assist"/>
-    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Gamer92000/echo-dot-assist"&gt;https://github.com/Gamer92000/echo-dot-assist&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
     <ns0:id>urn:github:Genymobile:scrcpy:1797379200</ns0:id>
     <ns0:title>Genymobile/scrcpy</ns0:title>
     <ns0:link href="https://github.com/Genymobile/scrcpy"/>
@@ -31,6 +19,30 @@
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;Display and control your Android device&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:ImageMagick:ImageMagick:1797379200</ns0:id>
+    <ns0:title>ImageMagick/ImageMagick</ns0:title>
+    <ns0:link href="https://github.com/ImageMagick/ImageMagick"/>
+    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ImageMagick/ImageMagick"&gt;https://github.com/ImageMagick/ImageMagick&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:JustVugg:colibri:1797379200</ns0:id>
+    <ns0:title>JustVugg/colibri</ns0:title>
+    <ns0:link href="https://github.com/JustVugg/colibri"/>
+    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/JustVugg/colibri"&gt;https://github.com/JustVugg/colibri&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
@@ -70,75 +82,135 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:daijro:camoucat:1797379200</ns0:id>
-    <ns0:title>daijro/camoucat</ns0:title>
-    <ns0:link href="https://github.com/daijro/camoucat"/>
+    <ns0:id>urn:github:antirez:ds4:1797379200</ns0:id>
+    <ns0:title>antirez/ds4</ns0:title>
+    <ns0:link href="https://github.com/antirez/ds4"/>
     <ns0:updated>2026-12-16T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/daijro/camoucat"&gt;https://github.com/daijro/camoucat&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/antirez/ds4"&gt;https://github.com/antirez/ds4&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;🐱 Anti-detect browser based on Mozilla's Firefox&lt;/div&gt;
+&lt;div&gt;DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:espressif:esp-drone:1797379200</ns0:id>
-    <ns0:title>espressif/esp-drone</ns0:title>
-    <ns0:link href="https://github.com/espressif/esp-drone"/>
+    <ns0:id>urn:github:apache:nuttx:1797379200</ns0:id>
+    <ns0:title>apache/nuttx</ns0:title>
+    <ns0:link href="https://github.com/apache/nuttx"/>
     <ns0:updated>2026-12-16T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/espressif/esp-drone"&gt;https://github.com/espressif/esp-drone&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/apache/nuttx"&gt;https://github.com/apache/nuttx&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.&lt;/div&gt;
+&lt;div&gt;Apache NuttX is a mature, real-time embedded operating system (RTOS)&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:libretro:RetroArch:1797379200</ns0:id>
-    <ns0:title>libretro/RetroArch</ns0:title>
-    <ns0:link href="https://github.com/libretro/RetroArch"/>
+    <ns0:id>urn:github:coolsnowwolf:lede:1797379200</ns0:id>
+    <ns0:title>coolsnowwolf/lede</ns0:title>
+    <ns0:link href="https://github.com/coolsnowwolf/lede"/>
     <ns0:updated>2026-12-16T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/libretro/RetroArch"&gt;https://github.com/libretro/RetroArch&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/coolsnowwolf/lede"&gt;https://github.com/coolsnowwolf/lede&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.&lt;/div&gt;
+&lt;div&gt;Lean's LEDE source&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:meta:zstd:1797379200</ns0:id>
-    <ns0:title>meta/zstd</ns0:title>
-    <ns0:link href="https://github.com/meta/zstd"/>
+    <ns0:id>urn:github:karpathy:llama2.c:1797379200</ns0:id>
+    <ns0:title>karpathy/llama2.c</ns0:title>
+    <ns0:link href="https://github.com/karpathy/llama2.c"/>
     <ns0:updated>2026-12-16T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/meta/zstd"&gt;https://github.com/meta/zstd&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/karpathy/llama2.c"&gt;https://github.com/karpathy/llama2.c&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Zstandard - Fast real-time compression algorithm&lt;/div&gt;
+&lt;div&gt;Inference Llama 2 in one file of pure C&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:shirudo-dev:shirudo:1797379200</ns0:id>
-    <ns0:title>shirudo-dev/shirudo</ns0:title>
-    <ns0:link href="https://github.com/shirudo-dev/shirudo"/>
+    <ns0:id>urn:github:nothings:stb:1797379200</ns0:id>
+    <ns0:title>nothings/stb</ns0:title>
+    <ns0:link href="https://github.com/nothings/stb"/>
     <ns0:updated>2026-12-16T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/shirudo-dev/shirudo"&gt;https://github.com/shirudo-dev/shirudo&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/nothings/stb"&gt;https://github.com/nothings/stb&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;eBPF-based security platform&lt;/div&gt;
+&lt;div&gt;stb single-file public domain libraries for C/C++&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:tr4m0ryp:tr4mpass:1797379200</ns0:id>
-    <ns0:title>tr4m0ryp/tr4mpass</ns0:title>
-    <ns0:link href="https://github.com/tr4m0ryp/tr4mpass"/>
+    <ns0:id>urn:github:openucx:ucx:1797379200</ns0:id>
+    <ns0:title>openucx/ucx</ns0:title>
+    <ns0:link href="https://github.com/openucx/ucx"/>
     <ns0:updated>2026-12-16T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/tr4m0ryp/tr4mpass"&gt;https://github.com/tr4m0ryp/tr4mpass&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/openucx/ucx"&gt;https://github.com/openucx/ucx&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).&lt;/div&gt;
+&lt;div&gt;Unified Communication X (mailing list - https://elist.ornl.gov/mailman/listinfo/ucx-group)&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:php:php-src:1797379200</ns0:id>
+    <ns0:title>php/php-src</ns0:title>
+    <ns0:link href="https://github.com/php/php-src"/>
+    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/php/php-src"&gt;https://github.com/php/php-src&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;The PHP Interpreter&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:systemd:systemd:1797379200</ns0:id>
+    <ns0:title>systemd/systemd</ns0:title>
+    <ns0:link href="https://github.com/systemd/systemd"/>
+    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/systemd/systemd"&gt;https://github.com/systemd/systemd&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;The systemd System and Service Manager&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:ventoy:Ventoy:1797379200</ns0:id>
+    <ns0:title>ventoy/Ventoy</ns0:title>
+    <ns0:link href="https://github.com/ventoy/Ventoy"/>
+    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ventoy/Ventoy"&gt;https://github.com/ventoy/Ventoy&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A new bootable USB solution.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:wolfSSL:wolfssl:1797379200</ns0:id>
+    <ns0:title>wolfSSL/wolfssl</ns0:title>
+    <ns0:link href="https://github.com/wolfSSL/wolfssl"/>
+    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/wolfSSL/wolfssl"&gt;https://github.com/wolfSSL/wolfssl&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;The wolfSSL library is a small, fast, portable implementation of TLS/SSL for embedded devices to the cloud. wolfSSL supports up to TLS 1.3 and DTLS 1.3! Update to wolfSSL 5.9.1 for the latest CVE fixes.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:zephyrproject-rtos:zephyr:1797379200</ns0:id>
+    <ns0:title>zephyrproject-rtos/zephyr</ns0:title>
+    <ns0:link href="https://github.com/zephyrproject-rtos/zephyr"/>
+    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/zephyrproject-rtos/zephyr"&gt;https://github.com/zephyrproject-rtos/zephyr&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

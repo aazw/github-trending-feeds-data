@@ -34,15 +34,15 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:commercialhaskell:stack:1797379200</ns0:id>
-    <ns0:title>commercialhaskell/stack</ns0:title>
-    <ns0:link href="https://github.com/commercialhaskell/stack"/>
+    <ns0:id>urn:github:agda:agda:1797379200</ns0:id>
+    <ns0:title>agda/agda</ns0:title>
+    <ns0:link href="https://github.com/agda/agda"/>
     <ns0:updated>2026-12-16T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/commercialhaskell/stack"&gt;https://github.com/commercialhaskell/stack&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/agda/agda"&gt;https://github.com/agda/agda&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; haskell&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;The Haskell Tool Stack&lt;/div&gt;
+&lt;div&gt;Agda is a dependently typed programming language / interactive theorem prover.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
@@ -70,18 +70,6 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:haskell:haskell-language-server:1797379200</ns0:id>
-    <ns0:title>haskell/haskell-language-server</ns0:title>
-    <ns0:link href="https://github.com/haskell/haskell-language-server"/>
-    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/haskell/haskell-language-server"&gt;https://github.com/haskell/haskell-language-server&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; haskell&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Official Haskell IDE support via the language server protocol (LSP)&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
     <ns0:id>urn:github:hledgerorg:hledger:1797379200</ns0:id>
     <ns0:title>hledgerorg/hledger</ns0:title>
     <ns0:link href="https://github.com/hledgerorg/hledger"/>
@@ -103,6 +91,18 @@
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; haskell&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;Universal markup converter&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:koalaman:shellcheck:1797379200</ns0:id>
+    <ns0:title>koalaman/shellcheck</ns0:title>
+    <ns0:link href="https://github.com/koalaman/shellcheck"/>
+    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/koalaman/shellcheck"&gt;https://github.com/koalaman/shellcheck&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; haskell&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;ShellCheck, a static analysis tool for shell scripts&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>

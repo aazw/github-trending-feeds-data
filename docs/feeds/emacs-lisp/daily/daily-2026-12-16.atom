@@ -10,18 +10,6 @@
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:dakra:ghostel:1797379200</ns0:id>
-    <ns0:title>dakra/ghostel</ns0:title>
-    <ns0:link href="https://github.com/dakra/ghostel"/>
-    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/dakra/ghostel"&gt;https://github.com/dakra/ghostel&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; emacs-lisp&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Terminal emulator powered by libghostty&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
     <ns0:id>urn:github:doomemacs:core:1797379200</ns0:id>
     <ns0:title>doomemacs/core</ns0:title>
     <ns0:link href="https://github.com/doomemacs/core"/>
@@ -82,6 +70,18 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
+    <ns0:id>urn:github:karthink:gptel:1797379200</ns0:id>
+    <ns0:title>karthink/gptel</ns0:title>
+    <ns0:link href="https://github.com/karthink/gptel"/>
+    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/karthink/gptel"&gt;https://github.com/karthink/gptel&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; emacs-lisp&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A simple, extensible LLM client for Emacs&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
     <ns0:id>urn:github:magit:magit:1797379200</ns0:id>
     <ns0:title>magit/magit</ns0:title>
     <ns0:link href="https://github.com/magit/magit"/>
@@ -91,6 +91,18 @@
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; emacs-lisp&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;It's Magit! A Git Porcelain inside Emacs.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:melpa:melpa:1797379200</ns0:id>
+    <ns0:title>melpa/melpa</ns0:title>
+    <ns0:link href="https://github.com/melpa/melpa"/>
+    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/melpa/melpa"&gt;https://github.com/melpa/melpa&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; emacs-lisp&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Recipes and build machinery for the biggest Emacs package repo&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
