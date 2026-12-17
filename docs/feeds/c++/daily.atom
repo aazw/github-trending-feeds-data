@@ -5,27 +5,39 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/c++/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-17T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:ERGO-Code:HiGHS:1797379200</ns0:id>
-    <ns0:title>ERGO-Code/HiGHS</ns0:title>
-    <ns0:link href="https://github.com/ERGO-Code/HiGHS"/>
-    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:id>urn:github:ClickHouse:ClickHouse:1797465600</ns0:id>
+    <ns0:title>ClickHouse/ClickHouse</ns0:title>
+    <ns0:link href="https://github.com/ClickHouse/ClickHouse"/>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ERGO-Code/HiGHS"&gt;https://github.com/ERGO-Code/HiGHS&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ClickHouse/ClickHouse"&gt;https://github.com/ClickHouse/ClickHouse&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Linear optimization software&lt;/div&gt;
+&lt;div&gt;ClickHouse® is a real-time analytics database management system&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:MariaDB:server:1797379200</ns0:id>
+    <ns0:id>urn:github:LTSharpe:OblivionRemasteredPerformanceFix:1797465600</ns0:id>
+    <ns0:title>LTSharpe/OblivionRemasteredPerformanceFix</ns0:title>
+    <ns0:link href="https://github.com/LTSharpe/OblivionRemasteredPerformanceFix"/>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/LTSharpe/OblivionRemasteredPerformanceFix"&gt;https://github.com/LTSharpe/OblivionRemasteredPerformanceFix&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Engine-level performance fix for Oblivion Remastered (UE5): higher fps in towns, far fewer travel hitches, same image. Source, benchmark and docs.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:MariaDB:server:1797465600</ns0:id>
     <ns0:title>MariaDB/server</ns0:title>
     <ns0:link href="https://github.com/MariaDB/server"/>
-    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/MariaDB/server"&gt;https://github.com/MariaDB/server&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -34,34 +46,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Zylann:godot_voxel:1797379200</ns0:id>
-    <ns0:title>Zylann/godot_voxel</ns0:title>
-    <ns0:link href="https://github.com/Zylann/godot_voxel"/>
-    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:id>urn:github:ai-dynamo:nixl:1797465600</ns0:id>
+    <ns0:title>ai-dynamo/nixl</ns0:title>
+    <ns0:link href="https://github.com/ai-dynamo/nixl"/>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Zylann/godot_voxel"&gt;https://github.com/Zylann/godot_voxel&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ai-dynamo/nixl"&gt;https://github.com/ai-dynamo/nixl&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Voxel module for Godot Engine&lt;/div&gt;
+&lt;div&gt;NVIDIA Inference Xfer Library (NIXL)&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:duckdb:duckdb:1797379200</ns0:id>
-    <ns0:title>duckdb/duckdb</ns0:title>
-    <ns0:link href="https://github.com/duckdb/duckdb"/>
-    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/duckdb/duckdb"&gt;https://github.com/duckdb/duckdb&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;DuckDB is a high-performance analytical database system&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:envoyproxy:envoy:1797379200</ns0:id>
+    <ns0:id>urn:github:envoyproxy:envoy:1797465600</ns0:id>
     <ns0:title>envoyproxy/envoy</ns0:title>
     <ns0:link href="https://github.com/envoyproxy/envoy"/>
-    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/envoyproxy/envoy"&gt;https://github.com/envoyproxy/envoy&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -70,46 +70,82 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:google:googletest:1797379200</ns0:id>
-    <ns0:title>google/googletest</ns0:title>
-    <ns0:link href="https://github.com/google/googletest"/>
-    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:id>urn:github:gabime:spdlog:1797465600</ns0:id>
+    <ns0:title>gabime/spdlog</ns0:title>
+    <ns0:link href="https://github.com/gabime/spdlog"/>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/google/googletest"&gt;https://github.com/google/googletest&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/gabime/spdlog"&gt;https://github.com/gabime/spdlog&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;GoogleTest - Google Testing and Mocking Framework&lt;/div&gt;
+&lt;div&gt;Fast C++ logging library.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:guillaumeblanc:ozz-animation:1797379200</ns0:id>
-    <ns0:title>guillaumeblanc/ozz-animation</ns0:title>
-    <ns0:link href="https://github.com/guillaumeblanc/ozz-animation"/>
-    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:id>urn:github:godotengine:godot:1797465600</ns0:id>
+    <ns0:title>godotengine/godot</ns0:title>
+    <ns0:link href="https://github.com/godotengine/godot"/>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/guillaumeblanc/ozz-animation"&gt;https://github.com/guillaumeblanc/ozz-animation&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/godotengine/godot"&gt;https://github.com/godotengine/godot&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Open source c++ skeletal animation library and toolset&lt;/div&gt;
+&lt;div&gt;Godot Engine – Multi-platform 2D and 3D game engine&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:microsoft:WSL:1797379200</ns0:id>
-    <ns0:title>microsoft/WSL</ns0:title>
-    <ns0:link href="https://github.com/microsoft/WSL"/>
-    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:id>urn:github:google-ai-edge:LiteRT-LM:1797465600</ns0:id>
+    <ns0:title>google-ai-edge/LiteRT-LM</ns0:title>
+    <ns0:link href="https://github.com/google-ai-edge/LiteRT-LM"/>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/microsoft/WSL"&gt;https://github.com/microsoft/WSL&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/google-ai-edge/LiteRT-LM"&gt;https://github.com/google-ai-edge/LiteRT-LM&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Windows Subsystem for Linux&lt;/div&gt;
+&lt;div&gt;LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large Language Models on edge devices.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:mw00:project-maya:1797379200</ns0:id>
+    <ns0:id>urn:github:google:leveldb:1797465600</ns0:id>
+    <ns0:title>google/leveldb</ns0:title>
+    <ns0:link href="https://github.com/google/leveldb"/>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/google/leveldb"&gt;https://github.com/google/leveldb&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:grpc:grpc:1797465600</ns0:id>
+    <ns0:title>grpc/grpc</ns0:title>
+    <ns0:link href="https://github.com/grpc/grpc"/>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/grpc/grpc"&gt;https://github.com/grpc/grpc&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:harry7557558:spirula-studio:1797465600</ns0:id>
+    <ns0:title>harry7557558/spirula-studio</ns0:title>
+    <ns0:link href="https://github.com/harry7557558/spirula-studio"/>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/harry7557558/spirula-studio"&gt;https://github.com/harry7557558/spirula-studio&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:mw00:project-maya:1797465600</ns0:id>
     <ns0:title>mw00/project-maya</ns0:title>
     <ns0:link href="https://github.com/mw00/project-maya"/>
-    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mw00/project-maya"&gt;https://github.com/mw00/project-maya&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -118,27 +154,63 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:react:react-native:1797379200</ns0:id>
-    <ns0:title>react/react-native</ns0:title>
-    <ns0:link href="https://github.com/react/react-native"/>
-    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:id>urn:github:noctalia-dev:noctalia:1797465600</ns0:id>
+    <ns0:title>noctalia-dev/noctalia</ns0:title>
+    <ns0:link href="https://github.com/noctalia-dev/noctalia"/>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/react/react-native"&gt;https://github.com/react/react-native&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/noctalia-dev/noctalia"&gt;https://github.com/noctalia-dev/noctalia&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A framework for building native applications using React&lt;/div&gt;
+&lt;div&gt;A sleek, customizable desktop shell crafted for Wayland.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:vpinball:vpinball:1797379200</ns0:id>
-    <ns0:title>vpinball/vpinball</ns0:title>
-    <ns0:link href="https://github.com/vpinball/vpinball"/>
-    <ns0:updated>2026-12-16T00:00:00</ns0:updated>
+    <ns0:id>urn:github:project-chip:connectedhomeip:1797465600</ns0:id>
+    <ns0:title>project-chip/connectedhomeip</ns0:title>
+    <ns0:link href="https://github.com/project-chip/connectedhomeip"/>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/vpinball/vpinball"&gt;https://github.com/vpinball/vpinball&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/project-chip/connectedhomeip"&gt;https://github.com/project-chip/connectedhomeip&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Visual Pinball - An open source pinball table editor and simulator.&lt;/div&gt;
+&lt;div&gt;Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:protocolbuffers:protobuf:1797465600</ns0:id>
+    <ns0:title>protocolbuffers/protobuf</ns0:title>
+    <ns0:link href="https://github.com/protocolbuffers/protobuf"/>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/protocolbuffers/protobuf"&gt;https://github.com/protocolbuffers/protobuf&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Protocol Buffers - Google's data interchange format&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:uxlfoundation:oneTBB:1797465600</ns0:id>
+    <ns0:title>uxlfoundation/oneTBB</ns0:title>
+    <ns0:link href="https://github.com/uxlfoundation/oneTBB"/>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/uxlfoundation/oneTBB"&gt;https://github.com/uxlfoundation/oneTBB&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;oneAPI Threading Building Blocks (oneTBB)&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:wazuh:wazuh:1797465600</ns0:id>
+    <ns0:title>wazuh/wazuh</ns0:title>
+    <ns0:link href="https://github.com/wazuh/wazuh"/>
+    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/wazuh/wazuh"&gt;https://github.com/wazuh/wazuh&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>
