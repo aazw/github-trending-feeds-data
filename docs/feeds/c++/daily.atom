@@ -5,135 +5,135 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/c++/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-19T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:ClickHouse:ClickHouse:1797465600</ns0:id>
-    <ns0:title>ClickHouse/ClickHouse</ns0:title>
-    <ns0:link href="https://github.com/ClickHouse/ClickHouse"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:Inginnng:EditHere:1797638400</ns0:id>
+    <ns0:title>Inginnng/EditHere</ns0:title>
+    <ns0:link href="https://github.com/Inginnng/EditHere"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ClickHouse/ClickHouse"&gt;https://github.com/ClickHouse/ClickHouse&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Inginnng/EditHere"&gt;https://github.com/Inginnng/EditHere&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;ClickHouse® is a real-time analytics database management system&lt;/div&gt;
+&lt;div&gt;EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:LTSharpe:OblivionRemasteredPerformanceFix:1797465600</ns0:id>
-    <ns0:title>LTSharpe/OblivionRemasteredPerformanceFix</ns0:title>
-    <ns0:link href="https://github.com/LTSharpe/OblivionRemasteredPerformanceFix"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:JakeATX:llamAmpere:1797638400</ns0:id>
+    <ns0:title>JakeATX/llamAmpere</ns0:title>
+    <ns0:link href="https://github.com/JakeATX/llamAmpere"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/LTSharpe/OblivionRemasteredPerformanceFix"&gt;https://github.com/LTSharpe/OblivionRemasteredPerformanceFix&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/JakeATX/llamAmpere"&gt;https://github.com/JakeATX/llamAmpere&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Engine-level performance fix for Oblivion Remastered (UE5): higher fps in towns, far fewer travel hitches, same image. Source, benchmark and docs.&lt;/div&gt;
+&lt;div&gt;llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp=1): 370TPS (6.3K prefill) at 100k depth on qwen4 35a3b; 130+ tok/s at 100k depth for qwen 27b; Supports low memory (8-12gb) configs for 262k ctx with LSA. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS @100k depth&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:MariaDB:server:1797465600</ns0:id>
-    <ns0:title>MariaDB/server</ns0:title>
-    <ns0:link href="https://github.com/MariaDB/server"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:MrNeRF:LichtFeld-Studio:1797638400</ns0:id>
+    <ns0:title>MrNeRF/LichtFeld-Studio</ns0:title>
+    <ns0:link href="https://github.com/MrNeRF/LichtFeld-Studio"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/MariaDB/server"&gt;https://github.com/MariaDB/server&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/MrNeRF/LichtFeld-Studio"&gt;https://github.com/MrNeRF/LichtFeld-Studio&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.&lt;/div&gt;
+&lt;div&gt;Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:ai-dynamo:nixl:1797465600</ns0:id>
-    <ns0:title>ai-dynamo/nixl</ns0:title>
-    <ns0:link href="https://github.com/ai-dynamo/nixl"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:apple:foundationdb:1797638400</ns0:id>
+    <ns0:title>apple/foundationdb</ns0:title>
+    <ns0:link href="https://github.com/apple/foundationdb"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ai-dynamo/nixl"&gt;https://github.com/ai-dynamo/nixl&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/apple/foundationdb"&gt;https://github.com/apple/foundationdb&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;NVIDIA Inference Xfer Library (NIXL)&lt;/div&gt;
+&lt;div&gt;FoundationDB - the open source, distributed, transactional key-value store&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:envoyproxy:envoy:1797465600</ns0:id>
-    <ns0:title>envoyproxy/envoy</ns0:title>
-    <ns0:link href="https://github.com/envoyproxy/envoy"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:assimp:assimp:1797638400</ns0:id>
+    <ns0:title>assimp/assimp</ns0:title>
+    <ns0:link href="https://github.com/assimp/assimp"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/envoyproxy/envoy"&gt;https://github.com/envoyproxy/envoy&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/assimp/assimp"&gt;https://github.com/assimp/assimp&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Cloud-native high-performance edge/middle/service proxy&lt;/div&gt;
+&lt;div&gt;The official Open-Asset-Importer-Library Repository. Loads 40+ 3D-file-formats into one unified and clean data structure.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:gabime:spdlog:1797465600</ns0:id>
-    <ns0:title>gabime/spdlog</ns0:title>
-    <ns0:link href="https://github.com/gabime/spdlog"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:audacity:audacity:1797638400</ns0:id>
+    <ns0:title>audacity/audacity</ns0:title>
+    <ns0:link href="https://github.com/audacity/audacity"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/gabime/spdlog"&gt;https://github.com/gabime/spdlog&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/audacity/audacity"&gt;https://github.com/audacity/audacity&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Fast C++ logging library.&lt;/div&gt;
+&lt;div&gt;Audio Editor&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:godotengine:godot:1797465600</ns0:id>
-    <ns0:title>godotengine/godot</ns0:title>
-    <ns0:link href="https://github.com/godotengine/godot"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:deepseek-ai:3FS:1797638400</ns0:id>
+    <ns0:title>deepseek-ai/3FS</ns0:title>
+    <ns0:link href="https://github.com/deepseek-ai/3FS"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/godotengine/godot"&gt;https://github.com/godotengine/godot&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/deepseek-ai/3FS"&gt;https://github.com/deepseek-ai/3FS&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Godot Engine – Multi-platform 2D and 3D game engine&lt;/div&gt;
+&lt;div&gt;A high-performance distributed file system designed to address the challenges of AI training and inference workloads.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:google-ai-edge:LiteRT-LM:1797465600</ns0:id>
-    <ns0:title>google-ai-edge/LiteRT-LM</ns0:title>
-    <ns0:link href="https://github.com/google-ai-edge/LiteRT-LM"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:elalish:manifold:1797638400</ns0:id>
+    <ns0:title>elalish/manifold</ns0:title>
+    <ns0:link href="https://github.com/elalish/manifold"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/google-ai-edge/LiteRT-LM"&gt;https://github.com/google-ai-edge/LiteRT-LM&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/elalish/manifold"&gt;https://github.com/elalish/manifold&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large Language Models on edge devices.&lt;/div&gt;
+&lt;div&gt;Geometry library for topological robustness&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:google:leveldb:1797465600</ns0:id>
-    <ns0:title>google/leveldb</ns0:title>
-    <ns0:link href="https://github.com/google/leveldb"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:electron:electron:1797638400</ns0:id>
+    <ns0:title>electron/electron</ns0:title>
+    <ns0:link href="https://github.com/electron/electron"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/google/leveldb"&gt;https://github.com/google/leveldb&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/electron/electron"&gt;https://github.com/electron/electron&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values.&lt;/div&gt;
+&lt;div&gt;Build cross-platform desktop apps with JavaScript, HTML, and CSS&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:grpc:grpc:1797465600</ns0:id>
-    <ns0:title>grpc/grpc</ns0:title>
-    <ns0:link href="https://github.com/grpc/grpc"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:google-ai-edge:LiteRT:1797638400</ns0:id>
+    <ns0:title>google-ai-edge/LiteRT</ns0:title>
+    <ns0:link href="https://github.com/google-ai-edge/LiteRT"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/grpc/grpc"&gt;https://github.com/grpc/grpc&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/google-ai-edge/LiteRT"&gt;https://github.com/google-ai-edge/LiteRT&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)&lt;/div&gt;
+&lt;div&gt;LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML &amp; GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:harry7557558:spirula-studio:1797465600</ns0:id>
+    <ns0:id>urn:github:harry7557558:spirula-studio:1797638400</ns0:id>
     <ns0:title>harry7557558/spirula-studio</ns0:title>
     <ns0:link href="https://github.com/harry7557558/spirula-studio"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/harry7557558/spirula-studio"&gt;https://github.com/harry7557558/spirula-studio&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -142,34 +142,58 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:mw00:project-maya:1797465600</ns0:id>
+    <ns0:id>urn:github:mw00:project-maya:1797638400</ns0:id>
     <ns0:title>mw00/project-maya</ns0:title>
     <ns0:link href="https://github.com/mw00/project-maya"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mw00/project-maya"&gt;https://github.com/mw00/project-maya&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.&lt;/div&gt;
+&lt;div&gt;Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:noctalia-dev:noctalia:1797465600</ns0:id>
-    <ns0:title>noctalia-dev/noctalia</ns0:title>
-    <ns0:link href="https://github.com/noctalia-dev/noctalia"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:ocornut:imgui:1797638400</ns0:id>
+    <ns0:title>ocornut/imgui</ns0:title>
+    <ns0:link href="https://github.com/ocornut/imgui"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/noctalia-dev/noctalia"&gt;https://github.com/noctalia-dev/noctalia&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ocornut/imgui"&gt;https://github.com/ocornut/imgui&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A sleek, customizable desktop shell crafted for Wayland.&lt;/div&gt;
+&lt;div&gt;Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:project-chip:connectedhomeip:1797465600</ns0:id>
+    <ns0:id>urn:github:opentoonz:opentoonz:1797638400</ns0:id>
+    <ns0:title>opentoonz/opentoonz</ns0:title>
+    <ns0:link href="https://github.com/opentoonz/opentoonz"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/opentoonz/opentoonz"&gt;https://github.com/opentoonz/opentoonz&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;OpenToonz - An open-source full-featured 2D animation creation software&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:openvinotoolkit:openvino:1797638400</ns0:id>
+    <ns0:title>openvinotoolkit/openvino</ns0:title>
+    <ns0:link href="https://github.com/openvinotoolkit/openvino"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/openvinotoolkit/openvino"&gt;https://github.com/openvinotoolkit/openvino&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;OpenVINO™ is an open source toolkit for optimizing and deploying AI inference&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:project-chip:connectedhomeip:1797638400</ns0:id>
     <ns0:title>project-chip/connectedhomeip</ns0:title>
     <ns0:link href="https://github.com/project-chip/connectedhomeip"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/project-chip/connectedhomeip"&gt;https://github.com/project-chip/connectedhomeip&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -178,39 +202,27 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:protocolbuffers:protobuf:1797465600</ns0:id>
-    <ns0:title>protocolbuffers/protobuf</ns0:title>
-    <ns0:link href="https://github.com/protocolbuffers/protobuf"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:react:react-native:1797638400</ns0:id>
+    <ns0:title>react/react-native</ns0:title>
+    <ns0:link href="https://github.com/react/react-native"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/protocolbuffers/protobuf"&gt;https://github.com/protocolbuffers/protobuf&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/react/react-native"&gt;https://github.com/react/react-native&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Protocol Buffers - Google's data interchange format&lt;/div&gt;
+&lt;div&gt;A framework for building native applications using React&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:uxlfoundation:oneTBB:1797465600</ns0:id>
-    <ns0:title>uxlfoundation/oneTBB</ns0:title>
-    <ns0:link href="https://github.com/uxlfoundation/oneTBB"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:tensorflow:tensorflow:1797638400</ns0:id>
+    <ns0:title>tensorflow/tensorflow</ns0:title>
+    <ns0:link href="https://github.com/tensorflow/tensorflow"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/uxlfoundation/oneTBB"&gt;https://github.com/uxlfoundation/oneTBB&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/tensorflow/tensorflow"&gt;https://github.com/tensorflow/tensorflow&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;oneAPI Threading Building Blocks (oneTBB)&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:wazuh:wazuh:1797465600</ns0:id>
-    <ns0:title>wazuh/wazuh</ns0:title>
-    <ns0:link href="https://github.com/wazuh/wazuh"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/wazuh/wazuh"&gt;https://github.com/wazuh/wazuh&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads.&lt;/div&gt;
+&lt;div&gt;An Open Source Machine Learning Framework for Everyone&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

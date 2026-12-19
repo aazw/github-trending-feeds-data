@@ -5,27 +5,15 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/rust/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-19T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:Automattic:harper:1797465600</ns0:id>
-    <ns0:title>Automattic/harper</ns0:title>
-    <ns0:link href="https://github.com/Automattic/harper"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Automattic/harper"&gt;https://github.com/Automattic/harper&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Offline, privacy-first grammar checker. Fast, open-source, Rust-powered&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:FortoGraphy:prism-download-manager:1797465600</ns0:id>
+    <ns0:id>urn:github:FortoGraphy:prism-download-manager:1797638400</ns0:id>
     <ns0:title>FortoGraphy/prism-download-manager</ns0:title>
     <ns0:link href="https://github.com/FortoGraphy/prism-download-manager"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/FortoGraphy/prism-download-manager"&gt;https://github.com/FortoGraphy/prism-download-manager&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
@@ -34,10 +22,34 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:ardia-browser:ardia:1797465600</ns0:id>
+    <ns0:id>urn:github:GyulyVGC:sniffnet:1797638400</ns0:id>
+    <ns0:title>GyulyVGC/sniffnet</ns0:title>
+    <ns0:link href="https://github.com/GyulyVGC/sniffnet"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/GyulyVGC/sniffnet"&gt;https://github.com/GyulyVGC/sniffnet&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Comfortably monitor your network traffic 🕵️‍♂️&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:anomalyco:opencode:1797638400</ns0:id>
+    <ns0:title>anomalyco/opencode</ns0:title>
+    <ns0:link href="https://github.com/anomalyco/opencode"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/anomalyco/opencode"&gt;https://github.com/anomalyco/opencode&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;The open source coding agent.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:ardia-browser:ardia:1797638400</ns0:id>
     <ns0:title>ardia-browser/ardia</ns0:title>
     <ns0:link href="https://github.com/ardia-browser/ardia"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ardia-browser/ardia"&gt;https://github.com/ardia-browser/ardia&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
@@ -46,87 +58,63 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:danieldaeschle:rusty-teams:1797465600</ns0:id>
-    <ns0:title>danieldaeschle/rusty-teams</ns0:title>
-    <ns0:link href="https://github.com/danieldaeschle/rusty-teams"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:cube-js:cube:1797638400</ns0:id>
+    <ns0:title>cube-js/cube</ns0:title>
+    <ns0:link href="https://github.com/cube-js/cube"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/danieldaeschle/rusty-teams"&gt;https://github.com/danieldaeschle/rusty-teams&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/cube-js/cube"&gt;https://github.com/cube-js/cube&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A fast, native Microsoft Teams chat client.&lt;/div&gt;
+&lt;div&gt;📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:degenview:degenview:1797465600</ns0:id>
+    <ns0:id>urn:github:degenview:degenview:1797638400</ns0:id>
     <ns0:title>degenview/degenview</ns0:title>
     <ns0:link href="https://github.com/degenview/degenview"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/degenview/degenview"&gt;https://github.com/degenview/degenview&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Open-source TradingView alternative with Pine script support&lt;/div&gt;
+&lt;div&gt;Open-source TradingView alternative with Pine Script &amp; MT5 support&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:horizon-rust:horizon:1797465600</ns0:id>
-    <ns0:title>horizon-rust/horizon</ns0:title>
-    <ns0:link href="https://github.com/horizon-rust/horizon"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:fastrepl:anarlog:1797638400</ns0:id>
+    <ns0:title>fastrepl/anarlog</ns0:title>
+    <ns0:link href="https://github.com/fastrepl/anarlog"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/horizon-rust/horizon"&gt;https://github.com/horizon-rust/horizon&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/fastrepl/anarlog"&gt;https://github.com/fastrepl/anarlog&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Minecraft 26.3 rewritten in Rust.&lt;/div&gt;
+&lt;div&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:rolldown:rolldown:1797465600</ns0:id>
-    <ns0:title>rolldown/rolldown</ns0:title>
-    <ns0:link href="https://github.com/rolldown/rolldown"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:huggingface:tokenizers:1797638400</ns0:id>
+    <ns0:title>huggingface/tokenizers</ns0:title>
+    <ns0:link href="https://github.com/huggingface/tokenizers"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/rolldown/rolldown"&gt;https://github.com/rolldown/rolldown&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/huggingface/tokenizers"&gt;https://github.com/huggingface/tokenizers&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API.&lt;/div&gt;
+&lt;div&gt;💥 Fast State-of-the-Art Tokenizers optimized for Research and Production&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:rust-unofficial:awesome-rust:1797465600</ns0:id>
-    <ns0:title>rust-unofficial/awesome-rust</ns0:title>
-    <ns0:link href="https://github.com/rust-unofficial/awesome-rust"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
+    <ns0:id>urn:github:longbridge:nsh:1797638400</ns0:id>
+    <ns0:title>longbridge/nsh</ns0:title>
+    <ns0:link href="https://github.com/longbridge/nsh"/>
+    <ns0:updated>2026-12-19T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/rust-unofficial/awesome-rust"&gt;https://github.com/rust-unofficial/awesome-rust&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/longbridge/nsh"&gt;https://github.com/longbridge/nsh&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A curated list of Rust code and resources.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:storytold:pdfcraft:1797465600</ns0:id>
-    <ns0:title>storytold/pdfcraft</ns0:title>
-    <ns0:link href="https://github.com/storytold/pdfcraft"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/storytold/pdfcraft"&gt;https://github.com/storytold/pdfcraft&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:t8y2:dbx:1797465600</ns0:id>
-    <ns0:title>t8y2/dbx</ns0:title>
-    <ns0:link href="https://github.com/t8y2/dbx"/>
-    <ns0:updated>2026-12-17T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/t8y2/dbx"&gt;https://github.com/t8y2/dbx&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。&lt;/div&gt;
+&lt;div&gt;Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>
