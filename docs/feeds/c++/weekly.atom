@@ -5,27 +5,51 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/c++/weekly.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-21T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:Helldez:BigMoeOnEdge:1796688000</ns0:id>
-    <ns0:title>Helldez/BigMoeOnEdge</ns0:title>
-    <ns0:link href="https://github.com/Helldez/BigMoeOnEdge"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:0xShug0:audio.cpp:1797811200</ns0:id>
+    <ns0:title>0xShug0/audio.cpp</ns0:title>
+    <ns0:link href="https://github.com/0xShug0/audio.cpp"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Helldez/BigMoeOnEdge"&gt;https://github.com/Helldez/BigMoeOnEdge&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/0xShug0/audio.cpp"&gt;https://github.com/0xShug0/audio.cpp&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.&lt;/div&gt;
+&lt;div&gt;An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Niko1221:Strata:1796688000</ns0:id>
+    <ns0:id>urn:github:ClickHouse:ClickHouse:1797811200</ns0:id>
+    <ns0:title>ClickHouse/ClickHouse</ns0:title>
+    <ns0:link href="https://github.com/ClickHouse/ClickHouse"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ClickHouse/ClickHouse"&gt;https://github.com/ClickHouse/ClickHouse&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;ClickHouse® is a real-time analytics database management system&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:JakeATX:llamAmpere:1797811200</ns0:id>
+    <ns0:title>JakeATX/llamAmpere</ns0:title>
+    <ns0:link href="https://github.com/JakeATX/llamAmpere"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/JakeATX/llamAmpere"&gt;https://github.com/JakeATX/llamAmpere&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp=1): 370TPS (6.3K prefill) at 100k depth on qwen4 35a3b; 130+ tok/s at 100k depth for qwen 27b; Supports low memory (8-12gb) configs for 262k ctx with LSA. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS @100k depth&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Niko1221:Strata:1797811200</ns0:id>
     <ns0:title>Niko1221/Strata</ns0:title>
     <ns0:link href="https://github.com/Niko1221/Strata"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Niko1221/Strata"&gt;https://github.com/Niko1221/Strata&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -34,10 +58,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:TokisanGames:Terrain3D:1796688000</ns0:id>
+    <ns0:id>urn:github:TokisanGames:Terrain3D:1797811200</ns0:id>
     <ns0:title>TokisanGames/Terrain3D</ns0:title>
     <ns0:link href="https://github.com/TokisanGames/Terrain3D"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/TokisanGames/Terrain3D"&gt;https://github.com/TokisanGames/Terrain3D&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -46,94 +70,82 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:ValveSoftware:source-sdk-2013:1796688000</ns0:id>
-    <ns0:title>ValveSoftware/source-sdk-2013</ns0:title>
-    <ns0:link href="https://github.com/ValveSoftware/source-sdk-2013"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:deepseek-ai:3FS:1797811200</ns0:id>
+    <ns0:title>deepseek-ai/3FS</ns0:title>
+    <ns0:link href="https://github.com/deepseek-ai/3FS"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ValveSoftware/source-sdk-2013"&gt;https://github.com/ValveSoftware/source-sdk-2013&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/deepseek-ai/3FS"&gt;https://github.com/deepseek-ai/3FS&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;The 2013 edition of the Source SDK&lt;/div&gt;
+&lt;div&gt;A high-performance distributed file system designed to address the challenges of AI training and inference workloads.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:bitcoin:bitcoin:1796688000</ns0:id>
-    <ns0:title>bitcoin/bitcoin</ns0:title>
-    <ns0:link href="https://github.com/bitcoin/bitcoin"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:elalish:manifold:1797811200</ns0:id>
+    <ns0:title>elalish/manifold</ns0:title>
+    <ns0:link href="https://github.com/elalish/manifold"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bitcoin/bitcoin"&gt;https://github.com/bitcoin/bitcoin&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/elalish/manifold"&gt;https://github.com/elalish/manifold&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Bitcoin Core integration/staging tree&lt;/div&gt;
+&lt;div&gt;Geometry library for topological robustness&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:cloudflare:workerd:1796688000</ns0:id>
-    <ns0:title>cloudflare/workerd</ns0:title>
-    <ns0:link href="https://github.com/cloudflare/workerd"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:godotengine:godot:1797811200</ns0:id>
+    <ns0:title>godotengine/godot</ns0:title>
+    <ns0:link href="https://github.com/godotengine/godot"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/cloudflare/workerd"&gt;https://github.com/cloudflare/workerd&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/godotengine/godot"&gt;https://github.com/godotengine/godot&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;The JavaScript / Wasm runtime that powers Cloudflare Workers&lt;/div&gt;
+&lt;div&gt;Godot Engine – Multi-platform 2D and 3D game engine&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:deepseek-ai:FlashMLA:1796688000</ns0:id>
-    <ns0:title>deepseek-ai/FlashMLA</ns0:title>
-    <ns0:link href="https://github.com/deepseek-ai/FlashMLA"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:google-ai-edge:LiteRT:1797811200</ns0:id>
+    <ns0:title>google-ai-edge/LiteRT</ns0:title>
+    <ns0:link href="https://github.com/google-ai-edge/LiteRT"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/deepseek-ai/FlashMLA"&gt;https://github.com/deepseek-ai/FlashMLA&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/google-ai-edge/LiteRT"&gt;https://github.com/google-ai-edge/LiteRT&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;FlashMLA: Efficient Multi-head Latent Attention Kernels&lt;/div&gt;
+&lt;div&gt;LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML &amp; GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:ggml-org:llama.cpp:1796688000</ns0:id>
-    <ns0:title>ggml-org/llama.cpp</ns0:title>
-    <ns0:link href="https://github.com/ggml-org/llama.cpp"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:hrydgard:ppsspp:1797811200</ns0:id>
+    <ns0:title>hrydgard/ppsspp</ns0:title>
+    <ns0:link href="https://github.com/hrydgard/ppsspp"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ggml-org/llama.cpp"&gt;https://github.com/ggml-org/llama.cpp&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/hrydgard/ppsspp"&gt;https://github.com/hrydgard/ppsspp&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;LLM inference in C/C++&lt;/div&gt;
+&lt;div&gt;A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:hypery11:flipper-tesla-fsd:1796688000</ns0:id>
-    <ns0:title>hypery11/flipper-tesla-fsd</ns0:title>
-    <ns0:link href="https://github.com/hypery11/flipper-tesla-fsd"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:ikawrakow:ik_llama.cpp:1797811200</ns0:id>
+    <ns0:title>ikawrakow/ik_llama.cpp</ns0:title>
+    <ns0:link href="https://github.com/ikawrakow/ik_llama.cpp"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/hypery11/flipper-tesla-fsd"&gt;https://github.com/hypery11/flipper-tesla-fsd&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ikawrakow/ik_llama.cpp"&gt;https://github.com/ikawrakow/ik_llama.cpp&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Tesla Mod — Flipper Zero &amp; ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.&lt;/div&gt;
+&lt;div&gt;llama.cpp fork with additional SOTA quants and improved performance&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:incoai:splash:1796688000</ns0:id>
-    <ns0:title>incoai/splash</ns0:title>
-    <ns0:link href="https://github.com/incoai/splash"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/incoai/splash"&gt;https://github.com/incoai/splash&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;A local inference engine for Apple silicon, built around the model.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:jesdga95:basalt:1796688000</ns0:id>
+    <ns0:id>urn:github:jesdga95:basalt:1797811200</ns0:id>
     <ns0:title>jesdga95/basalt</ns0:title>
     <ns0:link href="https://github.com/jesdga95/basalt"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/jesdga95/basalt"&gt;https://github.com/jesdga95/basalt&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -142,10 +154,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:jrouwe:JoltPhysics:1796688000</ns0:id>
+    <ns0:id>urn:github:jrouwe:JoltPhysics:1797811200</ns0:id>
     <ns0:title>jrouwe/JoltPhysics</ns0:title>
     <ns0:link href="https://github.com/jrouwe/JoltPhysics"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/jrouwe/JoltPhysics"&gt;https://github.com/jrouwe/JoltPhysics&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -154,75 +166,51 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:kunkundi:crossdesk:1796688000</ns0:id>
-    <ns0:title>kunkundi/crossdesk</ns0:title>
-    <ns0:link href="https://github.com/kunkundi/crossdesk"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:microsoft:onnxruntime:1797811200</ns0:id>
+    <ns0:title>microsoft/onnxruntime</ns0:title>
+    <ns0:link href="https://github.com/microsoft/onnxruntime"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/kunkundi/crossdesk"&gt;https://github.com/kunkundi/crossdesk&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/microsoft/onnxruntime"&gt;https://github.com/microsoft/onnxruntime&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。&lt;/div&gt;
+&lt;div&gt;ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:mg-chao:snow-shot:1796688000</ns0:id>
-    <ns0:title>mg-chao/snow-shot</ns0:title>
-    <ns0:link href="https://github.com/mg-chao/snow-shot"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:mw00:project-maya:1797811200</ns0:id>
+    <ns0:title>mw00/project-maya</ns0:title>
+    <ns0:link href="https://github.com/mw00/project-maya"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mg-chao/snow-shot"&gt;https://github.com/mg-chao/snow-shot&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mw00/project-maya"&gt;https://github.com/mw00/project-maya&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。&lt;/div&gt;
+&lt;div&gt;Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:official-stockfish:Stockfish:1796688000</ns0:id>
-    <ns0:title>official-stockfish/Stockfish</ns0:title>
-    <ns0:link href="https://github.com/official-stockfish/Stockfish"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:recastnavigation:recastnavigation:1797811200</ns0:id>
+    <ns0:title>recastnavigation/recastnavigation</ns0:title>
+    <ns0:link href="https://github.com/recastnavigation/recastnavigation"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/official-stockfish/Stockfish"&gt;https://github.com/official-stockfish/Stockfish&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/recastnavigation/recastnavigation"&gt;https://github.com/recastnavigation/recastnavigation&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A free and strong UCI chess engine&lt;/div&gt;
+&lt;div&gt;Industry-standard navigation-mesh toolset for games&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:openvinotoolkit:openvino:1796688000</ns0:id>
-    <ns0:title>openvinotoolkit/openvino</ns0:title>
-    <ns0:link href="https://github.com/openvinotoolkit/openvino"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:yuan278501381:Tools3000:1797811200</ns0:id>
+    <ns0:title>yuan278501381/Tools3000</ns0:title>
+    <ns0:link href="https://github.com/yuan278501381/Tools3000"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/openvinotoolkit/openvino"&gt;https://github.com/openvinotoolkit/openvino&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/yuan278501381/Tools3000"&gt;https://github.com/yuan278501381/Tools3000&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;OpenVINO™ is an open source toolkit for optimizing and deploying AI inference&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:throneproj:Throne:1796688000</ns0:id>
-    <ns0:title>throneproj/Throne</ns0:title>
-    <ns0:link href="https://github.com/throneproj/Throne"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/throneproj/Throne"&gt;https://github.com/throneproj/Throne&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Cross-platform GUI proxy utility (Empowered by sing-box)&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:zeux:meshoptimizer:1796688000</ns0:id>
-    <ns0:title>zeux/meshoptimizer</ns0:title>
-    <ns0:link href="https://github.com/zeux/meshoptimizer"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/zeux/meshoptimizer"&gt;https://github.com/zeux/meshoptimizer&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Mesh optimization library that makes meshes smaller and faster to render&lt;/div&gt;
+&lt;div&gt;Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS &amp; content search (+ 350 KB MCP), SnapZones &amp; Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR &amp; 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures &amp; &lt;2 MB viewer.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

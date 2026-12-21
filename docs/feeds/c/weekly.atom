@@ -5,15 +5,39 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/c/weekly.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-21T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:Genymobile:scrcpy:1796688000</ns0:id>
+    <ns0:id>urn:github:ESPARGOS:esp-sdr:1797811200</ns0:id>
+    <ns0:title>ESPARGOS/esp-sdr</ns0:title>
+    <ns0:link href="https://github.com/ESPARGOS/esp-sdr"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ESPARGOS/esp-sdr"&gt;https://github.com/ESPARGOS/esp-sdr&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Gamer92000:echo-dot-assist:1797811200</ns0:id>
+    <ns0:title>Gamer92000/echo-dot-assist</ns0:title>
+    <ns0:link href="https://github.com/Gamer92000/echo-dot-assist"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Gamer92000/echo-dot-assist"&gt;https://github.com/Gamer92000/echo-dot-assist&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Genymobile:scrcpy:1797811200</ns0:id>
     <ns0:title>Genymobile/scrcpy</ns0:title>
     <ns0:link href="https://github.com/Genymobile/scrcpy"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Genymobile/scrcpy"&gt;https://github.com/Genymobile/scrcpy&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
@@ -22,111 +46,123 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:HansKristian-Work:vkd3d-proton:1796688000</ns0:id>
-    <ns0:title>HansKristian-Work/vkd3d-proton</ns0:title>
-    <ns0:link href="https://github.com/HansKristian-Work/vkd3d-proton"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:KernelSU-Next:KernelSU-Next:1797811200</ns0:id>
+    <ns0:title>KernelSU-Next/KernelSU-Next</ns0:title>
+    <ns0:link href="https://github.com/KernelSU-Next/KernelSU-Next"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/HansKristian-Work/vkd3d-proton"&gt;https://github.com/HansKristian-Work/vkd3d-proton&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/KernelSU-Next/KernelSU-Next"&gt;https://github.com/KernelSU-Next/KernelSU-Next&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Fork of VKD3D. Development branches for Proton's Direct3D 12 implementation.&lt;/div&gt;
+&lt;div&gt;An advanced Kernel based root solution for Android&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:InterceptSuite:ProxyBridge:1796688000</ns0:id>
-    <ns0:title>InterceptSuite/ProxyBridge</ns0:title>
-    <ns0:link href="https://github.com/InterceptSuite/ProxyBridge"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:PureDarwin:PureDarwin:1797811200</ns0:id>
+    <ns0:title>PureDarwin/PureDarwin</ns0:title>
+    <ns0:link href="https://github.com/PureDarwin/PureDarwin"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/InterceptSuite/ProxyBridge"&gt;https://github.com/InterceptSuite/ProxyBridge&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/PureDarwin/PureDarwin"&gt;https://github.com/PureDarwin/PureDarwin&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Proxy Client to force proxy to any Windows, MacOS, Linux, Android &amp; iOS Application TCP and UDP traffic&lt;/div&gt;
+&lt;div&gt;Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:daijro:camoufox:1796688000</ns0:id>
-    <ns0:title>daijro/camoufox</ns0:title>
-    <ns0:link href="https://github.com/daijro/camoufox"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:aircrack-ng:aircrack-ng:1797811200</ns0:id>
+    <ns0:title>aircrack-ng/aircrack-ng</ns0:title>
+    <ns0:link href="https://github.com/aircrack-ng/aircrack-ng"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/daijro/camoufox"&gt;https://github.com/daijro/camoufox&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/aircrack-ng/aircrack-ng"&gt;https://github.com/aircrack-ng/aircrack-ng&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;🦊 Anti-detect browser&lt;/div&gt;
+&lt;div&gt;WiFi security auditing tools suite&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:flipperdevices:flipperzero-firmware:1796688000</ns0:id>
-    <ns0:title>flipperdevices/flipperzero-firmware</ns0:title>
-    <ns0:link href="https://github.com/flipperdevices/flipperzero-firmware"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:antirez:ds4:1797811200</ns0:id>
+    <ns0:title>antirez/ds4</ns0:title>
+    <ns0:link href="https://github.com/antirez/ds4"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/flipperdevices/flipperzero-firmware"&gt;https://github.com/flipperdevices/flipperzero-firmware&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/antirez/ds4"&gt;https://github.com/antirez/ds4&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Flipper Zero firmware source code&lt;/div&gt;
+&lt;div&gt;DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:madler:zlib:1796688000</ns0:id>
-    <ns0:title>madler/zlib</ns0:title>
-    <ns0:link href="https://github.com/madler/zlib"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:daijro:camoucat:1797811200</ns0:id>
+    <ns0:title>daijro/camoucat</ns0:title>
+    <ns0:link href="https://github.com/daijro/camoucat"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/madler/zlib"&gt;https://github.com/madler/zlib&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/daijro/camoucat"&gt;https://github.com/daijro/camoucat&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A massively spiffy yet delicately unobtrusive compression library.&lt;/div&gt;
+&lt;div&gt;🐱 Anti-detect browser based on Mozilla's Firefox&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:meta:zstd:1796688000</ns0:id>
-    <ns0:title>meta/zstd</ns0:title>
-    <ns0:link href="https://github.com/meta/zstd"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:espressif:esp-drone:1797811200</ns0:id>
+    <ns0:title>espressif/esp-drone</ns0:title>
+    <ns0:link href="https://github.com/espressif/esp-drone"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/meta/zstd"&gt;https://github.com/meta/zstd&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/espressif/esp-drone"&gt;https://github.com/espressif/esp-drone&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Zstandard - Fast real-time compression algorithm&lt;/div&gt;
+&lt;div&gt;Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:microsoft:PowerToys:1796688000</ns0:id>
-    <ns0:title>microsoft/PowerToys</ns0:title>
-    <ns0:link href="https://github.com/microsoft/PowerToys"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:henrypp:memreduct:1797811200</ns0:id>
+    <ns0:title>henrypp/memreduct</ns0:title>
+    <ns0:link href="https://github.com/henrypp/memreduct"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/microsoft/PowerToys"&gt;https://github.com/microsoft/PowerToys&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/henrypp/memreduct"&gt;https://github.com/henrypp/memreduct&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows&lt;/div&gt;
+&lt;div&gt;Lightweight real-time memory management application to monitor and clean system memory on your computer.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:nginx:nginx:1796688000</ns0:id>
-    <ns0:title>nginx/nginx</ns0:title>
-    <ns0:link href="https://github.com/nginx/nginx"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:meta:muse-gadget-sdk:1797811200</ns0:id>
+    <ns0:title>meta/muse-gadget-sdk</ns0:title>
+    <ns0:link href="https://github.com/meta/muse-gadget-sdk"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/nginx/nginx"&gt;https://github.com/nginx/nginx&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/meta/muse-gadget-sdk"&gt;https://github.com/meta/muse-gadget-sdk&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;The official NGINX Open Source repository.&lt;/div&gt;
+&lt;div&gt;Open source SDK to build Muse gadgets&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:open-quantum-safe:liboqs:1796688000</ns0:id>
-    <ns0:title>open-quantum-safe/liboqs</ns0:title>
-    <ns0:link href="https://github.com/open-quantum-safe/liboqs"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:openwrt:openwrt:1797811200</ns0:id>
+    <ns0:title>openwrt/openwrt</ns0:title>
+    <ns0:link href="https://github.com/openwrt/openwrt"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/open-quantum-safe/liboqs"&gt;https://github.com/open-quantum-safe/liboqs&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/openwrt/openwrt"&gt;https://github.com/openwrt/openwrt&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;C library for prototyping and experimenting with quantum-resistant cryptography&lt;/div&gt;
+&lt;div&gt;This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:php:php-src:1797811200</ns0:id>
+    <ns0:title>php/php-src</ns0:title>
+    <ns0:link href="https://github.com/php/php-src"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/php/php-src"&gt;https://github.com/php/php-src&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;The PHP Interpreter&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

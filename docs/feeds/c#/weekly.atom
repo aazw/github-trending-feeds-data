@@ -5,15 +5,63 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/c%23/weekly.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-21T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:CoplayDev:unity-mcp:1796688000</ns0:id>
+    <ns0:id>urn:github:1Remote:1Remote:1797811200</ns0:id>
+    <ns0:title>1Remote/1Remote</ns0:title>
+    <ns0:link href="https://github.com/1Remote/1Remote"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/1Remote/1Remote"&gt;https://github.com/1Remote/1Remote&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;One Remote Access Manager to Rule Them All&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:AvaloniaUI:Avalonia:1797811200</ns0:id>
+    <ns0:title>AvaloniaUI/Avalonia</ns0:title>
+    <ns0:link href="https://github.com/AvaloniaUI/Avalonia"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/AvaloniaUI/Avalonia"&gt;https://github.com/AvaloniaUI/Avalonia&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Azure:azure-powershell:1797811200</ns0:id>
+    <ns0:title>Azure/azure-powershell</ns0:title>
+    <ns0:link href="https://github.com/Azure/azure-powershell"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Azure/azure-powershell"&gt;https://github.com/Azure/azure-powershell&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Microsoft Azure PowerShell&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Azure:azure-sdk-for-net:1797811200</ns0:id>
+    <ns0:title>Azure/azure-sdk-for-net</ns0:title>
+    <ns0:link href="https://github.com/Azure/azure-sdk-for-net"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Azure/azure-sdk-for-net"&gt;https://github.com/Azure/azure-sdk-for-net&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;This repository is for active development of the Azure SDK for .NET. For consumers of the SDK we recommend visiting our public developer docs at https://learn.microsoft.com/dotnet/azure/ or our versioned developer docs at https://azure.github.io/azure-sdk-for-net.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:CoplayDev:unity-mcp:1797811200</ns0:id>
     <ns0:title>CoplayDev/unity-mcp</ns0:title>
     <ns0:link href="https://github.com/CoplayDev/unity-mcp"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/CoplayDev/unity-mcp"&gt;https://github.com/CoplayDev/unity-mcp&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
@@ -22,22 +70,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Devolutions:UniGetUI:1796688000</ns0:id>
-    <ns0:title>Devolutions/UniGetUI</ns0:title>
-    <ns0:link href="https://github.com/Devolutions/UniGetUI"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Devolutions/UniGetUI"&gt;https://github.com/Devolutions/UniGetUI&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:Facepunch:sbox-public:1796688000</ns0:id>
+    <ns0:id>urn:github:Facepunch:sbox-public:1797811200</ns0:id>
     <ns0:title>Facepunch/sbox-public</ns0:title>
     <ns0:link href="https://github.com/Facepunch/sbox-public"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Facepunch/sbox-public"&gt;https://github.com/Facepunch/sbox-public&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
@@ -46,159 +82,171 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:IvanMurzak:Unity-MCP:1796688000</ns0:id>
-    <ns0:title>IvanMurzak/Unity-MCP</ns0:title>
-    <ns0:link href="https://github.com/IvanMurzak/Unity-MCP"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:Jackett:Jackett:1797811200</ns0:id>
+    <ns0:title>Jackett/Jackett</ns0:title>
+    <ns0:link href="https://github.com/Jackett/Jackett"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/IvanMurzak/Unity-MCP"&gt;https://github.com/IvanMurzak/Unity-MCP&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Jackett/Jackett"&gt;https://github.com/Jackett/Jackett&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single line. Works with Claude Code, Gemini, Copilot, Cursor and any other absolutely for free.&lt;/div&gt;
+&lt;div&gt;API Support for your favorite torrent trackers&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:QL-Win:QuickLook:1796688000</ns0:id>
-    <ns0:title>QL-Win/QuickLook</ns0:title>
-    <ns0:link href="https://github.com/QL-Win/QuickLook"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:Kareadita:Kavita:1797811200</ns0:id>
+    <ns0:title>Kareadita/Kavita</ns0:title>
+    <ns0:link href="https://github.com/Kareadita/Kavita"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/QL-Win/QuickLook"&gt;https://github.com/QL-Win/QuickLook&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Kareadita/Kavita"&gt;https://github.com/Kareadita/Kavita&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Bring macOS “Quick Look” feature to Windows&lt;/div&gt;
+&lt;div&gt;Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all your reading needs. Setup your own server and share your reading collection with your friends and family.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Smart-Paocai:VioletToolBox:1796688000</ns0:id>
-    <ns0:title>Smart-Paocai/VioletToolBox</ns0:title>
-    <ns0:link href="https://github.com/Smart-Paocai/VioletToolBox"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:KnifeLemon:Filee:1797811200</ns0:id>
+    <ns0:title>KnifeLemon/Filee</ns0:title>
+    <ns0:link href="https://github.com/KnifeLemon/Filee"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Smart-Paocai/VioletToolBox"&gt;https://github.com/Smart-Paocai/VioletToolBox&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/KnifeLemon/Filee"&gt;https://github.com/KnifeLemon/Filee&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;一款面向安卓开发的多功能玩机工具箱&lt;/div&gt;
+&lt;div&gt;Free, open-source file converter. Convert 300+ formats offline by drag &amp; drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:TelegramMessenger:Unigram:1796688000</ns0:id>
-    <ns0:title>TelegramMessenger/Unigram</ns0:title>
-    <ns0:link href="https://github.com/TelegramMessenger/Unigram"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:Lidarr:Lidarr:1797811200</ns0:id>
+    <ns0:title>Lidarr/Lidarr</ns0:title>
+    <ns0:link href="https://github.com/Lidarr/Lidarr"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/TelegramMessenger/Unigram"&gt;https://github.com/TelegramMessenger/Unigram&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Lidarr/Lidarr"&gt;https://github.com/Lidarr/Lidarr&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Telegram for Windows&lt;/div&gt;
+&lt;div&gt;Looks and smells like Sonarr but made for music.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:bitwarden:server:1796688000</ns0:id>
-    <ns0:title>bitwarden/server</ns0:title>
-    <ns0:link href="https://github.com/bitwarden/server"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:PowerShell:PowerShell:1797811200</ns0:id>
+    <ns0:title>PowerShell/PowerShell</ns0:title>
+    <ns0:link href="https://github.com/PowerShell/PowerShell"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bitwarden/server"&gt;https://github.com/bitwarden/server&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/PowerShell/PowerShell"&gt;https://github.com/PowerShell/PowerShell&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Bitwarden infrastructure/backend (API, database, Docker, etc).&lt;/div&gt;
+&lt;div&gt;PowerShell for every system!&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:d2phap:ImageGlass:1796688000</ns0:id>
-    <ns0:title>d2phap/ImageGlass</ns0:title>
-    <ns0:link href="https://github.com/d2phap/ImageGlass"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:id>urn:github:SubtitleEdit:subtitleedit:1797811200</ns0:id>
+    <ns0:title>SubtitleEdit/subtitleedit</ns0:title>
+    <ns0:link href="https://github.com/SubtitleEdit/subtitleedit"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/d2phap/ImageGlass"&gt;https://github.com/d2phap/ImageGlass&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/SubtitleEdit/subtitleedit"&gt;https://github.com/SubtitleEdit/subtitleedit&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;🏞 A fast, open-source, modern image viewer for 90+ formats – including WEBP, GIF, SVG, AVIF, JXL, HEIC and more – built for smooth browsing across Windows, macOS, and Linux.&lt;/div&gt;
+&lt;div&gt;the subtitle editor :)&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:hellzerg:optimizer:1796688000</ns0:id>
+    <ns0:id>urn:github:Tianyu199509:DeskBox:1797811200</ns0:id>
+    <ns0:title>Tianyu199509/DeskBox</ns0:title>
+    <ns0:link href="https://github.com/Tianyu199509/DeskBox"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Tianyu199509/DeskBox"&gt;https://github.com/Tianyu199509/DeskBox&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:VlcekM:MeitouClient:1797811200</ns0:id>
+    <ns0:title>VlcekM/MeitouClient</ns0:title>
+    <ns0:link href="https://github.com/VlcekM/MeitouClient"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/VlcekM/MeitouClient"&gt;https://github.com/VlcekM/MeitouClient&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Zaneris:passenger:1797811200</ns0:id>
+    <ns0:title>Zaneris/passenger</ns0:title>
+    <ns0:link href="https://github.com/Zaneris/passenger"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Zaneris/passenger"&gt;https://github.com/Zaneris/passenger&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:babalae:better-genshin-impact:1797811200</ns0:id>
+    <ns0:title>babalae/better-genshin-impact</ns0:title>
+    <ns0:link href="https://github.com/babalae/better-genshin-impact"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/babalae/better-genshin-impact"&gt;https://github.com/babalae/better-genshin-impact&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;📦BetterGI · 更好的原神 - 自动拾取 | 自动剧情 | 全自动钓鱼(AI) | 全自动七圣召唤 | 自动伐木 | 自动刷本 | 自动采集/挖矿/锄地 | 一条龙 | 全连音游 | 自动烹饪 | 桌面分身 - UI Automation Testing Tools For Genshin Impact&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:builtbybel:Bloatynosy:1797811200</ns0:id>
+    <ns0:title>builtbybel/Bloatynosy</ns0:title>
+    <ns0:link href="https://github.com/builtbybel/Bloatynosy"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/builtbybel/Bloatynosy"&gt;https://github.com/builtbybel/Bloatynosy&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;The Windows debloater.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:bulaofen0036-coder:TIA_Portal_Openness_MCP:1797811200</ns0:id>
+    <ns0:title>bulaofen0036-coder/TIA_Portal_Openness_MCP</ns0:title>
+    <ns0:link href="https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP"&gt;https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Drive Siemens TIA Portal V20/V21 (STEP 7, WinCC Unified) from any MCP client — create projects, generate PLC &amp; HMI, compile &amp; diagnose. Prebuilt runtime, no Openness coding required.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:files-community:Files:1797811200</ns0:id>
+    <ns0:title>files-community/Files</ns0:title>
+    <ns0:link href="https://github.com/files-community/Files"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/files-community/Files"&gt;https://github.com/files-community/Files&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A modern file manager that helps users organize their files and folders.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:hellzerg:optimizer:1797811200</ns0:id>
     <ns0:title>hellzerg/optimizer</ns0:title>
     <ns0:link href="https://github.com/hellzerg/optimizer"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/hellzerg/optimizer"&gt;https://github.com/hellzerg/optimizer&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;The finest Windows Optimizer&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:luolangaga:tubatools:1796688000</ns0:id>
-    <ns0:title>luolangaga/tubatools</ns0:title>
-    <ns0:link href="https://github.com/luolangaga/tubatools"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/luolangaga/tubatools"&gt;https://github.com/luolangaga/tubatools&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;这是基于图吧工具箱的使用WinUI 3 全新重构的版本，一款由社区驱动、深度契合 Windows 11 设计美学的现代化工具箱。它不仅确保你始终使用最新版本的工具，还集成了更加丰富的实用内置 fluent 风格的工具，更可满足高度自定义的个性化需求。&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:memstechtips:Winhance:1796688000</ns0:id>
-    <ns0:title>memstechtips/Winhance</ns0:title>
-    <ns0:link href="https://github.com/memstechtips/Winhance"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/memstechtips/Winhance"&gt;https://github.com/memstechtips/Winhance&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Application designed to optimize, customize and enhance your Windows experience.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:microsoft:semantic-kernel:1796688000</ns0:id>
-    <ns0:title>microsoft/semantic-kernel</ns0:title>
-    <ns0:link href="https://github.com/microsoft/semantic-kernel"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/microsoft/semantic-kernel"&gt;https://github.com/microsoft/semantic-kernel&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Integrate cutting-edge LLM technology quickly and easily into your apps&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:ppy:osu:1796688000</ns0:id>
-    <ns0:title>ppy/osu</ns0:title>
-    <ns0:link href="https://github.com/ppy/osu"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ppy/osu"&gt;https://github.com/ppy/osu&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;rhythm is just a *click* away!&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:tModLoader:tModLoader:1796688000</ns0:id>
-    <ns0:title>tModLoader/tModLoader</ns0:title>
-    <ns0:link href="https://github.com/tModLoader/tModLoader"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/tModLoader/tModLoader"&gt;https://github.com/tModLoader/tModLoader&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;A mod to make and play Terraria mods. Supports Terraria 1.4 (and earlier) installations&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:yksr-melt:Meltype:1796688000</ns0:id>
-    <ns0:title>yksr-melt/Meltype</ns0:title>
-    <ns0:link href="https://github.com/yksr-melt/Meltype"/>
-    <ns0:updated>2026-12-08T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/yksr-melt/Meltype"&gt;https://github.com/yksr-melt/Meltype&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;雪解けのように、半角/全角の壁を溶かす日本語入力。&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>
