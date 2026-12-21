@@ -5,320 +5,284 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/new-arrivals/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-20T19:29:27+00:00</ns0:updated>
+  <ns0:updated>2026-12-21T22:48:07+00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:Azure:AgentBaker:1797724800</ns0:id>
-    <ns0:title>[go] Azure/AgentBaker</ns0:title>
-    <ns0:link href="https://github.com/Azure/AgentBaker"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:VivaLaVent:ps5-bazzite-deck:1797811200</ns0:id>
+    <ns0:title>[shell] VivaLaVent/ps5-bazzite-deck</ns0:title>
+    <ns0:link href="https://github.com/VivaLaVent/ps5-bazzite-deck"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Azure/AgentBaker"&gt;https://github.com/Azure/AgentBaker&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/VivaLaVent/ps5-bazzite-deck"&gt;https://github.com/VivaLaVent/ps5-bazzite-deck&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; shell&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well as rich support on different OS image with optimized k8s binaries.&lt;/div&gt;
+&lt;div&gt;Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Azure:azure-dev:1797724800</ns0:id>
-    <ns0:title>[go] Azure/azure-dev</ns0:title>
-    <ns0:link href="https://github.com/Azure/azure-dev"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:onomondo:onomondo-uicc:1797811200</ns0:id>
+    <ns0:title>[c] onomondo/onomondo-uicc</ns0:title>
+    <ns0:link href="https://github.com/onomondo/onomondo-uicc"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Azure/azure-dev"&gt;https://github.com/Azure/azure-dev&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;A developer CLI for working with Azure resources to build and deploy AI applications. Commands map to key workflow stages: code, build, deploy, and monitor.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:Silo-Server:silo-server:1797724800</ns0:id>
-    <ns0:title>[go] Silo-Server/silo-server</ns0:title>
-    <ns0:link href="https://github.com/Silo-Server/silo-server"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Silo-Server/silo-server"&gt;https://github.com/Silo-Server/silo-server&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:langchain-ai:terraform:1797724800</ns0:id>
-    <ns0:title>[hcl] langchain-ai/terraform</ns0:title>
-    <ns0:link href="https://github.com/langchain-ai/terraform"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/langchain-ai/terraform"&gt;https://github.com/langchain-ai/terraform&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; hcl&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Repository containing langchain terraform modules&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:FeSens:openTPU:1797724800</ns0:id>
-    <ns0:title>[verilog] FeSens/openTPU</ns0:title>
-    <ns0:link href="https://github.com/FeSens/openTPU"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/FeSens/openTPU"&gt;https://github.com/FeSens/openTPU&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; verilog&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;An open-source AI accelerator, developed by AI: RTL, ISA, simulator, compiler and profiler in one repo. Runs Qwen3, LFM2.5 and Qwen3.5 on a Kintex-7 PCIe card.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:martin-ger:esp32_nat_router:1797724800</ns0:id>
-    <ns0:title>[c] martin-ger/esp32_nat_router</ns0:title>
-    <ns0:link href="https://github.com/martin-ger/esp32_nat_router"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/martin-ger/esp32_nat_router"&gt;https://github.com/martin-ger/esp32_nat_router&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/onomondo/onomondo-uicc"&gt;https://github.com/onomondo/onomondo-uicc&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;An AI-enabled NAT Router/Firewall for the ESP32&lt;/div&gt;
+&lt;div&gt;Onomondo UICC - a software implementation of SIM/UICC/USIM&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:flowsint:flowsint:1797724800</ns0:id>
-    <ns0:title>[typescript] flowsint/flowsint</ns0:title>
-    <ns0:link href="https://github.com/flowsint/flowsint"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:crane-casa:crane:1797811200</ns0:id>
+    <ns0:title>[zig] crane-casa/crane</ns0:title>
+    <ns0:link href="https://github.com/crane-casa/crane"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/flowsint/flowsint"&gt;https://github.com/flowsint/flowsint&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:openhackai:OpenHack:1797724800</ns0:id>
-    <ns0:title>[typescript] openhackai/OpenHack</ns0:title>
-    <ns0:link href="https://github.com/openhackai/OpenHack"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/openhackai/OpenHack"&gt;https://github.com/openhackai/OpenHack&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;The #1 Open Source Pentest Harness&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:BF556:Feeder:1797724800</ns0:id>
-    <ns0:title>[openscad] BF556/Feeder</ns0:title>
-    <ns0:link href="https://github.com/BF556/Feeder"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/BF556/Feeder"&gt;https://github.com/BF556/Feeder&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; openscad&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/crane-casa/crane"&gt;https://github.com/crane-casa/crane&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; zig&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:cristipufu:strata-files:1797724800</ns0:id>
-    <ns0:title>[swift] cristipufu/strata-files</ns0:title>
-    <ns0:link href="https://github.com/cristipufu/strata-files"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:lyndsey-ferguson:fastlane-plugin-test_center:1797811200</ns0:id>
+    <ns0:title>[ruby] lyndsey-ferguson/fastlane-plugin-test_center</ns0:title>
+    <ns0:link href="https://github.com/lyndsey-ferguson/fastlane-plugin-test_center"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/cristipufu/strata-files"&gt;https://github.com/cristipufu/strata-files&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; swift&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/lyndsey-ferguson/fastlane-plugin-test_center"&gt;https://github.com/lyndsey-ferguson/fastlane-plugin-test_center&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; ruby&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane.&lt;/div&gt;
+&lt;div&gt;🎯 The best fastlane plugin to understand and tame misbehaving iOS tests 🎉&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:rough-stuff:rough:1797724800</ns0:id>
-    <ns0:title>[html] rough-stuff/rough</ns0:title>
-    <ns0:link href="https://github.com/rough-stuff/rough"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:AgentPhone-AI:skills:1797811200</ns0:id>
+    <ns0:title>[unknown] AgentPhone-AI/skills</ns0:title>
+    <ns0:link href="https://github.com/AgentPhone-AI/skills"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/rough-stuff/rough"&gt;https://github.com/rough-stuff/rough&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/AgentPhone-AI/skills"&gt;https://github.com/AgentPhone-AI/skills&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; unknown&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;AgentPhone plugin for Claude Code — phone calls, SMS, and voice for AI agents&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:VoltAgent:claude-code-skills:1797811200</ns0:id>
+    <ns0:title>[unknown] VoltAgent/claude-code-skills</ns0:title>
+    <ns0:link href="https://github.com/VoltAgent/claude-code-skills"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/VoltAgent/claude-code-skills"&gt;https://github.com/VoltAgent/claude-code-skills&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; unknown&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Pouzor:homelable:1797811200</ns0:id>
+    <ns0:title>[typescript] Pouzor/homelable</ns0:title>
+    <ns0:link href="https://github.com/Pouzor/homelable"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Pouzor/homelable"&gt;https://github.com/Pouzor/homelable&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitoring&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:qixing-jk:all-api-hub:1797811200</ns0:id>
+    <ns0:title>[typescript] qixing-jk/all-api-hub</ns0:title>
+    <ns0:link href="https://github.com/qixing-jk/all-api-hub"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/qixing-jk/all-api-hub"&gt;https://github.com/qixing-jk/all-api-hub&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;All-in-one New-API/Sub2API account hub: balance/usage dashboard, auto check-in, one-click keys, price comparison, health checks, plus advanced channel management | 一站式 New-API/Sub2API 等中转站账号管理：余额/用量看板、自动签到、密钥一键使用、价格对比、可用性测试，另提供高级渠道管理&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:bulaofen0036-coder:TIA_Portal_Openness_MCP:1797811200</ns0:id>
+    <ns0:title>[c#] bulaofen0036-coder/TIA_Portal_Openness_MCP</ns0:title>
+    <ns0:link href="https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP"&gt;https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Drive Siemens TIA Portal V20/V21 (STEP 7, WinCC Unified) from any MCP client — create projects, generate PLC &amp; HMI, compile &amp; diagnose. Prebuilt runtime, no Openness coding required.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:r-hub:cransays:1797811200</ns0:id>
+    <ns0:title>[r] r-hub/cransays</ns0:title>
+    <ns0:link href="https://github.com/r-hub/cransays"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/r-hub/cransays"&gt;https://github.com/r-hub/cransays&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; r&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Creates an Overview of CRAN Incoming Submissions 📬&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:op7418:guizang-social-card-skill:1797811200</ns0:id>
+    <ns0:title>[html] op7418/guizang-social-card-skill</ns0:title>
+    <ns0:link href="https://github.com/op7418/guizang-social-card-skill"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/op7418/guizang-social-card-skill"&gt;https://github.com/op7418/guizang-social-card-skill&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; html&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Create graphics with a hand-drawn, sketchy, appearance&lt;/div&gt;
+&lt;div&gt;🪧 Claude Code / Codex skill — generate Xiaohongshu carousels &amp; WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Anil-matcha:open-skydive:1797724800</ns0:id>
-    <ns0:title>[python] Anil-matcha/open-skydive</ns0:title>
-    <ns0:link href="https://github.com/Anil-matcha/open-skydive"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:NVIDIA:NOCA:1797811200</ns0:id>
+    <ns0:title>[python] NVIDIA/NOCA</ns0:title>
+    <ns0:link href="https://github.com/NVIDIA/NOCA"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Anil-matcha/open-skydive"&gt;https://github.com/Anil-matcha/open-skydive&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/NVIDIA/NOCA"&gt;https://github.com/NVIDIA/NOCA&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Open-source voice-and-screen agent. Say it, your Mac does it.&lt;/div&gt;
+&lt;div&gt;NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:kalil0321:reverse-api-engineer:1797724800</ns0:id>
-    <ns0:title>[python] kalil0321/reverse-api-engineer</ns0:title>
-    <ns0:link href="https://github.com/kalil0321/reverse-api-engineer"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:lcy362:agnes-video-generator:1797811200</ns0:id>
+    <ns0:title>[python] lcy362/agnes-video-generator</ns0:title>
+    <ns0:link href="https://github.com/lcy362/agnes-video-generator"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/kalil0321/reverse-api-engineer"&gt;https://github.com/kalil0321/reverse-api-engineer&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/lcy362/agnes-video-generator"&gt;https://github.com/lcy362/agnes-video-generator&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.&lt;/div&gt;
+&lt;div&gt;Free AI video generator — open-source &amp; self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:codeharborhub:codeharborhub.github.io:1797724800</ns0:id>
-    <ns0:title>[mdx] codeharborhub/codeharborhub.github.io</ns0:title>
-    <ns0:link href="https://github.com/codeharborhub/codeharborhub.github.io"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:starknet-foundation:starknet-docs:1797811200</ns0:id>
+    <ns0:title>[mdx] starknet-foundation/starknet-docs</ns0:title>
+    <ns0:link href="https://github.com/starknet-foundation/starknet-docs"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/codeharborhub/codeharborhub.github.io"&gt;https://github.com/codeharborhub/codeharborhub.github.io&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/starknet-foundation/starknet-docs"&gt;https://github.com/starknet-foundation/starknet-docs&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; mdx&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Our mission is to provide accessible and comprehensive educational resources to learners of all levels, from beginners to advanced professionals. Whether you're looking to kickstart your career in web development, master a new programming language, or stay updated on the latest tech trends, we've got you covered.&lt;/div&gt;
+&lt;div&gt;Starknet's developer documentation&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:ARMSX2:ARMSX3:1797724800</ns0:id>
-    <ns0:title>[c++] ARMSX2/ARMSX3</ns0:title>
-    <ns0:link href="https://github.com/ARMSX2/ARMSX3"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:IPADS-SAI:Mobiinfer-Android:1797811200</ns0:id>
+    <ns0:title>[c++] IPADS-SAI/Mobiinfer-Android</ns0:title>
+    <ns0:link href="https://github.com/IPADS-SAI/Mobiinfer-Android"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ARMSX2/ARMSX3"&gt;https://github.com/ARMSX2/ARMSX3&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/IPADS-SAI/Mobiinfer-Android"&gt;https://github.com/IPADS-SAI/Mobiinfer-Android&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Android port of RPCS3 for ARM64 devices. From one of the founders of ARMSX2: jpolo1224&lt;/div&gt;
+&lt;div&gt;MobiInfer runs 35B-A3B-class MoE models fully on-device on the Qualcomm Hexagon NPU, streaming experts from flash with prefetch scheduling and speculative speculation.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:ZimengXiong:PancakeSlicer:1797724800</ns0:id>
-    <ns0:title>[c++] ZimengXiong/PancakeSlicer</ns0:title>
-    <ns0:link href="https://github.com/ZimengXiong/PancakeSlicer"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:InukaAsith:TwinDesk:1797811200</ns0:id>
+    <ns0:title>[javascript] InukaAsith/TwinDesk</ns0:title>
+    <ns0:link href="https://github.com/InukaAsith/TwinDesk"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ZimengXiong/PancakeSlicer"&gt;https://github.com/ZimengXiong/PancakeSlicer&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Self-hosted 3D printing slicer with a web UI, built on the OrcaSlicer engine, with non-planar slicing. Docker (amd64/arm64) + desktop.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:aston314:hongguo-tv-releases:1797724800</ns0:id>
-    <ns0:title>[javascript] aston314/hongguo-tv-releases</ns0:title>
-    <ns0:link href="https://github.com/aston314/hongguo-tv-releases"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/aston314/hongguo-tv-releases"&gt;https://github.com/aston314/hongguo-tv-releases&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/InukaAsith/TwinDesk"&gt;https://github.com/InukaAsith/TwinDesk&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; javascript&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;红果短剧 Android TV 及webOS、Mac、Windows 、Linux正式安装包、版本信息与更新说明 Android TV,webOS,Mac,Windows,Linux app for Hongguo short dramas.&lt;/div&gt;
+&lt;div&gt;All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:jonico:awesome-runners:1797724800</ns0:id>
-    <ns0:title>[scss] jonico/awesome-runners</ns0:title>
-    <ns0:link href="https://github.com/jonico/awesome-runners"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:henjicc:say-it:1797811200</ns0:id>
+    <ns0:title>[rust] henjicc/say-it</ns0:title>
+    <ns0:link href="https://github.com/henjicc/say-it"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/jonico/awesome-runners"&gt;https://github.com/jonico/awesome-runners&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; scss&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;A curated list of awesome self-hosted GitHub Action runners in a large comparison matrix&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:DayuanJiang:PecoFence:1797724800</ns0:id>
-    <ns0:title>[rust] DayuanJiang/PecoFence</ns0:title>
-    <ns0:link href="https://github.com/DayuanJiang/PecoFence"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/DayuanJiang/PecoFence"&gt;https://github.com/DayuanJiang/PecoFence&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/henjicc/say-it"&gt;https://github.com/henjicc/say-it&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.&lt;/div&gt;
+&lt;div&gt;开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant &amp; subtitles&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:shadijhade:glint:1797724800</ns0:id>
-    <ns0:title>[rust] shadijhade/glint</ns0:title>
-    <ns0:link href="https://github.com/shadijhade/glint"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:dromara:fast-request:1797811200</ns0:id>
+    <ns0:title>[java] dromara/fast-request</ns0:title>
+    <ns0:link href="https://github.com/dromara/fast-request"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/shadijhade/glint"&gt;https://github.com/shadijhade/glint&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:godot-gdunit-labs:gdUnit4:1797724800</ns0:id>
-    <ns0:title>[gdscript] godot-gdunit-labs/gdUnit4</ns0:title>
-    <ns0:link href="https://github.com/godot-gdunit-labs/gdUnit4"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/godot-gdunit-labs/gdUnit4"&gt;https://github.com/godot-gdunit-labs/gdUnit4&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; gdscript&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Embedded unit testing framework for Godot 4 supporting GDScript and C#. Features test-driven development, embedded test inspector, extensive assertions, mocking, scene testing.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:apache:nullaway:1797724800</ns0:id>
-    <ns0:title>[java] apache/nullaway</ns0:title>
-    <ns0:link href="https://github.com/apache/nullaway"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/apache/nullaway"&gt;https://github.com/apache/nullaway&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/dromara/fast-request"&gt;https://github.com/dromara/fast-request&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; java&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead&lt;/div&gt;
+&lt;div&gt;IntelliJ IDEA plugin Fast Request&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:yashoncode:meetube:1797724800</ns0:id>
-    <ns0:title>[java] yashoncode/meetube</ns0:title>
-    <ns0:link href="https://github.com/yashoncode/meetube"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:simbasjungles:free-my-tv:1797811200</ns0:id>
+    <ns0:title>[java] simbasjungles/free-my-tv</ns0:title>
+    <ns0:link href="https://github.com/simbasjungles/free-my-tv"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/yashoncode/meetube"&gt;https://github.com/yashoncode/meetube&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/simbasjungles/free-my-tv"&gt;https://github.com/simbasjungles/free-my-tv&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; java&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.&lt;/div&gt;
+&lt;div&gt;A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:artraweditor:ART:1797724800</ns0:id>
-    <ns0:title>[visual-basic-6.0] artraweditor/ART</ns0:title>
-    <ns0:link href="https://github.com/artraweditor/ART"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:raster-foundry:raster-foundry:1797811200</ns0:id>
+    <ns0:title>[scala] raster-foundry/raster-foundry</ns0:title>
+    <ns0:link href="https://github.com/raster-foundry/raster-foundry"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/artraweditor/ART"&gt;https://github.com/artraweditor/ART&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; visual-basic-6.0&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/raster-foundry/raster-foundry"&gt;https://github.com/raster-foundry/raster-foundry&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; scala&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;The ART raw image processor&lt;/div&gt;
+&lt;div&gt;The Raster Foundry web application.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:droidrun:mobilerun-portal:1797724800</ns0:id>
-    <ns0:title>[kotlin] droidrun/mobilerun-portal</ns0:title>
-    <ns0:link href="https://github.com/droidrun/mobilerun-portal"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:raymondchins:Bridgeplay:1797811200</ns0:id>
+    <ns0:title>[scala] raymondchins/Bridgeplay</ns0:title>
+    <ns0:link href="https://github.com/raymondchins/Bridgeplay"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/droidrun/mobilerun-portal"&gt;https://github.com/droidrun/mobilerun-portal&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; kotlin&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/raymondchins/Bridgeplay"&gt;https://github.com/raymondchins/Bridgeplay&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; scala&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Automate your mobile devices with natural language commands - the counterpart android app for the mobilerun framework&lt;/div&gt;
+&lt;div&gt;Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:impin2rex:Laya:1797724800</ns0:id>
-    <ns0:title>[kotlin] impin2rex/Laya</ns0:title>
-    <ns0:link href="https://github.com/impin2rex/Laya"/>
-    <ns0:updated>2026-12-20T00:00:00</ns0:updated>
+    <ns0:id>urn:github:hoglet67:BeebFpga:1797811200</ns0:id>
+    <ns0:title>[vhdl] hoglet67/BeebFpga</ns0:title>
+    <ns0:link href="https://github.com/hoglet67/BeebFpga"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/impin2rex/Laya"&gt;https://github.com/impin2rex/Laya&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; kotlin&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/hoglet67/BeebFpga"&gt;https://github.com/hoglet67/BeebFpga&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vhdl&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:udhaykumarbala:cleanyourtv-app:1797811200</ns0:id>
+    <ns0:title>[kotlin] udhaykumarbala/cleanyourtv-app</ns0:title>
+    <ns0:link href="https://github.com/udhaykumarbala/cleanyourtv-app"/>
+    <ns0:updated>2026-12-21T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/udhaykumarbala/cleanyourtv-app"&gt;https://github.com/udhaykumarbala/cleanyourtv-app&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; kotlin&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A community-built phone app for Clean Your TV: clean up an Android TV from your phone. No laptop, no coding agent, nothing uninstalled.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>
