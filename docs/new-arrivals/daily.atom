@@ -5,32 +5,320 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/new-arrivals/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-23T20:53:35+00:00</ns0:updated>
+  <ns0:updated>2026-12-24T20:53:47+00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:bpx03:QEngine:1797984000</ns0:id>
-    <ns0:title>[cuda] bpx03/QEngine</ns0:title>
-    <ns0:link href="https://github.com/bpx03/QEngine"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:coolguy1771:home-ops:1798070400</ns0:id>
+    <ns0:title>[yaml] coolguy1771/home-ops</ns0:title>
+    <ns0:link href="https://github.com/coolguy1771/home-ops"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bpx03/QEngine"&gt;https://github.com/bpx03/QEngine&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; cuda&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/coolguy1771/home-ops"&gt;https://github.com/coolguy1771/home-ops&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; yaml&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Fast open-source (MIT) LLM engine in C++/CUDA for NVIDIA RTX 3000/4000/5000 cards, on Linux and Windows (simple installer with a local chat). Seven models, one OpenAI/Anthropic-compatible server: Qwen4-35B-A3B, Qwen3.8-Flash-Next, Qwen3.8-27B, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B, Inkling-2-Mini. Up to 1M context.&lt;/div&gt;
+&lt;div&gt;A mono repository for my home infra and Kubernetes cluster adhering to Infrastructure as Code (IaC) and GitOps practices&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:LanRhyme:ReveriePaint:1797984000</ns0:id>
-    <ns0:title>[kotlin] LanRhyme/ReveriePaint</ns0:title>
-    <ns0:link href="https://github.com/LanRhyme/ReveriePaint"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:Jondalar:TRX64U-MultiCore:1798070400</ns0:id>
+    <ns0:title>[verilog] Jondalar/TRX64U-MultiCore</ns0:title>
+    <ns0:link href="https://github.com/Jondalar/TRX64U-MultiCore"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/LanRhyme/ReveriePaint"&gt;https://github.com/LanRhyme/ReveriePaint&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Jondalar/TRX64U-MultiCore"&gt;https://github.com/Jondalar/TRX64U-MultiCore&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; verilog&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;TRX64 Ultimate multi-core firmware: one host, swappable cores for the C64 Ultimate / U64 Elite II&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:EthanArbuckle:fairplay-decrypt:1798070400</ns0:id>
+    <ns0:title>[c] EthanArbuckle/fairplay-decrypt</ns0:title>
+    <ns0:link href="https://github.com/EthanArbuckle/fairplay-decrypt"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/EthanArbuckle/fairplay-decrypt"&gt;https://github.com/EthanArbuckle/fairplay-decrypt&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Offline FairPlay App Store IPA decryption with independent key derivation&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:BlueHeisenberg:SCSKiller:1798070400</ns0:id>
+    <ns0:title>[c#] BlueHeisenberg/SCSKiller</ns0:title>
+    <ns0:link href="https://github.com/BlueHeisenberg/SCSKiller"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/BlueHeisenberg/SCSKiller"&gt;https://github.com/BlueHeisenberg/SCSKiller&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c%23&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Kill shader compilation stutter before you play. Compiles your games' shaders into the GPU driver's cache ahead of time. Windows, NVIDIA and AMD.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:wuwangzhang1216:congcong-school:1798070400</ns0:id>
+    <ns0:title>[swift] wuwangzhang1216/congcong-school</ns0:title>
+    <ns0:link href="https://github.com/wuwangzhang1216/congcong-school"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/wuwangzhang1216/congcong-school"&gt;https://github.com/wuwangzhang1216/congcong-school&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; swift&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Moh4696:300-free-resource-websites:1798070400</ns0:id>
+    <ns0:title>[html] Moh4696/300-free-resource-websites</ns0:title>
+    <ns0:link href="https://github.com/Moh4696/300-free-resource-websites"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Moh4696/300-free-resource-websites"&gt;https://github.com/Moh4696/300-free-resource-websites&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; html&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;300 hand-picked free websites across 19 categories, each with an honest one-line review.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Tokyo-Metro-Gov:covid19:1798070400</ns0:id>
+    <ns0:title>[vue] Tokyo-Metro-Gov/covid19</ns0:title>
+    <ns0:link href="https://github.com/Tokyo-Metro-Gov/covid19"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Tokyo-Metro-Gov/covid19"&gt;https://github.com/Tokyo-Metro-Gov/covid19&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;東京都 新型コロナウイルス感染症対策サイト / Tokyo COVID-19 Task Force website&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:creeperkatze:modrinth-extras:1798070400</ns0:id>
+    <ns0:title>[vue] creeperkatze/modrinth-extras</ns0:title>
+    <ns0:link href="https://github.com/creeperkatze/modrinth-extras"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/creeperkatze/modrinth-extras"&gt;https://github.com/creeperkatze/modrinth-extras&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Extra features for Modrinth players and creators, on the website and beyond.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:nonlooped:roblox-suite:1798070400</ns0:id>
+    <ns0:title>[luau] nonlooped/roblox-suite</ns0:title>
+    <ns0:link href="https://github.com/nonlooped/roblox-suite"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/nonlooped/roblox-suite"&gt;https://github.com/nonlooped/roblox-suite&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; luau&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Official-docs-grounded Roblox Luau skills for AI coding agents (Claude Code, Cursor, Codex). Covers DataStores, networking, Rojo, Studio MCP, physics, and UI.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:x119:OpenIHU:1798070400</ns0:id>
+    <ns0:title>[python] x119/OpenIHU</ns0:title>
+    <ns0:link href="https://github.com/x119/OpenIHU"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/x119/OpenIHU"&gt;https://github.com/x119/OpenIHU&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Take control of your Volvo.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:je00:Vodka:1798070400</ns0:id>
+    <ns0:title>[qml] je00/Vodka</ns0:title>
+    <ns0:link href="https://github.com/je00/Vodka"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/je00/Vodka"&gt;https://github.com/je00/Vodka&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; qml&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;VOFA+ Plugins&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:sile-typesetter:sile:1798070400</ns0:id>
+    <ns0:title>[lua] sile-typesetter/sile</ns0:title>
+    <ns0:link href="https://github.com/sile-typesetter/sile"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/sile-typesetter/sile"&gt;https://github.com/sile-typesetter/sile&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; lua&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;The SILE Typesetter — Simon’s Improved Layout Engine&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:islandmed:SculptForge:1798070400</ns0:id>
+    <ns0:title>[c++] islandmed/SculptForge</ns0:title>
+    <ns0:link href="https://github.com/islandmed/SculptForge"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/islandmed/SculptForge"&gt;https://github.com/islandmed/SculptForge&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Free, open-source 3D sculpting for Windows, macOS and Linux: dense meshes, remeshing, painting, built-in AI (image/text to 3D), Send to Unreal, game-ready LODs, Gaussian splats and OpenUSD. Mobile apps for Google Play and the App Store are coming soon.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:RxinnotRstar:Rxinns-video-museum:1798070400</ns0:id>
+    <ns0:title>[javascript] RxinnotRstar/Rxinns-video-museum</ns0:title>
+    <ns0:link href="https://github.com/RxinnotRstar/Rxinns-video-museum"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/RxinnotRstar/Rxinns-video-museum"&gt;https://github.com/RxinnotRstar/Rxinns-video-museum&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; javascript&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;收录某些奇怪的视频。&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:google-gemini:demolab:1798070400</ns0:id>
+    <ns0:title>[javascript] google-gemini/demolab</ns0:title>
+    <ns0:link href="https://github.com/google-gemini/demolab"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/google-gemini/demolab"&gt;https://github.com/google-gemini/demolab&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; javascript&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Skills, prompts, and scripts used to build and reproduce Gemini model demos&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:rust-gamedev:arewegameyet:1798070400</ns0:id>
+    <ns0:title>[scss] rust-gamedev/arewegameyet</ns0:title>
+    <ns0:link href="https://github.com/rust-gamedev/arewegameyet"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/rust-gamedev/arewegameyet"&gt;https://github.com/rust-gamedev/arewegameyet&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; scss&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;The repository for https://arewegameyet.rs&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:RamazanKara:nightjar:1798070400</ns0:id>
+    <ns0:title>[rust] RamazanKara/nightjar</ns0:title>
+    <ns0:link href="https://github.com/RamazanKara/nightjar"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/RamazanKara/nightjar"&gt;https://github.com/RamazanKara/nightjar&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Play your PC games, or work on your PC, from your phone, handheld, TV or computer. Free and open source, no accounts, no ads: low latency, HDR, any controller, one library for all your stores. Works with Rubylight, Sunshine, Apollo, Vibepollo and other Moonlight hosts.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:daijro:honeydew:1798070400</ns0:id>
+    <ns0:title>[rust] daijro/honeydew</ns0:title>
+    <ns0:link href="https://github.com/daijro/honeydew"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/daijro/honeydew"&gt;https://github.com/daijro/honeydew&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;An open-source, clean-room reimplementation of FL Studio Mobile, rebuilt in pure Rust.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:jazzenchen:agent-hud-open:1798070400</ns0:id>
+    <ns0:title>[rust] jazzenchen/agent-hud-open</ns0:title>
+    <ns0:link href="https://github.com/jazzenchen/agent-hud-open"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/jazzenchen/agent-hud-open"&gt;https://github.com/jazzenchen/agent-hud-open&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:opengeos:RustGIS:1798070400</ns0:id>
+    <ns0:title>[rust] opengeos/RustGIS</ns0:title>
+    <ns0:link href="https://github.com/opengeos/RustGIS"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/opengeos/RustGIS"&gt;https://github.com/opengeos/RustGIS&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; rust&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A fast, free and open-source GIS in pure Rust.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:zerochocobo:Thru3D-Media-Player:1798070400</ns0:id>
+    <ns0:title>[gdscript] zerochocobo/Thru3D-Media-Player</ns0:title>
+    <ns0:link href="https://github.com/zerochocobo/Thru3D-Media-Player"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/zerochocobo/Thru3D-Media-Player"&gt;https://github.com/zerochocobo/Thru3D-Media-Player&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; gdscript&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Thru3D Media Player&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:commercialhaskell:stackage:1798070400</ns0:id>
+    <ns0:title>[dockerfile] commercialhaskell/stackage</ns0:title>
+    <ns0:link href="https://github.com/commercialhaskell/stackage"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/commercialhaskell/stackage"&gt;https://github.com/commercialhaskell/stackage&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; dockerfile&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Stable Haskell package sets: vetted consistent packages from Hackage&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:fahadalijaved:OneOS:1798070400</ns0:id>
+    <ns0:title>[kotlin] fahadalijaved/OneOS</ns0:title>
+    <ns0:link href="https://github.com/fahadalijaved/OneOS"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/fahadalijaved/OneOS"&gt;https://github.com/fahadalijaved/OneOS&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; kotlin&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A native Android digital painting app powered by the Krita core engine | 基于 Krita 核心引擎的 Android 原生数字绘画应用&lt;/div&gt;
+&lt;div&gt;Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:macedonga:visor:1798070400</ns0:id>
+    <ns0:title>[kotlin] macedonga/visor</ns0:title>
+    <ns0:link href="https://github.com/macedonga/visor"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/macedonga/visor"&gt;https://github.com/macedonga/visor&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; kotlin&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A de-metaified Meta Glasses client.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:pengchujin:aerial-tv:1798070400</ns0:id>
+    <ns0:title>[kotlin] pengchujin/aerial-tv</ns0:title>
+    <ns0:link href="https://github.com/pengchujin/aerial-tv"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/pengchujin/aerial-tv"&gt;https://github.com/pengchujin/aerial-tv&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; kotlin&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:prototux:AARE:1798070400</ns0:id>
+    <ns0:title>[kotlin] prototux/AARE</ns0:title>
+    <ns0:link href="https://github.com/prototux/AARE"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/prototux/AARE"&gt;https://github.com/prototux/AARE&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; kotlin&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;An open-source reimplementation of the phone side of Android Auto&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>
