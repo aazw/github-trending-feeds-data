@@ -5,15 +5,15 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/jupyter-notebook/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-24T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:DataExpert-io:data-engineer-handbook:1797984000</ns0:id>
+    <ns0:id>urn:github:DataExpert-io:data-engineer-handbook:1798070400</ns0:id>
     <ns0:title>DataExpert-io/data-engineer-handbook</ns0:title>
     <ns0:link href="https://github.com/DataExpert-io/data-engineer-handbook"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/DataExpert-io/data-engineer-handbook"&gt;https://github.com/DataExpert-io/data-engineer-handbook&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
@@ -22,10 +22,58 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Lordog:dive-into-llms:1797984000</ns0:id>
+    <ns0:id>urn:github:DataTalksClub:llm-zoomcamp:1798070400</ns0:id>
+    <ns0:title>DataTalksClub/llm-zoomcamp</ns0:title>
+    <ns0:link href="https://github.com/DataTalksClub/llm-zoomcamp"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/DataTalksClub/llm-zoomcamp"&gt;https://github.com/DataTalksClub/llm-zoomcamp&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:DataTalksClub:machine-learning-zoomcamp:1798070400</ns0:id>
+    <ns0:title>DataTalksClub/machine-learning-zoomcamp</ns0:title>
+    <ns0:link href="https://github.com/DataTalksClub/machine-learning-zoomcamp"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/DataTalksClub/machine-learning-zoomcamp"&gt;https://github.com/DataTalksClub/machine-learning-zoomcamp&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Learn ML engineering for free in 4 months! Register here 👇🏼&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:HandsOnLLM:Hands-On-Large-Language-Models:1798070400</ns0:id>
+    <ns0:title>HandsOnLLM/Hands-On-Large-Language-Models</ns0:title>
+    <ns0:link href="https://github.com/HandsOnLLM/Hands-On-Large-Language-Models"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/HandsOnLLM/Hands-On-Large-Language-Models"&gt;https://github.com/HandsOnLLM/Hands-On-Large-Language-Models&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Official code repo for the O'Reilly Book - "Hands-On Large Language Models"&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Lifelong-Robot-Learning:LIBERO:1798070400</ns0:id>
+    <ns0:title>Lifelong-Robot-Learning/LIBERO</ns0:title>
+    <ns0:link href="https://github.com/Lifelong-Robot-Learning/LIBERO"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Lifelong-Robot-Learning/LIBERO"&gt;https://github.com/Lifelong-Robot-Learning/LIBERO&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Benchmarking Knowledge Transfer in Lifelong Robot Learning&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Lordog:dive-into-llms:1798070400</ns0:id>
     <ns0:title>Lordog/dive-into-llms</ns0:title>
     <ns0:link href="https://github.com/Lordog/dive-into-llms"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Lordog/dive-into-llms"&gt;https://github.com/Lordog/dive-into-llms&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
@@ -34,46 +82,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:NirDiamant:GenAI_Agents:1797984000</ns0:id>
-    <ns0:title>NirDiamant/GenAI_Agents</ns0:title>
-    <ns0:link href="https://github.com/NirDiamant/GenAI_Agents"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/NirDiamant/GenAI_Agents"&gt;https://github.com/NirDiamant/GenAI_Agents&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:NirDiamant:RAG_Techniques:1797984000</ns0:id>
-    <ns0:title>NirDiamant/RAG_Techniques</ns0:title>
-    <ns0:link href="https://github.com/NirDiamant/RAG_Techniques"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/NirDiamant/RAG_Techniques"&gt;https://github.com/NirDiamant/RAG_Techniques&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:The-Art-of-Hacking:h4cker:1797984000</ns0:id>
-    <ns0:title>The-Art-of-Hacking/h4cker</ns0:title>
-    <ns0:link href="https://github.com/The-Art-of-Hacking/h4cker"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/The-Art-of-Hacking/h4cker"&gt;https://github.com/The-Art-of-Hacking/h4cker&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:anthropics:claude-cookbooks:1797984000</ns0:id>
+    <ns0:id>urn:github:anthropics:claude-cookbooks:1798070400</ns0:id>
     <ns0:title>anthropics/claude-cookbooks</ns0:title>
     <ns0:link href="https://github.com/anthropics/claude-cookbooks"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/anthropics/claude-cookbooks"&gt;https://github.com/anthropics/claude-cookbooks&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
@@ -82,34 +94,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:bloc97:Anime4K:1797984000</ns0:id>
-    <ns0:title>bloc97/Anime4K</ns0:title>
-    <ns0:link href="https://github.com/bloc97/Anime4K"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bloc97/Anime4K"&gt;https://github.com/bloc97/Anime4K&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;A High-Quality Real Time Upscaler for Anime Video&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:chiphuyen:aie-book:1797984000</ns0:id>
-    <ns0:title>chiphuyen/aie-book</ns0:title>
-    <ns0:link href="https://github.com/chiphuyen/aie-book"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/chiphuyen/aie-book"&gt;https://github.com/chiphuyen/aie-book&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;[WIP] Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025)&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:datawhalechina:happy-llm:1797984000</ns0:id>
+    <ns0:id>urn:github:datawhalechina:happy-llm:1798070400</ns0:id>
     <ns0:title>datawhalechina/happy-llm</ns0:title>
     <ns0:link href="https://github.com/datawhalechina/happy-llm"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/datawhalechina/happy-llm"&gt;https://github.com/datawhalechina/happy-llm&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
@@ -118,10 +106,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:ed-donner:agents:1797984000</ns0:id>
+    <ns0:id>urn:github:ed-donner:agents:1798070400</ns0:id>
     <ns0:title>ed-donner/agents</ns0:title>
     <ns0:link href="https://github.com/ed-donner/agents"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ed-donner/agents"&gt;https://github.com/ed-donner/agents&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
@@ -130,58 +118,46 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:ed-donner:llm_engineering:1797984000</ns0:id>
-    <ns0:title>ed-donner/llm_engineering</ns0:title>
-    <ns0:link href="https://github.com/ed-donner/llm_engineering"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:evidentlyai:evidently:1798070400</ns0:id>
+    <ns0:title>evidentlyai/evidently</ns0:title>
+    <ns0:link href="https://github.com/evidentlyai/evidently"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ed-donner/llm_engineering"&gt;https://github.com/ed-donner/llm_engineering&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/evidentlyai/evidently"&gt;https://github.com/evidentlyai/evidently&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Repo to accompany my mastering LLM engineering course&lt;/div&gt;
+&lt;div&gt;Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or data pipeline. From tabular data to Gen AI. 100+ metrics.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:langchain-ai:langchain-academy:1797984000</ns0:id>
-    <ns0:title>langchain-ai/langchain-academy</ns0:title>
-    <ns0:link href="https://github.com/langchain-ai/langchain-academy"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:jackfrued:Python-100-Days:1798070400</ns0:id>
+    <ns0:title>jackfrued/Python-100-Days</ns0:title>
+    <ns0:link href="https://github.com/jackfrued/Python-100-Days"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/langchain-ai/langchain-academy"&gt;https://github.com/langchain-ai/langchain-academy&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/jackfrued/Python-100-Days"&gt;https://github.com/jackfrued/Python-100-Days&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;&lt;/div&gt;
+&lt;div&gt;Python - 100天从新手到大师&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:lyogavin:airllm:1797984000</ns0:id>
-    <ns0:title>lyogavin/airllm</ns0:title>
-    <ns0:link href="https://github.com/lyogavin/airllm"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:microsoft:OmniParser:1798070400</ns0:id>
+    <ns0:title>microsoft/OmniParser</ns0:title>
+    <ns0:link href="https://github.com/microsoft/OmniParser"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/lyogavin/airllm"&gt;https://github.com/lyogavin/airllm&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/microsoft/OmniParser"&gt;https://github.com/microsoft/OmniParser&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;AirLLM 2.8T LLM inference with single 4GB GPU&lt;/div&gt;
+&lt;div&gt;A simple screen parsing tool towards pure vision based GUI agent&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:microsoft:ML-For-Beginners:1797984000</ns0:id>
-    <ns0:title>microsoft/ML-For-Beginners</ns0:title>
-    <ns0:link href="https://github.com/microsoft/ML-For-Beginners"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/microsoft/ML-For-Beginners"&gt;https://github.com/microsoft/ML-For-Beginners&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:microsoft:ai-agents-for-beginners:1797984000</ns0:id>
+    <ns0:id>urn:github:microsoft:ai-agents-for-beginners:1798070400</ns0:id>
     <ns0:title>microsoft/ai-agents-for-beginners</ns0:title>
     <ns0:link href="https://github.com/microsoft/ai-agents-for-beginners"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/microsoft/ai-agents-for-beginners"&gt;https://github.com/microsoft/ai-agents-for-beginners&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
@@ -190,10 +166,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:microsoft:generative-ai-for-beginners:1797984000</ns0:id>
+    <ns0:id>urn:github:microsoft:generative-ai-for-beginners:1798070400</ns0:id>
     <ns0:title>microsoft/generative-ai-for-beginners</ns0:title>
     <ns0:link href="https://github.com/microsoft/generative-ai-for-beginners"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/microsoft/generative-ai-for-beginners"&gt;https://github.com/microsoft/generative-ai-for-beginners&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
@@ -202,22 +178,34 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:rasbt:LLMs-from-scratch:1797984000</ns0:id>
-    <ns0:title>rasbt/LLMs-from-scratch</ns0:title>
-    <ns0:link href="https://github.com/rasbt/LLMs-from-scratch"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:mrdbourke:pytorch-deep-learning:1798070400</ns0:id>
+    <ns0:title>mrdbourke/pytorch-deep-learning</ns0:title>
+    <ns0:link href="https://github.com/mrdbourke/pytorch-deep-learning"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/rasbt/LLMs-from-scratch"&gt;https://github.com/rasbt/LLMs-from-scratch&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mrdbourke/pytorch-deep-learning"&gt;https://github.com/mrdbourke/pytorch-deep-learning&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Implement a ChatGPT-like LLM in PyTorch from scratch, step by step&lt;/div&gt;
+&lt;div&gt;Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:rasbt:reasoning-from-scratch:1797984000</ns0:id>
+    <ns0:id>urn:github:patchy631:ai-engineering-hub:1798070400</ns0:id>
+    <ns0:title>patchy631/ai-engineering-hub</ns0:title>
+    <ns0:link href="https://github.com/patchy631/ai-engineering-hub"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/patchy631/ai-engineering-hub"&gt;https://github.com/patchy631/ai-engineering-hub&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;In-depth tutorials on LLMs, RAGs and real-world AI agent applications.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:rasbt:reasoning-from-scratch:1798070400</ns0:id>
     <ns0:title>rasbt/reasoning-from-scratch</ns0:title>
     <ns0:link href="https://github.com/rasbt/reasoning-from-scratch"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/rasbt/reasoning-from-scratch"&gt;https://github.com/rasbt/reasoning-from-scratch&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
@@ -226,10 +214,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:shap:shap:1797984000</ns0:id>
+    <ns0:id>urn:github:romanmichaelpaolucci:Quant-Guild-Library:1798070400</ns0:id>
+    <ns0:title>romanmichaelpaolucci/Quant-Guild-Library</ns0:title>
+    <ns0:link href="https://github.com/romanmichaelpaolucci/Quant-Guild-Library"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/romanmichaelpaolucci/Quant-Guild-Library"&gt;https://github.com/romanmichaelpaolucci/Quant-Guild-Library&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A library of Jupyter notebooks and corresponding YouTube lectures by Roman Paolucci&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:shap:shap:1798070400</ns0:id>
     <ns0:title>shap/shap</ns0:title>
     <ns0:link href="https://github.com/shap/shap"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/shap/shap"&gt;https://github.com/shap/shap&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
@@ -238,15 +238,27 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:udlbook:udlbook:1797984000</ns0:id>
+    <ns0:id>urn:github:udlbook:udlbook:1798070400</ns0:id>
     <ns0:title>udlbook/udlbook</ns0:title>
     <ns0:link href="https://github.com/udlbook/udlbook"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/udlbook/udlbook"&gt;https://github.com/udlbook/udlbook&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;Understanding Deep Learning - Simon J.D. Prince&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:zazencodes:zazencodes-season-3:1798070400</ns0:id>
+    <ns0:title>zazencodes/zazencodes-season-3</ns0:title>
+    <ns0:link href="https://github.com/zazencodes/zazencodes-season-3"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/zazencodes/zazencodes-season-3"&gt;https://github.com/zazencodes/zazencodes-season-3&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; jupyter-notebook&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;YouTube video source code for Season 3&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

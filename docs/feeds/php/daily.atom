@@ -5,51 +5,75 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/php/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-24T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:MISP:MISP:1797984000</ns0:id>
-    <ns0:title>MISP/MISP</ns0:title>
-    <ns0:link href="https://github.com/MISP/MISP"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:Dolibarr:dolibarr:1798070400</ns0:id>
+    <ns0:title>Dolibarr/dolibarr</ns0:title>
+    <ns0:link href="https://github.com/Dolibarr/dolibarr"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/MISP/MISP"&gt;https://github.com/MISP/MISP&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Dolibarr/dolibarr"&gt;https://github.com/Dolibarr/dolibarr&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;MISP (core software) - Open Source Threat Intelligence and Sharing Platform&lt;/div&gt;
+&lt;div&gt;Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:MiczFlor:RPi-Jukebox-RFID:1797984000</ns0:id>
-    <ns0:title>MiczFlor/RPi-Jukebox-RFID</ns0:title>
-    <ns0:link href="https://github.com/MiczFlor/RPi-Jukebox-RFID"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:FreshRSS:FreshRSS:1798070400</ns0:id>
+    <ns0:title>FreshRSS/FreshRSS</ns0:title>
+    <ns0:link href="https://github.com/FreshRSS/FreshRSS"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/MiczFlor/RPi-Jukebox-RFID"&gt;https://github.com/MiczFlor/RPi-Jukebox-RFID&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/FreshRSS/FreshRSS"&gt;https://github.com/FreshRSS/FreshRSS&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A Raspberry Pi jukebox, playing local music, podcasts, web radio and streams triggered by RFID cards, web app or home automation. All plug and play via USB. GPIO scripts available.&lt;/div&gt;
+&lt;div&gt;A free, self-hostable news aggregator…&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Qloapps:QloApps:1797984000</ns0:id>
-    <ns0:title>Qloapps/QloApps</ns0:title>
-    <ns0:link href="https://github.com/Qloapps/QloApps"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:PHPMailer:PHPMailer:1798070400</ns0:id>
+    <ns0:title>PHPMailer/PHPMailer</ns0:title>
+    <ns0:link href="https://github.com/PHPMailer/PHPMailer"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Qloapps/QloApps"&gt;https://github.com/Qloapps/QloApps&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/PHPMailer/PHPMailer"&gt;https://github.com/PHPMailer/PHPMailer&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS), a Booking Engine, and an attractive Hotel Website. Elevate hotel operations with QloApps to streamline processes and provide an enhanced experience for both hoteliers and guests.&lt;/div&gt;
+&lt;div&gt;The classic email sending library for PHP&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:WordPress:wordpress-develop:1797984000</ns0:id>
+    <ns0:id>urn:github:PHPOffice:PhpSpreadsheet:1798070400</ns0:id>
+    <ns0:title>PHPOffice/PhpSpreadsheet</ns0:title>
+    <ns0:link href="https://github.com/PHPOffice/PhpSpreadsheet"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/PHPOffice/PhpSpreadsheet"&gt;https://github.com/PHPOffice/PhpSpreadsheet&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A pure PHP library for reading and writing spreadsheet files&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Seldaek:monolog:1798070400</ns0:id>
+    <ns0:title>Seldaek/monolog</ns0:title>
+    <ns0:link href="https://github.com/Seldaek/monolog"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Seldaek/monolog"&gt;https://github.com/Seldaek/monolog&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Sends your logs to files, sockets, inboxes, databases and various web services&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:WordPress:wordpress-develop:1798070400</ns0:id>
     <ns0:title>WordPress/wordpress-develop</ns0:title>
     <ns0:link href="https://github.com/WordPress/wordpress-develop"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/WordPress/wordpress-develop"&gt;https://github.com/WordPress/wordpress-develop&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
@@ -58,34 +82,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:akaunting:akaunting:1797984000</ns0:id>
-    <ns0:title>akaunting/akaunting</ns0:title>
-    <ns0:link href="https://github.com/akaunting/akaunting"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/akaunting/akaunting"&gt;https://github.com/akaunting/akaunting&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Online Accounting Software&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:aonez:Keka:1797984000</ns0:id>
-    <ns0:title>aonez/Keka</ns0:title>
-    <ns0:link href="https://github.com/aonez/Keka"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/aonez/Keka"&gt;https://github.com/aonez/Keka&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;The macOS &amp; iOS file archiver&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:bagisto:bagisto:1797984000</ns0:id>
+    <ns0:id>urn:github:bagisto:bagisto:1798070400</ns0:id>
     <ns0:title>bagisto/bagisto</ns0:title>
     <ns0:link href="https://github.com/bagisto/bagisto"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bagisto/bagisto"&gt;https://github.com/bagisto/bagisto&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
@@ -94,10 +94,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:cedar2025:Xboard:1797984000</ns0:id>
+    <ns0:id>urn:github:cedar2025:Xboard:1798070400</ns0:id>
     <ns0:title>cedar2025/Xboard</ns0:title>
     <ns0:link href="https://github.com/cedar2025/Xboard"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/cedar2025/Xboard"&gt;https://github.com/cedar2025/Xboard&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
@@ -106,70 +106,94 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:coollabsio:coolify:1797984000</ns0:id>
-    <ns0:title>coollabsio/coolify</ns0:title>
-    <ns0:link href="https://github.com/coollabsio/coolify"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:composer:composer:1798070400</ns0:id>
+    <ns0:title>composer/composer</ns0:title>
+    <ns0:link href="https://github.com/composer/composer"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/coollabsio/coolify"&gt;https://github.com/coollabsio/coolify&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/composer/composer"&gt;https://github.com/composer/composer&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;An open-source, self-hostable PaaS alternative to Vercel, Heroku &amp; Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.&lt;/div&gt;
+&lt;div&gt;Dependency Manager for PHP&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:danielmiessler:SecLists:1797984000</ns0:id>
-    <ns0:title>danielmiessler/SecLists</ns0:title>
-    <ns0:link href="https://github.com/danielmiessler/SecLists"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:espocrm:espocrm:1798070400</ns0:id>
+    <ns0:title>espocrm/espocrm</ns0:title>
+    <ns0:link href="https://github.com/espocrm/espocrm"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/danielmiessler/SecLists"&gt;https://github.com/danielmiessler/SecLists&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/espocrm/espocrm"&gt;https://github.com/espocrm/espocrm&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.&lt;/div&gt;
+&lt;div&gt;EspoCRM – Open Source CRM Application&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:ellite:Wallos:1797984000</ns0:id>
-    <ns0:title>ellite/Wallos</ns0:title>
-    <ns0:link href="https://github.com/ellite/Wallos"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:filamentphp:filament:1798070400</ns0:id>
+    <ns0:title>filamentphp/filament</ns0:title>
+    <ns0:link href="https://github.com/filamentphp/filament"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ellite/Wallos"&gt;https://github.com/ellite/Wallos&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/filamentphp/filament"&gt;https://github.com/filamentphp/filament&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.&lt;/div&gt;
+&lt;div&gt;An open-source framework for building polished, maintainable business software with Laravel.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:grokability:snipe-it:1797984000</ns0:id>
-    <ns0:title>grokability/snipe-it</ns0:title>
-    <ns0:link href="https://github.com/grokability/snipe-it"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:firefly-iii:firefly-iii:1798070400</ns0:id>
+    <ns0:title>firefly-iii/firefly-iii</ns0:title>
+    <ns0:link href="https://github.com/firefly-iii/firefly-iii"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/grokability/snipe-it"&gt;https://github.com/grokability/snipe-it&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/firefly-iii/firefly-iii"&gt;https://github.com/firefly-iii/firefly-iii&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A free open source IT asset/license management system&lt;/div&gt;
+&lt;div&gt;Firefly III: a personal finances manager&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:kimai:kimai:1797984000</ns0:id>
-    <ns0:title>kimai/kimai</ns0:title>
-    <ns0:link href="https://github.com/kimai/kimai"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:glpi-project:glpi:1798070400</ns0:id>
+    <ns0:title>glpi-project/glpi</ns0:title>
+    <ns0:link href="https://github.com/glpi-project/glpi"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/kimai/kimai"&gt;https://github.com/kimai/kimai&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/glpi-project/glpi"&gt;https://github.com/glpi-project/glpi&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, create invoices and so much more... Web-based multi-user application, available as On-Premise or SaaS version: https://www.kimai.org&lt;/div&gt;
+&lt;div&gt;GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:lizhipay:acg-faka:1797984000</ns0:id>
+    <ns0:id>urn:github:laravel:framework:1798070400</ns0:id>
+    <ns0:title>laravel/framework</ns0:title>
+    <ns0:link href="https://github.com/laravel/framework"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/laravel/framework"&gt;https://github.com/laravel/framework&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Laravel is a web application framework with expressive, elegant syntax.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:librenms:librenms:1798070400</ns0:id>
+    <ns0:title>librenms/librenms</ns0:title>
+    <ns0:link href="https://github.com/librenms/librenms"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/librenms/librenms"&gt;https://github.com/librenms/librenms&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Community-based GPL-licensed network monitoring system&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:lizhipay:acg-faka:1798070400</ns0:id>
     <ns0:title>lizhipay/acg-faka</ns0:title>
     <ns0:link href="https://github.com/lizhipay/acg-faka"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/lizhipay/acg-faka"&gt;https://github.com/lizhipay/acg-faka&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
@@ -178,75 +202,87 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:nextcloud:all-in-one:1797984000</ns0:id>
-    <ns0:title>nextcloud/all-in-one</ns0:title>
-    <ns0:link href="https://github.com/nextcloud/all-in-one"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:matomo-org:matomo:1798070400</ns0:id>
+    <ns0:title>matomo-org/matomo</ns0:title>
+    <ns0:link href="https://github.com/matomo-org/matomo"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/nextcloud/all-in-one"&gt;https://github.com/nextcloud/all-in-one&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/matomo-org/matomo"&gt;https://github.com/matomo-org/matomo&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;📦 The official Nextcloud installation method. Provides easy deployment and maintenance with most features included in this one Nextcloud instance.&lt;/div&gt;
+&lt;div&gt;Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites &amp; apps. Star us on GitHub ⭐️ – Pull Requests welcome!&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:nextcloud:server:1797984000</ns0:id>
-    <ns0:title>nextcloud/server</ns0:title>
-    <ns0:link href="https://github.com/nextcloud/server"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:monicahq:monica:1798070400</ns0:id>
+    <ns0:title>monicahq/monica</ns0:title>
+    <ns0:link href="https://github.com/monicahq/monica"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/nextcloud/server"&gt;https://github.com/nextcloud/server&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/monicahq/monica"&gt;https://github.com/monicahq/monica&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;☁️ Nextcloud server, a safe home for all your data&lt;/div&gt;
+&lt;div&gt;Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:osTicket:osTicket:1797984000</ns0:id>
-    <ns0:title>osTicket/osTicket</ns0:title>
-    <ns0:link href="https://github.com/osTicket/osTicket"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:openemr:openemr:1798070400</ns0:id>
+    <ns0:title>openemr/openemr</ns0:title>
+    <ns0:link href="https://github.com/openemr/openemr"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/osTicket/osTicket"&gt;https://github.com/osTicket/osTicket&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/openemr/openemr"&gt;https://github.com/openemr/openemr&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;The osTicket open source ticketing system official project repository, for versions 1.8 and later&lt;/div&gt;
+&lt;div&gt;The most popular open source electronic health records and medical practice management solution.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:silverstripe:silverstripe-framework:1797984000</ns0:id>
-    <ns0:title>silverstripe/silverstripe-framework</ns0:title>
-    <ns0:link href="https://github.com/silverstripe/silverstripe-framework"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:roundcube:roundcubemail:1798070400</ns0:id>
+    <ns0:title>roundcube/roundcubemail</ns0:title>
+    <ns0:link href="https://github.com/roundcube/roundcubemail"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/silverstripe/silverstripe-framework"&gt;https://github.com/silverstripe/silverstripe-framework&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/roundcube/roundcubemail"&gt;https://github.com/roundcube/roundcubemail&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Silverstripe Framework, the MVC framework that powers Silverstripe CMS&lt;/div&gt;
+&lt;div&gt;The Roundcube Webmail suite&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:twigphp:Twig:1797984000</ns0:id>
-    <ns0:title>twigphp/Twig</ns0:title>
-    <ns0:link href="https://github.com/twigphp/Twig"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:id>urn:github:symfony:symfony:1798070400</ns0:id>
+    <ns0:title>symfony/symfony</ns0:title>
+    <ns0:link href="https://github.com/symfony/symfony"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/twigphp/Twig"&gt;https://github.com/twigphp/Twig&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/symfony/symfony"&gt;https://github.com/symfony/symfony&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Twig, the flexible, fast, and secure template language for PHP&lt;/div&gt;
+&lt;div&gt;The Symfony PHP framework&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:woocommerce:woocommerce:1797984000</ns0:id>
+    <ns0:id>urn:github:woocommerce:woocommerce:1798070400</ns0:id>
     <ns0:title>woocommerce/woocommerce</ns0:title>
     <ns0:link href="https://github.com/woocommerce/woocommerce"/>
-    <ns0:updated>2026-12-23T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/woocommerce/woocommerce"&gt;https://github.com/woocommerce/woocommerce&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:yiisoft:yii2:1798070400</ns0:id>
+    <ns0:title>yiisoft/yii2</ns0:title>
+    <ns0:link href="https://github.com/yiisoft/yii2"/>
+    <ns0:updated>2026-12-24T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/yiisoft/yii2"&gt;https://github.com/yiisoft/yii2&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; php&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Yii 2: The Fast, Secure and Professional PHP Framework&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>
