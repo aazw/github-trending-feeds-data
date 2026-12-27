@@ -5,51 +5,15 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/typescript/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-27T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:Bennettxai:FounderOS:1798243200</ns0:id>
-    <ns0:title>Bennettxai/FounderOS</ns0:title>
-    <ns0:link href="https://github.com/Bennettxai/FounderOS"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Bennettxai/FounderOS"&gt;https://github.com/Bennettxai/FounderOS&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:Dokploy:dokploy:1798243200</ns0:id>
-    <ns0:title>Dokploy/dokploy</ns0:title>
-    <ns0:link href="https://github.com/Dokploy/dokploy"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Dokploy/dokploy"&gt;https://github.com/Dokploy/dokploy&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Open Source Alternative to Vercel, Netlify and Heroku.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:FxEmbed:FxEmbed:1798243200</ns0:id>
-    <ns0:title>FxEmbed/FxEmbed</ns0:title>
-    <ns0:link href="https://github.com/FxEmbed/FxEmbed"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/FxEmbed/FxEmbed"&gt;https://github.com/FxEmbed/FxEmbed&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and others&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:LodyAI:Lody:1798243200</ns0:id>
+    <ns0:id>urn:github:LodyAI:Lody:1798329600</ns0:id>
     <ns0:title>LodyAI/Lody</ns0:title>
     <ns0:link href="https://github.com/LodyAI/Lody"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/LodyAI/Lody"&gt;https://github.com/LodyAI/Lody&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
@@ -58,22 +22,34 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:TanStack:table:1798243200</ns0:id>
-    <ns0:title>TanStack/table</ns0:title>
-    <ns0:link href="https://github.com/TanStack/table"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:id>urn:github:TanStack:query:1798329600</ns0:id>
+    <ns0:title>TanStack/query</ns0:title>
+    <ns0:link href="https://github.com/TanStack/query"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/TanStack/table"&gt;https://github.com/TanStack/table&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/TanStack/query"&gt;https://github.com/TanStack/query&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;🤖 Headless UI for building powerful tables &amp; datagrids for TS/JS - React-Table, Vue-Table, Solid-Table, Svelte-Table&lt;/div&gt;
+&lt;div&gt;🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:agegr:pi-web:1798243200</ns0:id>
+    <ns0:id>urn:github:WhiskeySockets:Baileys:1798329600</ns0:id>
+    <ns0:title>WhiskeySockets/Baileys</ns0:title>
+    <ns0:link href="https://github.com/WhiskeySockets/Baileys"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/WhiskeySockets/Baileys"&gt;https://github.com/WhiskeySockets/Baileys&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Socket-based TS/JavaScript API for WhatsApp Web&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:agegr:pi-web:1798329600</ns0:id>
     <ns0:title>agegr/pi-web</ns0:title>
     <ns0:link href="https://github.com/agegr/pi-web"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/agegr/pi-web"&gt;https://github.com/agegr/pi-web&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
@@ -82,10 +58,34 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:anthropics:claude-code-action:1798243200</ns0:id>
+    <ns0:id>urn:github:anhao:ai-pose-gallery-zh:1798329600</ns0:id>
+    <ns0:title>anhao/ai-pose-gallery-zh</ns0:title>
+    <ns0:link href="https://github.com/anhao/ai-pose-gallery-zh"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/anhao/ai-pose-gallery-zh"&gt;https://github.com/anhao/ai-pose-gallery-zh&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:ant-design:ant-design:1798329600</ns0:id>
+    <ns0:title>ant-design/ant-design</ns0:title>
+    <ns0:link href="https://github.com/ant-design/ant-design"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ant-design/ant-design"&gt;https://github.com/ant-design/ant-design&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;An enterprise-class UI design language and React UI library&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:anthropics:claude-code-action:1798329600</ns0:id>
     <ns0:title>anthropics/claude-code-action</ns0:title>
     <ns0:link href="https://github.com/anthropics/claude-code-action"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/anthropics/claude-code-action"&gt;https://github.com/anthropics/claude-code-action&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
@@ -94,10 +94,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:ccch1mneyyy:dsh-TUI:1798243200</ns0:id>
+    <ns0:id>urn:github:ccch1mneyyy:dsh-TUI:1798329600</ns0:id>
     <ns0:title>ccch1mneyyy/dsh-TUI</ns0:title>
     <ns0:link href="https://github.com/ccch1mneyyy/dsh-TUI"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ccch1mneyyy/dsh-TUI"&gt;https://github.com/ccch1mneyyy/dsh-TUI&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
@@ -106,10 +106,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:cheaper-inference:OmniRoute:1798243200</ns0:id>
+    <ns0:id>urn:github:cheaper-inference:OmniRoute:1798329600</ns0:id>
     <ns0:title>cheaper-inference/OmniRoute</ns0:title>
     <ns0:link href="https://github.com/cheaper-inference/OmniRoute"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/cheaper-inference/OmniRoute"&gt;https://github.com/cheaper-inference/OmniRoute&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
@@ -118,34 +118,46 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:emilkowalski:sonner:1798243200</ns0:id>
-    <ns0:title>emilkowalski/sonner</ns0:title>
-    <ns0:link href="https://github.com/emilkowalski/sonner"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:id>urn:github:garrytan:gbrain:1798329600</ns0:id>
+    <ns0:title>garrytan/gbrain</ns0:title>
+    <ns0:link href="https://github.com/garrytan/gbrain"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/emilkowalski/sonner"&gt;https://github.com/emilkowalski/sonner&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/garrytan/gbrain"&gt;https://github.com/garrytan/gbrain&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;An opinionated toast component for React.&lt;/div&gt;
+&lt;div&gt;Garry's Opinionated OpenClaw/Hermes Agent Brain&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:makecindy:cindy:1798243200</ns0:id>
-    <ns0:title>makecindy/cindy</ns0:title>
-    <ns0:link href="https://github.com/makecindy/cindy"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:id>urn:github:heygen-com:hyperframes:1798329600</ns0:id>
+    <ns0:title>heygen-com/hyperframes</ns0:title>
+    <ns0:link href="https://github.com/heygen-com/hyperframes"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/makecindy/cindy"&gt;https://github.com/makecindy/cindy&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/heygen-com/hyperframes"&gt;https://github.com/heygen-com/hyperframes&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。&lt;/div&gt;
+&lt;div&gt;Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:meta:astryx:1798243200</ns0:id>
+    <ns0:id>urn:github:lusor-ai:lusor:1798329600</ns0:id>
+    <ns0:title>lusor-ai/lusor</ns0:title>
+    <ns0:link href="https://github.com/lusor-ai/lusor"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/lusor-ai/lusor"&gt;https://github.com/lusor-ai/lusor&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:meta:astryx:1798329600</ns0:id>
     <ns0:title>meta/astryx</ns0:title>
     <ns0:link href="https://github.com/meta/astryx"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/meta/astryx"&gt;https://github.com/meta/astryx&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
@@ -154,75 +166,75 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:pingdotgg:t3code:1798243200</ns0:id>
-    <ns0:title>pingdotgg/t3code</ns0:title>
-    <ns0:link href="https://github.com/pingdotgg/t3code"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:id>urn:github:microsoft:playwright:1798329600</ns0:id>
+    <ns0:title>microsoft/playwright</ns0:title>
+    <ns0:link href="https://github.com/microsoft/playwright"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/pingdotgg/t3code"&gt;https://github.com/pingdotgg/t3code&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/microsoft/playwright"&gt;https://github.com/microsoft/playwright&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;The best way to control Claude Code, Codex and more from any computer or phone&lt;/div&gt;
+&lt;div&gt;Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:promptfoo:promptfoo:1798243200</ns0:id>
-    <ns0:title>promptfoo/promptfoo</ns0:title>
-    <ns0:link href="https://github.com/promptfoo/promptfoo"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:id>urn:github:morluto:rea:1798329600</ns0:id>
+    <ns0:title>morluto/rea</ns0:title>
+    <ns0:link href="https://github.com/morluto/rea"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/promptfoo/promptfoo"&gt;https://github.com/promptfoo/promptfoo&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/morluto/rea"&gt;https://github.com/morluto/rea&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.&lt;/div&gt;
+&lt;div&gt;Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:reactive-resume:reactive-resume:1798243200</ns0:id>
-    <ns0:title>reactive-resume/reactive-resume</ns0:title>
-    <ns0:link href="https://github.com/reactive-resume/reactive-resume"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:id>urn:github:paperclipai:paperclip:1798329600</ns0:id>
+    <ns0:title>paperclipai/paperclip</ns0:title>
+    <ns0:link href="https://github.com/paperclipai/paperclip"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/reactive-resume/reactive-resume"&gt;https://github.com/reactive-resume/reactive-resume&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/paperclipai/paperclip"&gt;https://github.com/paperclipai/paperclip&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!&lt;/div&gt;
+&lt;div&gt;The open-source app everyone uses to manage agents at work&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:rmyndharis:OpenWA:1798243200</ns0:id>
-    <ns0:title>rmyndharis/OpenWA</ns0:title>
-    <ns0:link href="https://github.com/rmyndharis/OpenWA"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:id>urn:github:seerr-team:seerr:1798329600</ns0:id>
+    <ns0:title>seerr-team/seerr</ns0:title>
+    <ns0:link href="https://github.com/seerr-team/seerr"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/rmyndharis/OpenWA"&gt;https://github.com/rmyndharis/OpenWA&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/seerr-team/seerr"&gt;https://github.com/seerr-team/seerr&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Free, Open Source, Self-Hosted WhatsApp API Gateway&lt;/div&gt;
+&lt;div&gt;Open-source media request and discovery manager for Jellyfin, Plex, and Emby.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:stablyai:orca:1798243200</ns0:id>
-    <ns0:title>stablyai/orca</ns0:title>
-    <ns0:link href="https://github.com/stablyai/orca"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/stablyai/orca"&gt;https://github.com/stablyai/orca&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:thesysdev:openui:1798243200</ns0:id>
+    <ns0:id>urn:github:thesysdev:openui:1798329600</ns0:id>
     <ns0:title>thesysdev/openui</ns0:title>
     <ns0:link href="https://github.com/thesysdev/openui"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/thesysdev/openui"&gt;https://github.com/thesysdev/openui&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;The Open Standard for Generative UI&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:typeorm:typeorm:1798329600</ns0:id>
+    <ns0:title>typeorm/typeorm</ns0:title>
+    <ns0:link href="https://github.com/typeorm/typeorm"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/typeorm/typeorm"&gt;https://github.com/typeorm/typeorm&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; typescript&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;TypeScript &amp; JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

@@ -5,15 +5,15 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/fortran/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-27T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:Dhondtguido:CalculiX:1798243200</ns0:id>
+    <ns0:id>urn:github:Dhondtguido:CalculiX:1798329600</ns0:id>
     <ns0:title>Dhondtguido/CalculiX</ns0:title>
     <ns0:link href="https://github.com/Dhondtguido/CalculiX"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Dhondtguido/CalculiX"&gt;https://github.com/Dhondtguido/CalculiX&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; fortran&lt;/div&gt;
@@ -22,10 +22,34 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:JuliaPackaging:Yggdrasil:1798243200</ns0:id>
+    <ns0:id>urn:github:E3SM-Project:E3SM:1798329600</ns0:id>
+    <ns0:title>E3SM-Project/E3SM</ns0:title>
+    <ns0:link href="https://github.com/E3SM-Project/E3SM"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/E3SM-Project/E3SM"&gt;https://github.com/E3SM-Project/E3SM&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; fortran&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Energy Exascale Earth System Model source code. NOTE: use "maint" branches for your work. Head of master is not validated.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:ESCOMP:CTSM:1798329600</ns0:id>
+    <ns0:title>ESCOMP/CTSM</ns0:title>
+    <ns0:link href="https://github.com/ESCOMP/CTSM"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ESCOMP/CTSM"&gt;https://github.com/ESCOMP/CTSM&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; fortran&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Community Terrestrial Systems Model (includes the Community Land Model of CESM)&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:JuliaPackaging:Yggdrasil:1798329600</ns0:id>
     <ns0:title>JuliaPackaging/Yggdrasil</ns0:title>
     <ns0:link href="https://github.com/JuliaPackaging/Yggdrasil"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/JuliaPackaging/Yggdrasil"&gt;https://github.com/JuliaPackaging/Yggdrasil&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; fortran&lt;/div&gt;
@@ -34,27 +58,27 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:MITgcm:MITgcm:1798243200</ns0:id>
-    <ns0:title>MITgcm/MITgcm</ns0:title>
-    <ns0:link href="https://github.com/MITgcm/MITgcm"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:id>urn:github:fortran-lang:fpm:1798329600</ns0:id>
+    <ns0:title>fortran-lang/fpm</ns0:title>
+    <ns0:link href="https://github.com/fortran-lang/fpm"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/MITgcm/MITgcm"&gt;https://github.com/MITgcm/MITgcm&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/fortran-lang/fpm"&gt;https://github.com/fortran-lang/fpm&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; fortran&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;M.I.T General Circulation Model master code and documentation repository&lt;/div&gt;
+&lt;div&gt;Fortran Package Manager (fpm)&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:firemodels:fds:1798243200</ns0:id>
-    <ns0:title>firemodels/fds</ns0:title>
-    <ns0:link href="https://github.com/firemodels/fds"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:id>urn:github:geoschem:geos-chem:1798329600</ns0:id>
+    <ns0:title>geoschem/geos-chem</ns0:title>
+    <ns0:link href="https://github.com/geoschem/geos-chem"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/firemodels/fds"&gt;https://github.com/firemodels/fds&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/geoschem/geos-chem"&gt;https://github.com/geoschem/geos-chem&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; fortran&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Fire Dynamics Simulator&lt;/div&gt;
+&lt;div&gt;GEOS-Chem "Science Codebase" repository. Contains GEOS-Chem science routines, run directory generation scripts, and interface code. This repository is used as a submodule within the GCClassic and GCHP wrappers, as well as in other modeling contexts (external ESMs).&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

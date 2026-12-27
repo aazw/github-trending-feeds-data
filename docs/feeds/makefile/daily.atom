@@ -5,15 +5,27 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/makefile/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-27T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:LibreELEC:LibreELEC.tv:1798243200</ns0:id>
+    <ns0:id>urn:github:HaveAGitGat:Tdarr:1798329600</ns0:id>
+    <ns0:title>HaveAGitGat/Tdarr</ns0:title>
+    <ns0:link href="https://github.com/HaveAGitGat/Tdarr"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/HaveAGitGat/Tdarr"&gt;https://github.com/HaveAGitGat/Tdarr&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Tdarr - Distributed transcode automation using FFmpeg/HandBrake + Audio/Video library analytics + video health checking (Windows, macOS, Linux &amp; Docker)&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:LibreELEC:LibreELEC.tv:1798329600</ns0:id>
     <ns0:title>LibreELEC/LibreELEC.tv</ns0:title>
     <ns0:link href="https://github.com/LibreELEC/LibreELEC.tv"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/LibreELEC/LibreELEC.tv"&gt;https://github.com/LibreELEC/LibreELEC.tv&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
@@ -22,10 +34,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:ROCKNIX:distribution:1798243200</ns0:id>
+    <ns0:id>urn:github:ROCKNIX:distribution:1798329600</ns0:id>
     <ns0:title>ROCKNIX/distribution</ns0:title>
     <ns0:link href="https://github.com/ROCKNIX/distribution"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ROCKNIX/distribution"&gt;https://github.com/ROCKNIX/distribution&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
@@ -34,10 +46,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:SynoCommunity:spksrc:1798243200</ns0:id>
+    <ns0:id>urn:github:SynoCommunity:spksrc:1798329600</ns0:id>
     <ns0:title>SynoCommunity/spksrc</ns0:title>
     <ns0:link href="https://github.com/SynoCommunity/spksrc"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/SynoCommunity/spksrc"&gt;https://github.com/SynoCommunity/spksrc&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
@@ -46,10 +58,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Ysurac:openmptcprouter:1798243200</ns0:id>
+    <ns0:id>urn:github:Ysurac:openmptcprouter:1798329600</ns0:id>
     <ns0:title>Ysurac/openmptcprouter</ns0:title>
     <ns0:link href="https://github.com/Ysurac/openmptcprouter"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Ysurac/openmptcprouter"&gt;https://github.com/Ysurac/openmptcprouter&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
@@ -58,22 +70,46 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:ashishb:android-security-awesome:1798243200</ns0:id>
-    <ns0:title>ashishb/android-security-awesome</ns0:title>
-    <ns0:link href="https://github.com/ashishb/android-security-awesome"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:id>urn:github:adriannovegil:awesome-observability:1798329600</ns0:id>
+    <ns0:title>adriannovegil/awesome-observability</ns0:title>
+    <ns0:link href="https://github.com/adriannovegil/awesome-observability"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ashishb/android-security-awesome"&gt;https://github.com/ashishb/android-security-awesome&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/adriannovegil/awesome-observability"&gt;https://github.com/adriannovegil/awesome-observability&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A collection of android security related resources&lt;/div&gt;
+&lt;div&gt;Awesome observability page&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:freebsd:freebsd-ports:1798243200</ns0:id>
+    <ns0:id>urn:github:archtaurus:RetroPieBIOS:1798329600</ns0:id>
+    <ns0:title>archtaurus/RetroPieBIOS</ns0:title>
+    <ns0:link href="https://github.com/archtaurus/RetroPieBIOS"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/archtaurus/RetroPieBIOS"&gt;https://github.com/archtaurus/RetroPieBIOS&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Full BIOS collection for RetroPie&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:awesome-selfhosted:awesome-selfhosted-data:1798329600</ns0:id>
+    <ns0:title>awesome-selfhosted/awesome-selfhosted-data</ns0:title>
+    <ns0:link href="https://github.com/awesome-selfhosted/awesome-selfhosted-data"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/awesome-selfhosted/awesome-selfhosted-data"&gt;https://github.com/awesome-selfhosted/awesome-selfhosted-data&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;machine-readable data for https://awesome-selfhosted.net&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:freebsd:freebsd-ports:1798329600</ns0:id>
     <ns0:title>freebsd/freebsd-ports</ns0:title>
     <ns0:link href="https://github.com/freebsd/freebsd-ports"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/freebsd/freebsd-ports"&gt;https://github.com/freebsd/freebsd-ports&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
@@ -82,10 +118,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:geneontology:go-ontology:1798243200</ns0:id>
+    <ns0:id>urn:github:geneontology:go-ontology:1798329600</ns0:id>
     <ns0:title>geneontology/go-ontology</ns0:title>
     <ns0:link href="https://github.com/geneontology/go-ontology"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/geneontology/go-ontology"&gt;https://github.com/geneontology/go-ontology&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
@@ -94,46 +130,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:golang-standards:project-layout:1798243200</ns0:id>
-    <ns0:title>golang-standards/project-layout</ns0:title>
-    <ns0:link href="https://github.com/golang-standards/project-layout"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:id>urn:github:itchio:itch.io:1798329600</ns0:id>
+    <ns0:title>itchio/itch.io</ns0:title>
+    <ns0:link href="https://github.com/itchio/itch.io"/>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/golang-standards/project-layout"&gt;https://github.com/golang-standards/project-layout&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/itchio/itch.io"&gt;https://github.com/itchio/itch.io&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Standard Go Project Layout&lt;/div&gt;
+&lt;div&gt;🐛 Public itch.io issues tracker and documentation - use support instead for private information!&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:haiiiiiyun:awesome-selfhosted-cn:1798243200</ns0:id>
-    <ns0:title>haiiiiiyun/awesome-selfhosted-cn</ns0:title>
-    <ns0:link href="https://github.com/haiiiiiyun/awesome-selfhosted-cn"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/haiiiiiyun/awesome-selfhosted-cn"&gt;https://github.com/haiiiiiyun/awesome-selfhosted-cn&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;可以在本地搭建的网络服务和 Web 应用列表。&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:libretro-thumbnails:libretro-thumbnails:1798243200</ns0:id>
-    <ns0:title>libretro-thumbnails/libretro-thumbnails</ns0:title>
-    <ns0:link href="https://github.com/libretro-thumbnails/libretro-thumbnails"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/libretro-thumbnails/libretro-thumbnails"&gt;https://github.com/libretro-thumbnails/libretro-thumbnails&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Thumbnails for RetroArch&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:mindsdb:mindshub:1798243200</ns0:id>
+    <ns0:id>urn:github:mindsdb:mindshub:1798329600</ns0:id>
     <ns0:title>mindsdb/mindshub</ns0:title>
     <ns0:link href="https://github.com/mindsdb/mindshub"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mindsdb/mindshub"&gt;https://github.com/mindsdb/mindshub&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
@@ -142,10 +154,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:motioneye-project:motioneyeos:1798243200</ns0:id>
+    <ns0:id>urn:github:motioneye-project:motioneyeos:1798329600</ns0:id>
     <ns0:title>motioneye-project/motioneyeos</ns0:title>
     <ns0:link href="https://github.com/motioneye-project/motioneyeos"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/motioneye-project/motioneyeos"&gt;https://github.com/motioneye-project/motioneyeos&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
@@ -154,10 +166,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:mozilla:addons:1798243200</ns0:id>
+    <ns0:id>urn:github:mozilla:addons:1798329600</ns0:id>
     <ns0:title>mozilla/addons</ns0:title>
     <ns0:link href="https://github.com/mozilla/addons"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mozilla/addons"&gt;https://github.com/mozilla/addons&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
@@ -166,10 +178,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:obophenotype:human-phenotype-ontology:1798243200</ns0:id>
+    <ns0:id>urn:github:obophenotype:human-phenotype-ontology:1798329600</ns0:id>
     <ns0:title>obophenotype/human-phenotype-ontology</ns0:title>
     <ns0:link href="https://github.com/obophenotype/human-phenotype-ontology"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/obophenotype/human-phenotype-ontology"&gt;https://github.com/obophenotype/human-phenotype-ontology&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
@@ -178,10 +190,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:open-telemetry:opentelemetry-proto:1798243200</ns0:id>
+    <ns0:id>urn:github:open-telemetry:opentelemetry-proto:1798329600</ns0:id>
     <ns0:title>open-telemetry/opentelemetry-proto</ns0:title>
     <ns0:link href="https://github.com/open-telemetry/opentelemetry-proto"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/open-telemetry/opentelemetry-proto"&gt;https://github.com/open-telemetry/opentelemetry-proto&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
@@ -190,27 +202,15 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:openwrt:packages:1798243200</ns0:id>
+    <ns0:id>urn:github:openwrt:packages:1798329600</ns0:id>
     <ns0:title>openwrt/packages</ns0:title>
     <ns0:link href="https://github.com/openwrt/packages"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/openwrt/packages"&gt;https://github.com/openwrt/packages&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:sidpalas:devops-directive-docker-course:1798243200</ns0:id>
-    <ns0:title>sidpalas/devops-directive-docker-course</ns0:title>
-    <ns0:link href="https://github.com/sidpalas/devops-directive-docker-course"/>
-    <ns0:updated>2026-12-26T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/sidpalas/devops-directive-docker-course"&gt;https://github.com/sidpalas/devops-directive-docker-course&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; makefile&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Companion repo for complete Docker course&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>
