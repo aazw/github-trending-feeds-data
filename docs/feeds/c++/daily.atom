@@ -5,15 +5,27 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/c++/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-29T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:FreeCAD:FreeCAD:1798329600</ns0:id>
+    <ns0:id>urn:github:78:xiaozhi-esp32:1798502400</ns0:id>
+    <ns0:title>78/xiaozhi-esp32</ns0:title>
+    <ns0:link href="https://github.com/78/xiaozhi-esp32"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/78/xiaozhi-esp32"&gt;https://github.com/78/xiaozhi-esp32&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;XiaoZhi AI · Real-time voice &amp; multimodal AI interaction system for smart hardware — open-source ESP32 implementation &amp; open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:FreeCAD:FreeCAD:1798502400</ns0:id>
     <ns0:title>FreeCAD/FreeCAD</ns0:title>
     <ns0:link href="https://github.com/FreeCAD/FreeCAD"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/FreeCAD/FreeCAD"&gt;https://github.com/FreeCAD/FreeCAD&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -22,46 +34,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:IfcOpenShell:IfcOpenShell:1798329600</ns0:id>
-    <ns0:title>IfcOpenShell/IfcOpenShell</ns0:title>
-    <ns0:link href="https://github.com/IfcOpenShell/IfcOpenShell"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:id>urn:github:M-Abozaid:esp32-c3-adblock:1798502400</ns0:id>
+    <ns0:title>M-Abozaid/esp32-c3-adblock</ns0:title>
+    <ns0:link href="https://github.com/M-Abozaid/esp32-c3-adblock"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/IfcOpenShell/IfcOpenShell"&gt;https://github.com/IfcOpenShell/IfcOpenShell&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/M-Abozaid/esp32-c3-adblock"&gt;https://github.com/M-Abozaid/esp32-c3-adblock&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Open source IFC library and geometry engine&lt;/div&gt;
+&lt;div&gt;Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit FNV-1a hashes in flash, binary-searched. UDP DNS sinkhole + web dashboard. https://youtube.com/shorts/RaxszOUMi8E?feature=share&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:ItsJokerZz:nexHEN:1798329600</ns0:id>
-    <ns0:title>ItsJokerZz/nexHEN</ns0:title>
-    <ns0:link href="https://github.com/ItsJokerZz/nexHEN"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ItsJokerZz/nexHEN"&gt;https://github.com/ItsJokerZz/nexHEN&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:NVIDIA:cccl:1798329600</ns0:id>
-    <ns0:title>NVIDIA/cccl</ns0:title>
-    <ns0:link href="https://github.com/NVIDIA/cccl"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/NVIDIA/cccl"&gt;https://github.com/NVIDIA/cccl&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;CUDA Core Compute Libraries&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:OpenRCT2:OpenRCT2:1798329600</ns0:id>
+    <ns0:id>urn:github:OpenRCT2:OpenRCT2:1798502400</ns0:id>
     <ns0:title>OpenRCT2/OpenRCT2</ns0:title>
     <ns0:link href="https://github.com/OpenRCT2/OpenRCT2"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/OpenRCT2/OpenRCT2"&gt;https://github.com/OpenRCT2/OpenRCT2&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -70,10 +58,58 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:boykopovar:AnyPS5:1798329600</ns0:id>
+    <ns0:id>urn:github:OrcaSlicer:OrcaSlicer:1798502400</ns0:id>
+    <ns0:title>OrcaSlicer/OrcaSlicer</ns0:title>
+    <ns0:link href="https://github.com/OrcaSlicer/OrcaSlicer"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/OrcaSlicer/OrcaSlicer"&gt;https://github.com/OrcaSlicer/OrcaSlicer&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:PixarAnimationStudios:OpenUSD:1798502400</ns0:id>
+    <ns0:title>PixarAnimationStudios/OpenUSD</ns0:title>
+    <ns0:link href="https://github.com/PixarAnimationStudios/OpenUSD"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/PixarAnimationStudios/OpenUSD"&gt;https://github.com/PixarAnimationStudios/OpenUSD&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Universal Scene Description&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Sq00ky:Supra-iDrive6-Android-Auto:1798502400</ns0:id>
+    <ns0:title>Sq00ky/Supra-iDrive6-Android-Auto</ns0:title>
+    <ns0:link href="https://github.com/Sq00ky/Supra-iDrive6-Android-Auto"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Sq00ky/Supra-iDrive6-Android-Auto"&gt;https://github.com/Sq00ky/Supra-iDrive6-Android-Auto&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;This repo contains code to run natively on BMWs iDrive6 and the J29 Toyota Supra.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:XRPLF:xrpld:1798502400</ns0:id>
+    <ns0:title>XRPLF/xrpld</ns0:title>
+    <ns0:link href="https://github.com/XRPLF/xrpld"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/XRPLF/xrpld"&gt;https://github.com/XRPLF/xrpld&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Decentralized cryptocurrency blockchain daemon implementing the XRP Ledger protocol in C++&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:boykopovar:AnyPS5:1798502400</ns0:id>
     <ns0:title>boykopovar/AnyPS5</ns0:title>
     <ns0:link href="https://github.com/boykopovar/AnyPS5"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/boykopovar/AnyPS5"&gt;https://github.com/boykopovar/AnyPS5&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -82,10 +118,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:bpx03:QEngine:1798329600</ns0:id>
+    <ns0:id>urn:github:bpx03:QEngine:1798502400</ns0:id>
     <ns0:title>bpx03/QEngine</ns0:title>
     <ns0:link href="https://github.com/bpx03/QEngine"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bpx03/QEngine"&gt;https://github.com/bpx03/QEngine&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -94,34 +130,34 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:duckdb:duckdb:1798329600</ns0:id>
-    <ns0:title>duckdb/duckdb</ns0:title>
-    <ns0:link href="https://github.com/duckdb/duckdb"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:id>urn:github:dolphin-emu:dolphin:1798502400</ns0:id>
+    <ns0:title>dolphin-emu/dolphin</ns0:title>
+    <ns0:link href="https://github.com/dolphin-emu/dolphin"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/duckdb/duckdb"&gt;https://github.com/duckdb/duckdb&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/dolphin-emu/dolphin"&gt;https://github.com/dolphin-emu/dolphin&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;DuckDB is a high-performance analytical database system&lt;/div&gt;
+&lt;div&gt;Dolphin is a GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:geo-tp:ESP32-Bit-Pirate:1798329600</ns0:id>
-    <ns0:title>geo-tp/ESP32-Bit-Pirate</ns0:title>
-    <ns0:link href="https://github.com/geo-tp/ESP32-Bit-Pirate"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:id>urn:github:google:filament:1798502400</ns0:id>
+    <ns0:title>google/filament</ns0:title>
+    <ns0:link href="https://github.com/google/filament"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/geo-tp/ESP32-Bit-Pirate"&gt;https://github.com/geo-tp/ESP32-Bit-Pirate&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/google/filament"&gt;https://github.com/google/filament&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol&lt;/div&gt;
+&lt;div&gt;Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:google:or-tools:1798329600</ns0:id>
+    <ns0:id>urn:github:google:or-tools:1798502400</ns0:id>
     <ns0:title>google/or-tools</ns0:title>
     <ns0:link href="https://github.com/google/or-tools"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/google/or-tools"&gt;https://github.com/google/or-tools&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -130,10 +166,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:jrouwe:JoltPhysics:1798329600</ns0:id>
+    <ns0:id>urn:github:jrouwe:JoltPhysics:1798502400</ns0:id>
     <ns0:title>jrouwe/JoltPhysics</ns0:title>
     <ns0:link href="https://github.com/jrouwe/JoltPhysics"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/jrouwe/JoltPhysics"&gt;https://github.com/jrouwe/JoltPhysics&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -142,22 +178,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:keepvaibin:nebula:1798329600</ns0:id>
-    <ns0:title>keepvaibin/nebula</ns0:title>
-    <ns0:link href="https://github.com/keepvaibin/nebula"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:id>urn:github:man-group:ArcticDB:1798502400</ns0:id>
+    <ns0:title>man-group/ArcticDB</ns0:title>
+    <ns0:link href="https://github.com/man-group/ArcticDB"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/keepvaibin/nebula"&gt;https://github.com/keepvaibin/nebula&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/man-group/ArcticDB"&gt;https://github.com/man-group/ArcticDB&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A decompiled PC Port of Super Mario Galaxy, intended to work on Windows, Linux, MacOS, Android, and iOS/iPadOS.&lt;/div&gt;
+&lt;div&gt;ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:meshtastic:firmware:1798329600</ns0:id>
+    <ns0:id>urn:github:meshtastic:firmware:1798502400</ns0:id>
     <ns0:title>meshtastic/firmware</ns0:title>
     <ns0:link href="https://github.com/meshtastic/firmware"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/meshtastic/firmware"&gt;https://github.com/meshtastic/firmware&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -166,22 +202,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:microsoft:BitNet:1798329600</ns0:id>
-    <ns0:title>microsoft/BitNet</ns0:title>
-    <ns0:link href="https://github.com/microsoft/BitNet"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/microsoft/BitNet"&gt;https://github.com/microsoft/BitNet&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Official inference framework for 1-bit LLMs&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:qbittorrent:qBittorrent:1798329600</ns0:id>
+    <ns0:id>urn:github:qbittorrent:qBittorrent:1798502400</ns0:id>
     <ns0:title>qbittorrent/qBittorrent</ns0:title>
     <ns0:link href="https://github.com/qbittorrent/qBittorrent"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/qbittorrent/qBittorrent"&gt;https://github.com/qbittorrent/qBittorrent&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
@@ -190,63 +214,15 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:tensorflow:tensorflow:1798329600</ns0:id>
-    <ns0:title>tensorflow/tensorflow</ns0:title>
-    <ns0:link href="https://github.com/tensorflow/tensorflow"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
+    <ns0:id>urn:github:xbmc:xbmc:1798502400</ns0:id>
+    <ns0:title>xbmc/xbmc</ns0:title>
+    <ns0:link href="https://github.com/xbmc/xbmc"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/tensorflow/tensorflow"&gt;https://github.com/tensorflow/tensorflow&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/xbmc/xbmc"&gt;https://github.com/xbmc/xbmc&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;An Open Source Machine Learning Framework for Everyone&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:wazuh:wazuh:1798329600</ns0:id>
-    <ns0:title>wazuh/wazuh</ns0:title>
-    <ns0:link href="https://github.com/wazuh/wazuh"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/wazuh/wazuh"&gt;https://github.com/wazuh/wazuh&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:wled:WLED:1798329600</ns0:id>
-    <ns0:title>wled/WLED</ns0:title>
-    <ns0:link href="https://github.com/wled/WLED"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/wled/WLED"&gt;https://github.com/wled/WLED&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi!&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:yuan278501381:Tools3000:1798329600</ns0:id>
-    <ns0:title>yuan278501381/Tools3000</ns0:title>
-    <ns0:link href="https://github.com/yuan278501381/Tools3000"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/yuan278501381/Tools3000"&gt;https://github.com/yuan278501381/Tools3000&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Pure-native C++20/Rust all-in-one Windows suite (GPUI/Slint, 0 Electron/WebView2): instant NTFS &amp; full-text search (+ MCP), clipboard, 50-lang offline OCR &amp; translate, capture/pins/Studio, QuickLook, To Do, Workflows/Lua, SnapZones &amp; &lt;2 MB viewer.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:zeux:meshoptimizer:1798329600</ns0:id>
-    <ns0:title>zeux/meshoptimizer</ns0:title>
-    <ns0:link href="https://github.com/zeux/meshoptimizer"/>
-    <ns0:updated>2026-12-27T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/zeux/meshoptimizer"&gt;https://github.com/zeux/meshoptimizer&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c++&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Mesh optimization library that makes meshes smaller and faster to render&lt;/div&gt;
+&lt;div&gt;Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media. With its beautiful interface and powerful skinning engine, it's available for Android, BSD, Linux, macOS, iOS, tvOS and Windows.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>
