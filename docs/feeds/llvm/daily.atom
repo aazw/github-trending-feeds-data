@@ -21,4 +21,16 @@
 &lt;div&gt;The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:steelbrain:metal2vulkan:1798502400</ns0:id>
+    <ns0:title>steelbrain/metal2vulkan</ns0:title>
+    <ns0:link href="https://github.com/steelbrain/metal2vulkan"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/steelbrain/metal2vulkan"&gt;https://github.com/steelbrain/metal2vulkan&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; llvm&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Translate Metal shaders to Vulkan, also a Metal Device API backed by Vulkan&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
 </ns0:feed>

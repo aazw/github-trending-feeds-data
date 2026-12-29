@@ -10,6 +10,30 @@
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
+    <ns0:id>urn:github:EchoStretch:ps5-app-dumper:1798502400</ns0:id>
+    <ns0:title>EchoStretch/ps5-app-dumper</ns0:title>
+    <ns0:link href="https://github.com/EchoStretch/ps5-app-dumper"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/EchoStretch/ps5-app-dumper"&gt;https://github.com/EchoStretch/ps5-app-dumper&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:JustVugg:colibri:1798502400</ns0:id>
+    <ns0:title>JustVugg/colibri</ns0:title>
+    <ns0:link href="https://github.com/JustVugg/colibri"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/JustVugg/colibri"&gt;https://github.com/JustVugg/colibri&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
     <ns0:id>urn:github:LiberNT:LiberNT:1798502400</ns0:id>
     <ns0:title>LiberNT/LiberNT</ns0:title>
     <ns0:link href="https://github.com/LiberNT/LiberNT"/>
@@ -22,27 +46,15 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Zagitta:gpu-unlock:1798502400</ns0:id>
-    <ns0:title>Zagitta/gpu-unlock</ns0:title>
-    <ns0:link href="https://github.com/Zagitta/gpu-unlock"/>
+    <ns0:id>urn:github:Revivedx:SavageWindRecomp:1798502400</ns0:id>
+    <ns0:title>Revivedx/SavageWindRecomp</ns0:title>
+    <ns0:link href="https://github.com/Revivedx/SavageWindRecomp"/>
     <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Zagitta/gpu-unlock"&gt;https://github.com/Zagitta/gpu-unlock&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Revivedx/SavageWindRecomp"&gt;https://github.com/Revivedx/SavageWindRecomp&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:arendst:Tasmota:1798502400</ns0:id>
-    <ns0:title>arendst/Tasmota</ns0:title>
-    <ns0:link href="https://github.com/arendst/Tasmota"/>
-    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/arendst/Tasmota"&gt;https://github.com/arendst/Tasmota&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at&lt;/div&gt;
+&lt;div&gt;Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
@@ -58,99 +70,87 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:isod89:sloop-fm1:1798502400</ns0:id>
-    <ns0:title>isod89/sloop-fm1</ns0:title>
-    <ns0:link href="https://github.com/isod89/sloop-fm1"/>
+    <ns0:id>urn:github:drakmor:nanoDNS:1798502400</ns0:id>
+    <ns0:title>drakmor/nanoDNS</ns0:title>
+    <ns0:link href="https://github.com/drakmor/nanoDNS"/>
     <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/isod89/sloop-fm1"&gt;https://github.com/isod89/sloop-fm1&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/drakmor/nanoDNS"&gt;https://github.com/drakmor/nanoDNS&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A live groovebox firmware for the M-VAVE FM-1&lt;/div&gt;
+&lt;div&gt;Playstation 4/5 DNS proxy server&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:lz4:lz4:1798502400</ns0:id>
-    <ns0:title>lz4/lz4</ns0:title>
-    <ns0:link href="https://github.com/lz4/lz4"/>
+    <ns0:id>urn:github:effekseer:Effekseer:1798502400</ns0:id>
+    <ns0:title>effekseer/Effekseer</ns0:title>
+    <ns0:link href="https://github.com/effekseer/Effekseer"/>
     <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/lz4/lz4"&gt;https://github.com/lz4/lz4&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/effekseer/Effekseer"&gt;https://github.com/effekseer/Effekseer&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Extremely Fast Compression algorithm&lt;/div&gt;
+&lt;div&gt;&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:mackron:miniaudio:1798502400</ns0:id>
-    <ns0:title>mackron/miniaudio</ns0:title>
-    <ns0:link href="https://github.com/mackron/miniaudio"/>
+    <ns0:id>urn:github:espressif:esp-idf:1798502400</ns0:id>
+    <ns0:title>espressif/esp-idf</ns0:title>
+    <ns0:link href="https://github.com/espressif/esp-idf"/>
     <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mackron/miniaudio"&gt;https://github.com/mackron/miniaudio&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/espressif/esp-idf"&gt;https://github.com/espressif/esp-idf&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Audio playback and capture library written in C, in a single source file.&lt;/div&gt;
+&lt;div&gt;Espressif IoT Development Framework. Official development framework for Espressif SoCs.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:mamcjr:BOTWRecompAndroid:1798502400</ns0:id>
-    <ns0:title>mamcjr/BOTWRecompAndroid</ns0:title>
-    <ns0:link href="https://github.com/mamcjr/BOTWRecompAndroid"/>
+    <ns0:id>urn:github:flipperdevices:flipperzero-firmware:1798502400</ns0:id>
+    <ns0:title>flipperdevices/flipperzero-firmware</ns0:title>
+    <ns0:link href="https://github.com/flipperdevices/flipperzero-firmware"/>
     <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mamcjr/BOTWRecompAndroid"&gt;https://github.com/mamcjr/BOTWRecompAndroid&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/flipperdevices/flipperzero-firmware"&gt;https://github.com/flipperdevices/flipperzero-firmware&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included&lt;/div&gt;
+&lt;div&gt;Flipper Zero firmware source code&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:mruby:mruby:1798502400</ns0:id>
-    <ns0:title>mruby/mruby</ns0:title>
-    <ns0:link href="https://github.com/mruby/mruby"/>
+    <ns0:id>urn:github:luka-dev:mib2q-carplay-rgi:1798502400</ns0:id>
+    <ns0:title>luka-dev/mib2q-carplay-rgi</ns0:title>
+    <ns0:link href="https://github.com/luka-dev/mib2q-carplay-rgi"/>
     <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mruby/mruby"&gt;https://github.com/mruby/mruby&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/luka-dev/mib2q-carplay-rgi"&gt;https://github.com/luka-dev/mib2q-carplay-rgi&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Lightweight Ruby&lt;/div&gt;
+&lt;div&gt;Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:opa334:Dopamine:1798502400</ns0:id>
-    <ns0:title>opa334/Dopamine</ns0:title>
-    <ns0:link href="https://github.com/opa334/Dopamine"/>
+    <ns0:id>urn:github:vladelaina:BongoCat:1798502400</ns0:id>
+    <ns0:title>vladelaina/BongoCat</ns0:title>
+    <ns0:link href="https://github.com/vladelaina/BongoCat"/>
     <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/opa334/Dopamine"&gt;https://github.com/opa334/Dopamine&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/vladelaina/BongoCat"&gt;https://github.com/vladelaina/BongoCat&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)&lt;/div&gt;
+&lt;div&gt;🩷 💘C × SDL3 × OpenGL — Three Mysterious Forces, United as One! Bong~ Bongocat!!!Don't be shy, Join Here🧸: https://discord.gg/vf8jqnattk&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:reactos:reactos:1798502400</ns0:id>
-    <ns0:title>reactos/reactos</ns0:title>
-    <ns0:link href="https://github.com/reactos/reactos"/>
+    <ns0:id>urn:github:zephyrproject-rtos:zephyr:1798502400</ns0:id>
+    <ns0:title>zephyrproject-rtos/zephyr</ns0:title>
+    <ns0:link href="https://github.com/zephyrproject-rtos/zephyr"/>
     <ns0:updated>2026-12-29T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/reactos/reactos"&gt;https://github.com/reactos/reactos&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/zephyrproject-rtos/zephyr"&gt;https://github.com/zephyrproject-rtos/zephyr&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A free Windows-compatible Operating System&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:wasm-micro-runtime:wasm-micro-runtime:1798502400</ns0:id>
-    <ns0:title>wasm-micro-runtime/wasm-micro-runtime</ns0:title>
-    <ns0:link href="https://github.com/wasm-micro-runtime/wasm-micro-runtime"/>
-    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/wasm-micro-runtime/wasm-micro-runtime"&gt;https://github.com/wasm-micro-runtime/wasm-micro-runtime&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; c&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;WebAssembly Micro Runtime (WAMR)&lt;/div&gt;
+&lt;div&gt;Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

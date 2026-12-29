@@ -22,18 +22,6 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:elixir-ecto:ecto:1798502400</ns0:id>
-    <ns0:title>elixir-ecto/ecto</ns0:title>
-    <ns0:link href="https://github.com/elixir-ecto/ecto"/>
-    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/elixir-ecto/ecto"&gt;https://github.com/elixir-ecto/ecto&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;A toolkit for data mapping and language integrated query.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
     <ns0:id>urn:github:elixir-lang:elixir:1798502400</ns0:id>
     <ns0:title>elixir-lang/elixir</ns0:title>
     <ns0:link href="https://github.com/elixir-lang/elixir"/>
@@ -46,6 +34,30 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
+    <ns0:id>urn:github:elixir-lsp:elixir-ls:1798502400</ns0:id>
+    <ns0:title>elixir-lsp/elixir-ls</ns0:title>
+    <ns0:link href="https://github.com/elixir-lsp/elixir-ls"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/elixir-lsp/elixir-ls"&gt;https://github.com/elixir-lsp/elixir-ls&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A frontend-independent IDE "smartness" server for Elixir. Implements the "Language Server Protocol" standard and provides debugger support via the "Debug Adapter Protocol"&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:elixir-lsp:elixir_sense:1798502400</ns0:id>
+    <ns0:title>elixir-lsp/elixir_sense</ns0:title>
+    <ns0:link href="https://github.com/elixir-lsp/elixir_sense"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/elixir-lsp/elixir_sense"&gt;https://github.com/elixir-lsp/elixir_sense&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Provides context-aware information for code completion, documentation, go/jump to definition, signature info and more&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
     <ns0:id>urn:github:firezone:firezone:1798502400</ns0:id>
     <ns0:title>firezone/firezone</ns0:title>
     <ns0:link href="https://github.com/firezone/firezone"/>
@@ -55,18 +67,6 @@
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;Blazing-fast remote access&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:livebook-dev:livebook:1798502400</ns0:id>
-    <ns0:title>livebook-dev/livebook</ns0:title>
-    <ns0:link href="https://github.com/livebook-dev/livebook"/>
-    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/livebook-dev/livebook"&gt;https://github.com/livebook-dev/livebook&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Automate code &amp; data workflows with interactive Elixir notebooks&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
@@ -91,6 +91,18 @@
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:supabase:realtime:1798502400</ns0:id>
+    <ns0:title>supabase/realtime</ns0:title>
+    <ns0:link href="https://github.com/supabase/realtime"/>
+    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/supabase/realtime"&gt;https://github.com/supabase/realtime&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; elixir&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Broadcast, Presence, and Postgres Changes via WebSockets&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
