@@ -5,27 +5,27 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/julia/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+  <ns0:updated>2026-12-30T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:EnzymeAD:Enzyme.jl:1798502400</ns0:id>
-    <ns0:title>EnzymeAD/Enzyme.jl</ns0:title>
-    <ns0:link href="https://github.com/EnzymeAD/Enzyme.jl"/>
-    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:id>urn:github:JuliaLang:LinearAlgebra.jl:1798588800</ns0:id>
+    <ns0:title>JuliaLang/LinearAlgebra.jl</ns0:title>
+    <ns0:link href="https://github.com/JuliaLang/LinearAlgebra.jl"/>
+    <ns0:updated>2026-12-30T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/EnzymeAD/Enzyme.jl"&gt;https://github.com/EnzymeAD/Enzyme.jl&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/JuliaLang/LinearAlgebra.jl"&gt;https://github.com/JuliaLang/LinearAlgebra.jl&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; julia&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Julia bindings for the Enzyme automatic differentiator&lt;/div&gt;
+&lt;div&gt;Julia Linear Algebra standard library&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:JuliaLang:julia:1798502400</ns0:id>
+    <ns0:id>urn:github:JuliaLang:julia:1798588800</ns0:id>
     <ns0:title>JuliaLang/julia</ns0:title>
     <ns0:link href="https://github.com/JuliaLang/julia"/>
-    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-30T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/JuliaLang/julia"&gt;https://github.com/JuliaLang/julia&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; julia&lt;/div&gt;
@@ -34,10 +34,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:JuliaRegistries:General:1798502400</ns0:id>
+    <ns0:id>urn:github:JuliaRegistries:General:1798588800</ns0:id>
     <ns0:title>JuliaRegistries/General</ns0:title>
     <ns0:link href="https://github.com/JuliaRegistries/General"/>
-    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-30T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/JuliaRegistries/General"&gt;https://github.com/JuliaRegistries/General&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; julia&lt;/div&gt;
@@ -46,22 +46,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:JuliaTopOpt:TopOpt.jl:1798502400</ns0:id>
-    <ns0:title>JuliaTopOpt/TopOpt.jl</ns0:title>
-    <ns0:link href="https://github.com/JuliaTopOpt/TopOpt.jl"/>
-    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:id>urn:github:SciML:Optimization.jl:1798588800</ns0:id>
+    <ns0:title>SciML/Optimization.jl</ns0:title>
+    <ns0:link href="https://github.com/SciML/Optimization.jl"/>
+    <ns0:updated>2026-12-30T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/JuliaTopOpt/TopOpt.jl"&gt;https://github.com/JuliaTopOpt/TopOpt.jl&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/SciML/Optimization.jl"&gt;https://github.com/SciML/Optimization.jl&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; julia&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A package for binary and continuous, single and multi-material, truss and continuum, 2D and 3D topology optimization on unstructured meshes using automatic differentiation in Julia.&lt;/div&gt;
+&lt;div&gt;Mathematical Optimization in Julia. Local, global, gradient-based and derivative-free. Linear, Quadratic, Convex, Mixed-Integer, and Nonlinear Optimization in one simple, fast, and differentiable interface.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:SciML:OrdinaryDiffEq.jl:1798502400</ns0:id>
+    <ns0:id>urn:github:SciML:OrdinaryDiffEq.jl:1798588800</ns0:id>
     <ns0:title>SciML/OrdinaryDiffEq.jl</ns0:title>
     <ns0:link href="https://github.com/SciML/OrdinaryDiffEq.jl"/>
-    <ns0:updated>2026-12-29T00:00:00</ns0:updated>
+    <ns0:updated>2026-12-30T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/SciML/OrdinaryDiffEq.jl"&gt;https://github.com/SciML/OrdinaryDiffEq.jl&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; julia&lt;/div&gt;

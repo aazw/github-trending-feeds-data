@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom" xml:lang="en">
+  <ns0:id>https://aazw.github.io/github-trending-feeds/feeds/dm/daily.atom</ns0:id>
+  <ns0:title>GitHub Trending - dm (daily)</ns0:title>
+  <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/dm/daily.atom" rel="self"/>
+  <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
+  <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
+  <ns0:updated>2026-12-30T00:00:00</ns0:updated>
+  <ns0:author>
+    <ns0:name>aazw</ns0:name>
+  </ns0:author>
+  <ns0:entry>
+    <ns0:id>urn:github:BeeStation:BeeStation-Hornet:1798588800</ns0:id>
+    <ns0:title>BeeStation/BeeStation-Hornet</ns0:title>
+    <ns0:link href="https://github.com/BeeStation/BeeStation-Hornet"/>
+    <ns0:updated>2026-12-30T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/BeeStation/BeeStation-Hornet"&gt;https://github.com/BeeStation/BeeStation-Hornet&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; dm&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;99.95% station. 0.05% bees&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+</ns0:feed>
