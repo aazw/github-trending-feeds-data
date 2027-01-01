@@ -5,20 +5,44 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/objective-c++/monthly.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+  <ns0:updated>2027-01-01T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:KhronosGroup:MoltenVK:1796169600</ns0:id>
+    <ns0:id>urn:github:KhronosGroup:MoltenVK:1798761600</ns0:id>
     <ns0:title>KhronosGroup/MoltenVK</ns0:title>
     <ns0:link href="https://github.com/KhronosGroup/MoltenVK"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/KhronosGroup/MoltenVK"&gt;https://github.com/KhronosGroup/MoltenVK&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; objective-c++&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;MoltenVK is a Vulkan Portability implementation. It layers a subset of the high-performance, industry-standard Vulkan graphics and compute API over Apple's Metal graphics framework, enabling Vulkan applications to run on macOS, iOS and tvOS.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:facebookarchive:AsyncDisplayKit:1798761600</ns0:id>
+    <ns0:title>facebookarchive/AsyncDisplayKit</ns0:title>
+    <ns0:link href="https://github.com/facebookarchive/AsyncDisplayKit"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/facebookarchive/AsyncDisplayKit"&gt;https://github.com/facebookarchive/AsyncDisplayKit&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; objective-c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Smooth asynchronous user interfaces for iOS apps.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:plumblossom26:WCRefine-For-Mac:1798761600</ns0:id>
+    <ns0:title>plumblossom26/WCRefine-For-Mac</ns0:title>
+    <ns0:link href="https://github.com/plumblossom26/WCRefine-For-Mac"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/plumblossom26/WCRefine-For-Mac"&gt;https://github.com/plumblossom26/WCRefine-For-Mac&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; objective-c++&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Mac版微信优化工具，防撤回，消息复读，圆角头像等多种便捷功能。&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

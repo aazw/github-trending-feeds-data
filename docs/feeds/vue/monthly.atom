@@ -5,15 +5,15 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/vue/monthly.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+  <ns0:updated>2027-01-01T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:CorentinTh:it-tools:1796169600</ns0:id>
+    <ns0:id>urn:github:CorentinTh:it-tools:1798761600</ns0:id>
     <ns0:title>CorentinTh/it-tools</ns0:title>
     <ns0:link href="https://github.com/CorentinTh/it-tools"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/CorentinTh/it-tools"&gt;https://github.com/CorentinTh/it-tools&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
@@ -22,10 +22,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Daymychen:art-design-pro:1796169600</ns0:id>
+    <ns0:id>urn:github:Daymychen:art-design-pro:1798761600</ns0:id>
     <ns0:title>Daymychen/art-design-pro</ns0:title>
     <ns0:link href="https://github.com/Daymychen/art-design-pro"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Daymychen/art-design-pro"&gt;https://github.com/Daymychen/art-design-pro&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
@@ -34,10 +34,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:FreeTubeApp:FreeTube:1796169600</ns0:id>
+    <ns0:id>urn:github:DependencyTrack:frontend:1798761600</ns0:id>
+    <ns0:title>DependencyTrack/frontend</ns0:title>
+    <ns0:link href="https://github.com/DependencyTrack/frontend"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/DependencyTrack/frontend"&gt;https://github.com/DependencyTrack/frontend&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Frontend UI for Dependency-Track&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:FreeTubeApp:FreeTube:1798761600</ns0:id>
     <ns0:title>FreeTubeApp/FreeTube</ns0:title>
     <ns0:link href="https://github.com/FreeTubeApp/FreeTube"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/FreeTubeApp/FreeTube"&gt;https://github.com/FreeTubeApp/FreeTube&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
@@ -46,34 +58,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:HuLaSpark:HuLa:1796169600</ns0:id>
-    <ns0:title>HuLaSpark/HuLa</ns0:title>
-    <ns0:link href="https://github.com/HuLaSpark/HuLa"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:id>urn:github:Hunlongyu:ZY-Player:1798761600</ns0:id>
+    <ns0:title>Hunlongyu/ZY-Player</ns0:title>
+    <ns0:link href="https://github.com/Hunlongyu/ZY-Player"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/HuLaSpark/HuLa"&gt;https://github.com/HuLaSpark/HuLa&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Hunlongyu/ZY-Player"&gt;https://github.com/Hunlongyu/ZY-Player&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;🍀 A cross-platform instant messaging desktop application with exceptional performance built on Rust + Vue3, compatible with Windows, macOS, Linux, Android, and iOS（一款基于Rust+Vue3极致性能的跨平台即时通讯桌面应用，兼容Windows、MacOS、Linux、Android、IOS）&lt;/div&gt;
+&lt;div&gt;▶️ 跨平台桌面端视频资源播放器.简洁无广告.免费高颜值. 🎞&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:PanJiaChen:vue-element-admin:1796169600</ns0:id>
-    <ns0:title>PanJiaChen/vue-element-admin</ns0:title>
-    <ns0:link href="https://github.com/PanJiaChen/vue-element-admin"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/PanJiaChen/vue-element-admin"&gt;https://github.com/PanJiaChen/vue-element-admin&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;🎉 A magical vue admin https://panjiachen.github.io/vue-element-admin&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:RikkaApps:websites:1796169600</ns0:id>
+    <ns0:id>urn:github:RikkaApps:websites:1798761600</ns0:id>
     <ns0:title>RikkaApps/websites</ns0:title>
     <ns0:link href="https://github.com/RikkaApps/websites"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/RikkaApps/websites"&gt;https://github.com/RikkaApps/websites&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
@@ -82,46 +82,34 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Smaug6739:Alexandrie:1796169600</ns0:id>
-    <ns0:title>Smaug6739/Alexandrie</ns0:title>
-    <ns0:link href="https://github.com/Smaug6739/Alexandrie"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:id>urn:github:Tencent:tdesign-miniprogram:1798761600</ns0:id>
+    <ns0:title>Tencent/tdesign-miniprogram</ns0:title>
+    <ns0:link href="https://github.com/Tencent/tdesign-miniprogram"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Smaug6739/Alexandrie"&gt;https://github.com/Smaug6739/Alexandrie&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Tencent/tdesign-miniprogram"&gt;https://github.com/Tencent/tdesign-miniprogram&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;📚 The open-source, offline-first Notion, Obsidian &amp; Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 backups. Deploy in one command.&lt;/div&gt;
+&lt;div&gt;Wechat MiniProgram and Uniapp UI components lib for TDesign&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:VueTorrent:VueTorrent:1796169600</ns0:id>
-    <ns0:title>VueTorrent/VueTorrent</ns0:title>
-    <ns0:link href="https://github.com/VueTorrent/VueTorrent"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:id>urn:github:advplyr:audiobookshelf-app:1798761600</ns0:id>
+    <ns0:title>advplyr/audiobookshelf-app</ns0:title>
+    <ns0:link href="https://github.com/advplyr/audiobookshelf-app"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/VueTorrent/VueTorrent"&gt;https://github.com/VueTorrent/VueTorrent&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/advplyr/audiobookshelf-app"&gt;https://github.com/advplyr/audiobookshelf-app&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;The sleekest looking WEBUI for qBittorrent made with Vuejs!&lt;/div&gt;
+&lt;div&gt;Mobile application for Audiobookshelf&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:build-admin:buildadmin:1796169600</ns0:id>
-    <ns0:title>build-admin/buildadmin</ns0:title>
-    <ns0:link href="https://github.com/build-admin/buildadmin"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/build-admin/buildadmin"&gt;https://github.com/build-admin/buildadmin&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;可视化生成CRUD代码、内置WEB终端、workerman常驻内存运行支持，技术栈为Vue3.x(setup)+ThinkPHP8+TypeScript+Vite+Pinia+Element Plus，自适应多端，同时提供Web和Server端、自动注册路由、无限级菜单权限节点、全局数据回收站、字段级修改保护等等，是集颜值、实用、敏捷于一身的管理系统。&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:docmirror:dev-sidecar:1796169600</ns0:id>
+    <ns0:id>urn:github:docmirror:dev-sidecar:1798761600</ns0:id>
     <ns0:title>docmirror/dev-sidecar</ns0:title>
     <ns0:link href="https://github.com/docmirror/dev-sidecar"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/docmirror/dev-sidecar"&gt;https://github.com/docmirror/dev-sidecar&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
@@ -130,147 +118,147 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:frappe:crm:1796169600</ns0:id>
-    <ns0:title>frappe/crm</ns0:title>
-    <ns0:link href="https://github.com/frappe/crm"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:id>urn:github:fluidd-core:fluidd:1798761600</ns0:id>
+    <ns0:title>fluidd-core/fluidd</ns0:title>
+    <ns0:link href="https://github.com/fluidd-core/fluidd"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/frappe/crm"&gt;https://github.com/frappe/crm&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/fluidd-core/fluidd"&gt;https://github.com/fluidd-core/fluidd&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Fully featured, open source CRM&lt;/div&gt;
+&lt;div&gt;Fluidd, the klipper UI.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:frappe:helpdesk:1796169600</ns0:id>
-    <ns0:title>frappe/helpdesk</ns0:title>
-    <ns0:link href="https://github.com/frappe/helpdesk"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:id>urn:github:hslr-s:sun-panel:1798761600</ns0:id>
+    <ns0:title>hslr-s/sun-panel</ns0:title>
+    <ns0:link href="https://github.com/hslr-s/sun-panel"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/frappe/helpdesk"&gt;https://github.com/frappe/helpdesk&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/hslr-s/sun-panel"&gt;https://github.com/hslr-s/sun-panel&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Modern, Streamlined, Free and Open Source Customer Service Software&lt;/div&gt;
+&lt;div&gt;A server, NAS navigation panel, Homepage, browser homepage. | 一个服务器、NAS导航面板、Homepage、浏览器首页。&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:freqtrade:frequi:1796169600</ns0:id>
-    <ns0:title>freqtrade/frequi</ns0:title>
-    <ns0:link href="https://github.com/freqtrade/frequi"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:id>urn:github:inovector:mixpost:1798761600</ns0:id>
+    <ns0:title>inovector/mixpost</ns0:title>
+    <ns0:link href="https://github.com/inovector/mixpost"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/freqtrade/frequi"&gt;https://github.com/freqtrade/frequi&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/inovector/mixpost"&gt;https://github.com/inovector/mixpost&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Freqtrade UI - Frontend for Freqtrade&lt;/div&gt;
+&lt;div&gt;Open source, self-hosted social media management and scheduler. Publish to Facebook, X, Mastodon, Bluesky and Pixelfed from your own server.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:geekgeekrun:geekgeekrun:1796169600</ns0:id>
-    <ns0:title>geekgeekrun/geekgeekrun</ns0:title>
-    <ns0:link href="https://github.com/geekgeekrun/geekgeekrun"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:id>urn:github:leejet:sdcpp-webui:1798761600</ns0:id>
+    <ns0:title>leejet/sdcpp-webui</ns0:title>
+    <ns0:link href="https://github.com/leejet/sdcpp-webui"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/geekgeekrun/geekgeekrun"&gt;https://github.com/geekgeekrun/geekgeekrun&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/leejet/sdcpp-webui"&gt;https://github.com/leejet/sdcpp-webui&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;牛人快跑 - GeekGeekRun，求职找工作自动化工具，基于 Puppeteer、Electron。界面友好，简单易用！开源，免费！快速海投、自动开聊、已读不回提醒、职位信息抓取、不合适职位标记、僵尸职位清理；让你即刻变身成为一台冇得感情的求职机器🤖，找工作不内耗。宝宝不用动，妈妈全自动~祝你收获好Offer！&lt;/div&gt;
+&lt;div&gt;A lightweight web ui for the stable-diffusion.cpp&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:hefengxian:my-ielts:1796169600</ns0:id>
-    <ns0:title>hefengxian/my-ielts</ns0:title>
-    <ns0:link href="https://github.com/hefengxian/my-ielts"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:id>urn:github:lissy93:dashy:1798761600</ns0:id>
+    <ns0:title>lissy93/dashy</ns0:title>
+    <ns0:link href="https://github.com/lissy93/dashy"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/hefengxian/my-ielts"&gt;https://github.com/hefengxian/my-ielts&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/lissy93/dashy"&gt;https://github.com/lissy93/dashy&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;雅思词汇真经、雅思语法、听力 179、阅读 538 同义替换等。Everything during preparing for my IELTS exam.&lt;/div&gt;
+&lt;div&gt;🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:markterence:discord-quest-completer:1796169600</ns0:id>
-    <ns0:title>markterence/discord-quest-completer</ns0:title>
-    <ns0:link href="https://github.com/markterence/discord-quest-completer"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:id>urn:github:mainsail-crew:mainsail:1798761600</ns0:id>
+    <ns0:title>mainsail-crew/mainsail</ns0:title>
+    <ns0:link href="https://github.com/mainsail-crew/mainsail"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/markterence/discord-quest-completer"&gt;https://github.com/markterence/discord-quest-completer&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mainsail-crew/mainsail"&gt;https://github.com/mainsail-crew/mainsail&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A Windows desktop application to complete quests on Discord without installing the full actual games.&lt;/div&gt;
+&lt;div&gt;Mainsail is the popular web interface for managing and controlling 3D printers with Klipper.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:pipipi-pikachu:PPTist:1796169600</ns0:id>
-    <ns0:title>pipipi-pikachu/PPTist</ns0:title>
-    <ns0:link href="https://github.com/pipipi-pikachu/PPTist"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:id>urn:github:ruxailab:RUXAILAB:1798761600</ns0:id>
+    <ns0:title>ruxailab/RUXAILAB</ns0:title>
+    <ns0:link href="https://github.com/ruxailab/RUXAILAB"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/pipipi-pikachu/PPTist"&gt;https://github.com/pipipi-pikachu/PPTist&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ruxailab/RUXAILAB"&gt;https://github.com/ruxailab/RUXAILAB&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;PowerPoint-ist（/'pauəpɔintist/）, An online presentation application that replicates most of the commonly used features of MS PowerPoint, allowing for the editing and presentation of PPT online. It also supports AIPPT and local PPTX file preview.&lt;/div&gt;
+&lt;div&gt;RUXAILAB - The Remote User eXperience Artificial Intelligence LAB&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:primefaces:primevue:1796169600</ns0:id>
-    <ns0:title>primefaces/primevue</ns0:title>
-    <ns0:link href="https://github.com/primefaces/primevue"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:id>urn:github:tranxuanthang:lrcget:1798761600</ns0:id>
+    <ns0:title>tranxuanthang/lrcget</ns0:title>
+    <ns0:link href="https://github.com/tranxuanthang/lrcget"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/primefaces/primevue"&gt;https://github.com/primefaces/primevue&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/tranxuanthang/lrcget"&gt;https://github.com/tranxuanthang/lrcget&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Next Generation Vue UI Component Library&lt;/div&gt;
+&lt;div&gt;Utility for mass-downloading LRC synced lyrics for your offline music library.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:pulsejet:memories:1796169600</ns0:id>
-    <ns0:title>pulsejet/memories</ns0:title>
-    <ns0:link href="https://github.com/pulsejet/memories"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:id>urn:github:vueComponent:ant-design-vue:1798761600</ns0:id>
+    <ns0:title>vueComponent/ant-design-vue</ns0:title>
+    <ns0:link href="https://github.com/vueComponent/ant-design-vue"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/pulsejet/memories"&gt;https://github.com/pulsejet/memories&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/vueComponent/ant-design-vue"&gt;https://github.com/vueComponent/ant-design-vue&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Fast, modern and advanced photo management suite. Runs as a Nextcloud app.&lt;/div&gt;
+&lt;div&gt;🌈 An enterprise-class UI components based on Ant Design and Vue. 🐜&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:qier222:YesPlayMusic:1796169600</ns0:id>
-    <ns0:title>qier222/YesPlayMusic</ns0:title>
-    <ns0:link href="https://github.com/qier222/YesPlayMusic"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:id>urn:github:vuejs:docs:1798761600</ns0:id>
+    <ns0:title>vuejs/docs</ns0:title>
+    <ns0:link href="https://github.com/vuejs/docs"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/qier222/YesPlayMusic"&gt;https://github.com/qier222/YesPlayMusic&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/vuejs/docs"&gt;https://github.com/vuejs/docs&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;A better-looking desktop music player for local files, media servers, and plugins. For macOS, Windows and Linux.&lt;/div&gt;
+&lt;div&gt;📄 Documentation for Vue 3&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:yuhonas:free-exercise-db:1796169600</ns0:id>
+    <ns0:id>urn:github:wrapper-offline:wrapper-offline:1798761600</ns0:id>
+    <ns0:title>wrapper-offline/wrapper-offline</ns0:title>
+    <ns0:link href="https://github.com/wrapper-offline/wrapper-offline"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/wrapper-offline/wrapper-offline"&gt;https://github.com/wrapper-offline/wrapper-offline&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;A project with the purpose of providing a way to use the Legacy Video Maker from GoAnimate / Vyond.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:yuhonas:free-exercise-db:1798761600</ns0:id>
     <ns0:title>yuhonas/free-exercise-db</ns0:title>
     <ns0:link href="https://github.com/yuhonas/free-exercise-db"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/yuhonas/free-exercise-db"&gt;https://github.com/yuhonas/free-exercise-db&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Open Public Domain Exercise Dataset in JSON format, over 800 exercises with a browsable public searchable frontend&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:zyronon:TypeWords:1796169600</ns0:id>
-    <ns0:title>zyronon/TypeWords</ns0:title>
-    <ns0:link href="https://github.com/zyronon/TypeWords"/>
-    <ns0:updated>2026-12-02T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/zyronon/TypeWords"&gt;https://github.com/zyronon/TypeWords&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; vue&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Practice English, one strike, one step forward&lt;/div&gt;
+&lt;div&gt;Open public JSON dataset of 800+ exercises, schema validated, linted, and structured for easy integration, complete with a demo explorable web frontend&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>
