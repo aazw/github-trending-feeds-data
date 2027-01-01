@@ -5,15 +5,15 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/swift/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+  <ns0:updated>2027-01-01T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:ChrisMack32:Locus:1798675200</ns0:id>
+    <ns0:id>urn:github:ChrisMack32:Locus:1798761600</ns0:id>
     <ns0:title>ChrisMack32/Locus</ns0:title>
     <ns0:link href="https://github.com/ChrisMack32/Locus"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ChrisMack32/Locus"&gt;https://github.com/ChrisMack32/Locus&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; swift&lt;/div&gt;
@@ -22,34 +22,70 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:altstoreio:AltStore:1798675200</ns0:id>
-    <ns0:title>altstoreio/AltStore</ns0:title>
-    <ns0:link href="https://github.com/altstoreio/AltStore"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:id>urn:github:DataDog:dd-sdk-ios:1798761600</ns0:id>
+    <ns0:title>DataDog/dd-sdk-ios</ns0:title>
+    <ns0:link href="https://github.com/DataDog/dd-sdk-ios"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/altstoreio/AltStore"&gt;https://github.com/altstoreio/AltStore&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/DataDog/dd-sdk-ios"&gt;https://github.com/DataDog/dd-sdk-ios&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; swift&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;AltStore is an alternative app store for non-jailbroken iOS devices.&lt;/div&gt;
+&lt;div&gt;Datadog SDK for iOS - Swift and Objective-C.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:laogou717:dogsc:1798675200</ns0:id>
-    <ns0:title>laogou717/dogsc</ns0:title>
-    <ns0:link href="https://github.com/laogou717/dogsc"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:id>urn:github:Lakr233:vphone-cli:1798761600</ns0:id>
+    <ns0:title>Lakr233/vphone-cli</ns0:title>
+    <ns0:link href="https://github.com/Lakr233/vphone-cli"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/laogou717/dogsc"&gt;https://github.com/laogou717/dogsc&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Lakr233/vphone-cli"&gt;https://github.com/Lakr233/vphone-cli&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; swift&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;DogSC — Smooth screen capture and lightweight editing for macOS.&lt;/div&gt;
+&lt;div&gt;Run a virtual iPhone on an Apple Silicon Mac.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:onehumanbeing:esp32-iphone-agent:1798675200</ns0:id>
+    <ns0:id>urn:github:ZingerLittleBee:Heeler:1798761600</ns0:id>
+    <ns0:title>ZingerLittleBee/Heeler</ns0:title>
+    <ns0:link href="https://github.com/ZingerLittleBee/Heeler"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ZingerLittleBee/Heeler"&gt;https://github.com/ZingerLittleBee/Heeler&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; swift&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;iPhone &amp; iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:home-assistant:iOS:1798761600</ns0:id>
+    <ns0:title>home-assistant/iOS</ns0:title>
+    <ns0:link href="https://github.com/home-assistant/iOS"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/home-assistant/iOS"&gt;https://github.com/home-assistant/iOS&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; swift&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;📱 Home Assistant for Apple platforms&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:nikitabobko:AeroSpace:1798761600</ns0:id>
+    <ns0:title>nikitabobko/AeroSpace</ns0:title>
+    <ns0:link href="https://github.com/nikitabobko/AeroSpace"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/nikitabobko/AeroSpace"&gt;https://github.com/nikitabobko/AeroSpace&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; swift&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;AeroSpace is an i3-like tiling window manager for macOS&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:onehumanbeing:esp32-iphone-agent:1798761600</ns0:id>
     <ns0:title>onehumanbeing/esp32-iphone-agent</ns0:title>
     <ns0:link href="https://github.com/onehumanbeing/esp32-iphone-agent"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/onehumanbeing/esp32-iphone-agent"&gt;https://github.com/onehumanbeing/esp32-iphone-agent&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; swift&lt;/div&gt;
@@ -58,51 +94,27 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:p0deje:Maccy:1798675200</ns0:id>
-    <ns0:title>p0deje/Maccy</ns0:title>
-    <ns0:link href="https://github.com/p0deje/Maccy"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:id>urn:github:robbietilton:Compositor:1798761600</ns0:id>
+    <ns0:title>robbietilton/Compositor</ns0:title>
+    <ns0:link href="https://github.com/robbietilton/Compositor"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/p0deje/Maccy"&gt;https://github.com/p0deje/Maccy&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/robbietilton/Compositor"&gt;https://github.com/robbietilton/Compositor&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; swift&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Lightweight clipboard manager for macOS&lt;/div&gt;
+&lt;div&gt;The Photoshop alternative for Mac&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:sw33tLie:macshot:1798675200</ns0:id>
-    <ns0:title>sw33tLie/macshot</ns0:title>
-    <ns0:link href="https://github.com/sw33tLie/macshot"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:id>urn:github:whoeevee:EeveeSpotifyReborn:1798761600</ns0:id>
+    <ns0:title>whoeevee/EeveeSpotifyReborn</ns0:title>
+    <ns0:link href="https://github.com/whoeevee/EeveeSpotifyReborn"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/sw33tLie/macshot"&gt;https://github.com/sw33tLie/macshot&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/whoeevee/EeveeSpotifyReborn"&gt;https://github.com/whoeevee/EeveeSpotifyReborn&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; swift&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Feature-packed native macOS screenshot &amp; recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:swiftlang:swift:1798675200</ns0:id>
-    <ns0:title>swiftlang/swift</ns0:title>
-    <ns0:link href="https://github.com/swiftlang/swift"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/swiftlang/swift"&gt;https://github.com/swiftlang/swift&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; swift&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;The Swift Programming Language&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:tisfeng:Easydict:1798675200</ns0:id>
-    <ns0:title>tisfeng/Easydict</ns0:title>
-    <ns0:link href="https://github.com/tisfeng/Easydict"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/tisfeng/Easydict"&gt;https://github.com/tisfeng/Easydict&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; swift&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support.&lt;/div&gt;
+&lt;div&gt;A tweak to enhance Spotify experience&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

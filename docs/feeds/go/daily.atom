@@ -5,63 +5,87 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/go/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+  <ns0:updated>2027-01-01T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:AlexxIT:go2rtc:1798675200</ns0:id>
-    <ns0:title>AlexxIT/go2rtc</ns0:title>
-    <ns0:link href="https://github.com/AlexxIT/go2rtc"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/AlexxIT/go2rtc"&gt;https://github.com/AlexxIT/go2rtc&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Ultimate camera streaming application and universal low-latency media gateway&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:BaaRai:ARTEX:1798675200</ns0:id>
+    <ns0:id>urn:github:BaaRai:ARTEX:1798761600</ns0:id>
     <ns0:title>BaaRai/ARTEX</ns0:title>
     <ns0:link href="https://github.com/BaaRai/ARTEX"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/BaaRai/ARTEX"&gt;https://github.com/BaaRai/ARTEX&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.&lt;/div&gt;
+&lt;div&gt;Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:RuoJi6:ARTEX:1798675200</ns0:id>
-    <ns0:title>RuoJi6/ARTEX</ns0:title>
-    <ns0:link href="https://github.com/RuoJi6/ARTEX"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:id>urn:github:GetStream:Agents:1798761600</ns0:id>
+    <ns0:title>GetStream/Agents</ns0:title>
+    <ns0:link href="https://github.com/GetStream/Agents"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/RuoJi6/ARTEX"&gt;https://github.com/RuoJi6/ARTEX&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/GetStream/Agents"&gt;https://github.com/GetStream/Agents&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.&lt;/div&gt;
+&lt;div&gt;Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Silo-Server:silo-server:1798675200</ns0:id>
-    <ns0:title>Silo-Server/silo-server</ns0:title>
-    <ns0:link href="https://github.com/Silo-Server/silo-server"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:id>urn:github:SagerNet:sing-box:1798761600</ns0:id>
+    <ns0:title>SagerNet/sing-box</ns0:title>
+    <ns0:link href="https://github.com/SagerNet/sing-box"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Silo-Server/silo-server"&gt;https://github.com/Silo-Server/silo-server&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/SagerNet/sing-box"&gt;https://github.com/SagerNet/sing-box&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.&lt;/div&gt;
+&lt;div&gt;The universal proxy platform&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:binwiederhier:ntfy:1798675200</ns0:id>
+    <ns0:id>urn:github:TecharoHQ:anubis:1798761600</ns0:id>
+    <ns0:title>TecharoHQ/anubis</ns0:title>
+    <ns0:link href="https://github.com/TecharoHQ/anubis"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/TecharoHQ/anubis"&gt;https://github.com/TecharoHQ/anubis&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Weighs the soul of incoming HTTP requests to stop AI crawlers&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:Tencent:WeKnora:1798761600</ns0:id>
+    <ns0:title>Tencent/WeKnora</ns0:title>
+    <ns0:link href="https://github.com/Tencent/WeKnora"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Tencent/WeKnora"&gt;https://github.com/Tencent/WeKnora&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:XTLS:Xray-core:1798761600</ns0:id>
+    <ns0:title>XTLS/Xray-core</ns0:title>
+    <ns0:link href="https://github.com/XTLS/Xray-core"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/XTLS/Xray-core"&gt;https://github.com/XTLS/Xray-core&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:binwiederhier:ntfy:1798761600</ns0:id>
     <ns0:title>binwiederhier/ntfy</ns0:title>
     <ns0:link href="https://github.com/binwiederhier/ntfy"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/binwiederhier/ntfy"&gt;https://github.com/binwiederhier/ntfy&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
@@ -70,34 +94,34 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:go-gost:gost:1798675200</ns0:id>
-    <ns0:title>go-gost/gost</ns0:title>
-    <ns0:link href="https://github.com/go-gost/gost"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:id>urn:github:egoist:mygo:1798761600</ns0:id>
+    <ns0:title>egoist/mygo</ns0:title>
+    <ns0:link href="https://github.com/egoist/mygo"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/go-gost/gost"&gt;https://github.com/go-gost/gost&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/egoist/mygo"&gt;https://github.com/egoist/mygo&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;GO Simple Tunnel - a simple tunnel written in golang&lt;/div&gt;
+&lt;div&gt;Develop desktop apps with native UI or web frontend in Go&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:gogs:gogs:1798675200</ns0:id>
-    <ns0:title>gogs/gogs</ns0:title>
-    <ns0:link href="https://github.com/gogs/gogs"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:id>urn:github:evcc-io:evcc:1798761600</ns0:id>
+    <ns0:title>evcc-io/evcc</ns0:title>
+    <ns0:link href="https://github.com/evcc-io/evcc"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/gogs/gogs"&gt;https://github.com/gogs/gogs&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/evcc-io/evcc"&gt;https://github.com/evcc-io/evcc&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;The painless way to host your own Git service&lt;/div&gt;
+&lt;div&gt;smart charging ☀️🚘&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:google-gemini:gemini-api-cli:1798675200</ns0:id>
+    <ns0:id>urn:github:google-gemini:gemini-api-cli:1798761600</ns0:id>
     <ns0:title>google-gemini/gemini-api-cli</ns0:title>
     <ns0:link href="https://github.com/google-gemini/gemini-api-cli"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/google-gemini/gemini-api-cli"&gt;https://github.com/google-gemini/gemini-api-cli&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
@@ -106,10 +130,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:google:osv-scanner:1798675200</ns0:id>
+    <ns0:id>urn:github:google:osv-scanner:1798761600</ns0:id>
     <ns0:title>google/osv-scanner</ns0:title>
     <ns0:link href="https://github.com/google/osv-scanner"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/google/osv-scanner"&gt;https://github.com/google/osv-scanner&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
@@ -118,10 +142,34 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:hatchet-dev:hatchet:1798675200</ns0:id>
+    <ns0:id>urn:github:googleapis:mcp-toolbox:1798761600</ns0:id>
+    <ns0:title>googleapis/mcp-toolbox</ns0:title>
+    <ns0:link href="https://github.com/googleapis/mcp-toolbox"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/googleapis/mcp-toolbox"&gt;https://github.com/googleapis/mcp-toolbox&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;MCP Toolbox for Databases is an open source MCP server for databases.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:grafana:grafana:1798761600</ns0:id>
+    <ns0:title>grafana/grafana</ns0:title>
+    <ns0:link href="https://github.com/grafana/grafana"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/grafana/grafana"&gt;https://github.com/grafana/grafana&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:hatchet-dev:hatchet:1798761600</ns0:id>
     <ns0:title>hatchet-dev/hatchet</ns0:title>
     <ns0:link href="https://github.com/hatchet-dev/hatchet"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/hatchet-dev/hatchet"&gt;https://github.com/hatchet-dev/hatchet&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
@@ -130,106 +178,34 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:henrygd:beszel:1798675200</ns0:id>
-    <ns0:title>henrygd/beszel</ns0:title>
-    <ns0:link href="https://github.com/henrygd/beszel"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:id>urn:github:prometheus:prometheus:1798761600</ns0:id>
+    <ns0:title>prometheus/prometheus</ns0:title>
+    <ns0:link href="https://github.com/prometheus/prometheus"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/henrygd/beszel"&gt;https://github.com/henrygd/beszel&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/prometheus/prometheus"&gt;https://github.com/prometheus/prometheus&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Lightweight server monitoring with historical data, docker stats, and alerts.&lt;/div&gt;
+&lt;div&gt;The Prometheus monitoring system and time series database.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:infiniflow:ragflow:1798675200</ns0:id>
-    <ns0:title>infiniflow/ragflow</ns0:title>
-    <ns0:link href="https://github.com/infiniflow/ragflow"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:id>urn:github:rcourtman:Pulse:1798761600</ns0:id>
+    <ns0:title>rcourtman/Pulse</ns0:title>
+    <ns0:link href="https://github.com/rcourtman/Pulse"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/infiniflow/ragflow"&gt;https://github.com/infiniflow/ragflow&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/rcourtman/Pulse"&gt;https://github.com/rcourtman/Pulse&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.&lt;/div&gt;
+&lt;div&gt;Real-time monitoring dashboard for Proxmox VE, PBS, Docker, Kubernetes, TrueNAS and vSphere. Self-hosted, with alerts for failed backups, full disks, unhealthy containers and offline nodes.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:jiwoochris:artex-global:1798675200</ns0:id>
-    <ns0:title>jiwoochris/artex-global</ns0:title>
-    <ns0:link href="https://github.com/jiwoochris/artex-global"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/jiwoochris/artex-global"&gt;https://github.com/jiwoochris/artex-global&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:kubernetes-sigs:gateway-api:1798675200</ns0:id>
-    <ns0:title>kubernetes-sigs/gateway-api</ns0:title>
-    <ns0:link href="https://github.com/kubernetes-sigs/gateway-api"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/kubernetes-sigs/gateway-api"&gt;https://github.com/kubernetes-sigs/gateway-api&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Repository for the next iteration of composite service (e.g. Ingress) and load balancing APIs.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:loft-sh:vcluster:1798675200</ns0:id>
-    <ns0:title>loft-sh/vcluster</ns0:title>
-    <ns0:link href="https://github.com/loft-sh/vcluster"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/loft-sh/vcluster"&gt;https://github.com/loft-sh/vcluster&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;vCluster creates tenant clusters: fully isolated environments delivered as managed Kubernetes, or as the foundation for Slurm, Ray, Run:ai and inference clusters. Each gets its own API server, CRDs and RBAC, and runs on an existing cluster or standalone on bare metal. CNCF Certified Kubernetes.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:meshery:meshery:1798675200</ns0:id>
-    <ns0:title>meshery/meshery</ns0:title>
-    <ns0:link href="https://github.com/meshery/meshery"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/meshery/meshery"&gt;https://github.com/meshery/meshery&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Meshery, the cloud native manager&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:multica-ai:multica:1798675200</ns0:id>
-    <ns0:title>multica-ai/multica</ns0:title>
-    <ns0:link href="https://github.com/multica-ai/multica"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/multica-ai/multica"&gt;https://github.com/multica-ai/multica&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:pingcap:tidb:1798675200</ns0:id>
-    <ns0:title>pingcap/tidb</ns0:title>
-    <ns0:link href="https://github.com/pingcap/tidb"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/pingcap/tidb"&gt;https://github.com/pingcap/tidb&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:runkids:skillshare:1798675200</ns0:id>
+    <ns0:id>urn:github:runkids:skillshare:1798761600</ns0:id>
     <ns0:title>runkids/skillshare</ns0:title>
     <ns0:link href="https://github.com/runkids/skillshare"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/runkids/skillshare"&gt;https://github.com/runkids/skillshare&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
@@ -238,10 +214,34 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:t8y2:motty:1798675200</ns0:id>
+    <ns0:id>urn:github:shadow1ng:fscan:1798761600</ns0:id>
+    <ns0:title>shadow1ng/fscan</ns0:title>
+    <ns0:link href="https://github.com/shadow1ng/fscan"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/shadow1ng/fscan"&gt;https://github.com/shadow1ng/fscan&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;一款内网综合扫描工具，方便一键自动化、全方位漏扫扫描。(An intranet comprehensive scanning tool, enabling one-click automated, all-round vulnerability scanning)&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:superplanehq:superplane:1798761600</ns0:id>
+    <ns0:title>superplanehq/superplane</ns0:title>
+    <ns0:link href="https://github.com/superplanehq/superplane"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/superplanehq/superplane"&gt;https://github.com/superplanehq/superplane&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Open source workflow engine for building your software factory.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:t8y2:motty:1798761600</ns0:id>
     <ns0:title>t8y2/motty</ns0:title>
     <ns0:link href="https://github.com/t8y2/motty"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/t8y2/motty"&gt;https://github.com/t8y2/motty&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; go&lt;/div&gt;

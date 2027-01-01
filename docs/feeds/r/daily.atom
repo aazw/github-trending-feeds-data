@@ -5,20 +5,56 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/r/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+  <ns0:updated>2027-01-01T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:mlr-org:mlr3:1798675200</ns0:id>
+    <ns0:id>urn:github:GreenleafLab:ArchR:1798761600</ns0:id>
+    <ns0:title>GreenleafLab/ArchR</ns0:title>
+    <ns0:link href="https://github.com/GreenleafLab/ArchR"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/GreenleafLab/ArchR"&gt;https://github.com/GreenleafLab/ArchR&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; r&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;ArchR : Analysis of Regulatory Chromatin in R (www.ArchRProject.com)&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:PecanProject:pecan:1798761600</ns0:id>
+    <ns0:title>PecanProject/pecan</ns0:title>
+    <ns0:link href="https://github.com/PecanProject/pecan"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/PecanProject/pecan"&gt;https://github.com/PecanProject/pecan&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; r&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;The Predictive Ecosystem Analyzer (PEcAn) is an integrated ecological bioinformatics toolbox.&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:mlr-org:mlr3:1798761600</ns0:id>
     <ns0:title>mlr-org/mlr3</ns0:title>
     <ns0:link href="https://github.com/mlr-org/mlr3"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mlr-org/mlr3"&gt;https://github.com/mlr-org/mlr3&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; r&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;mlr3: Machine Learning in R - next generation&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:r-lib:lintr:1798761600</ns0:id>
+    <ns0:title>r-lib/lintr</ns0:title>
+    <ns0:link href="https://github.com/r-lib/lintr"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/r-lib/lintr"&gt;https://github.com/r-lib/lintr&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; r&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Static Code Analysis for R&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

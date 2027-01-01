@@ -5,75 +5,51 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/python/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+  <ns0:updated>2027-01-01T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:0x0funky:agent-sprite-forge:1798675200</ns0:id>
+    <ns0:id>urn:github:0x0funky:agent-sprite-forge:1798761600</ns0:id>
     <ns0:title>0x0funky/agent-sprite-forge</ns0:title>
     <ns0:link href="https://github.com/0x0funky/agent-sprite-forge"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/0x0funky/agent-sprite-forge"&gt;https://github.com/0x0funky/agent-sprite-forge&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.&lt;/div&gt;
+&lt;div&gt;Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:Akkudoktor-EOS:EOS:1798675200</ns0:id>
-    <ns0:title>Akkudoktor-EOS/EOS</ns0:title>
-    <ns0:link href="https://github.com/Akkudoktor-EOS/EOS"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:id>urn:github:HarnessRouter:harnessrouter:1798761600</ns0:id>
+    <ns0:title>HarnessRouter/harnessrouter</ns0:title>
+    <ns0:link href="https://github.com/HarnessRouter/harnessrouter"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Akkudoktor-EOS/EOS"&gt;https://github.com/Akkudoktor-EOS/EOS&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/HarnessRouter/harnessrouter"&gt;https://github.com/HarnessRouter/harnessrouter&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;This repository features an Energy Optimization System (EOS) that optimizes energy distribution, usage for batteries, heat pumps&amp; household devices. It includes predictive models for electricity prices (planned), load forecasting&amp; dynamic optimization to maximize energy efficiency &amp; minimize costs. Founder Dr. Andreas Schmitz (YouTube @akkudoktor)&lt;/div&gt;
+&lt;div&gt;HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:BitterSecurity:Decepticon:1798675200</ns0:id>
-    <ns0:title>BitterSecurity/Decepticon</ns0:title>
-    <ns0:link href="https://github.com/BitterSecurity/Decepticon"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:id>urn:github:NVIDIA:SkillEvaluator:1798761600</ns0:id>
+    <ns0:title>NVIDIA/SkillEvaluator</ns0:title>
+    <ns0:link href="https://github.com/NVIDIA/SkillEvaluator"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/BitterSecurity/Decepticon"&gt;https://github.com/BitterSecurity/Decepticon&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/NVIDIA/SkillEvaluator"&gt;https://github.com/NVIDIA/SkillEvaluator&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;Autonomous Hacking Agent for Red Team&lt;/div&gt;
+&lt;div&gt;Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:MakazhanAlpamys:Soup:1798675200</ns0:id>
-    <ns0:title>MakazhanAlpamys/Soup</ns0:title>
-    <ns0:link href="https://github.com/MakazhanAlpamys/Soup"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/MakazhanAlpamys/Soup"&gt;https://github.com/MakazhanAlpamys/Soup&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:NousResearch:hermes-agent:1798675200</ns0:id>
-    <ns0:title>NousResearch/hermes-agent</ns0:title>
-    <ns0:link href="https://github.com/NousResearch/hermes-agent"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/NousResearch/hermes-agent"&gt;https://github.com/NousResearch/hermes-agent&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;The agent that grows with you&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:OpenBMB:MiniCPM-o:1798675200</ns0:id>
+    <ns0:id>urn:github:OpenBMB:MiniCPM-o:1798761600</ns0:id>
     <ns0:title>OpenBMB/MiniCPM-o</ns0:title>
     <ns0:link href="https://github.com/OpenBMB/MiniCPM-o"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/OpenBMB/MiniCPM-o"&gt;https://github.com/OpenBMB/MiniCPM-o&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
@@ -82,10 +58,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:OpenBMB:VoxCPM:1798675200</ns0:id>
+    <ns0:id>urn:github:OpenBMB:VoxCPM:1798761600</ns0:id>
     <ns0:title>OpenBMB/VoxCPM</ns0:title>
     <ns0:link href="https://github.com/OpenBMB/VoxCPM"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/OpenBMB/VoxCPM"&gt;https://github.com/OpenBMB/VoxCPM&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
@@ -94,10 +70,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:ZhuLinsen:daily_stock_analysis:1798675200</ns0:id>
+    <ns0:id>urn:github:ZhuLinsen:daily_stock_analysis:1798761600</ns0:id>
     <ns0:title>ZhuLinsen/daily_stock_analysis</ns0:title>
     <ns0:link href="https://github.com/ZhuLinsen/daily_stock_analysis"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ZhuLinsen/daily_stock_analysis"&gt;https://github.com/ZhuLinsen/daily_stock_analysis&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
@@ -106,22 +82,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:bytedance:deer-flow:1798675200</ns0:id>
-    <ns0:title>bytedance/deer-flow</ns0:title>
-    <ns0:link href="https://github.com/bytedance/deer-flow"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:id>urn:github:awarexone:Agentic-Bug-Hunter:1798761600</ns0:id>
+    <ns0:title>awarexone/Agentic-Bug-Hunter</ns0:title>
+    <ns0:link href="https://github.com/awarexone/Agentic-Bug-Hunter"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/bytedance/deer-flow"&gt;https://github.com/bytedance/deer-flow&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/awarexone/Agentic-Bug-Hunter"&gt;https://github.com/awarexone/Agentic-Bug-Hunter&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.&lt;/div&gt;
+&lt;div&gt;AI-powered bug bounty hunting toolkit that works with or without subscription.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:headroomlabs-ai:headroom:1798675200</ns0:id>
+    <ns0:id>urn:github:headroomlabs-ai:headroom:1798761600</ns0:id>
     <ns0:title>headroomlabs-ai/headroom</ns0:title>
     <ns0:link href="https://github.com/headroomlabs-ai/headroom"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/headroomlabs-ai/headroom"&gt;https://github.com/headroomlabs-ai/headroom&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
@@ -130,10 +106,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:huggingface:speech-to-speech:1798675200</ns0:id>
+    <ns0:id>urn:github:huggingface:speech-to-speech:1798761600</ns0:id>
     <ns0:title>huggingface/speech-to-speech</ns0:title>
     <ns0:link href="https://github.com/huggingface/speech-to-speech"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/huggingface/speech-to-speech"&gt;https://github.com/huggingface/speech-to-speech&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
@@ -142,22 +118,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:mvanhorn:last30days-skill:1798675200</ns0:id>
-    <ns0:title>mvanhorn/last30days-skill</ns0:title>
-    <ns0:link href="https://github.com/mvanhorn/last30days-skill"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
-    <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/mvanhorn/last30days-skill"&gt;https://github.com/mvanhorn/last30days-skill&lt;/a&gt;&lt;/div&gt;
-&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
-&lt;hr&gt;
-&lt;div&gt;The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.&lt;/div&gt;
-&lt;/div&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>urn:github:opendatalab:MinerU:1798675200</ns0:id>
+    <ns0:id>urn:github:opendatalab:MinerU:1798761600</ns0:id>
     <ns0:title>opendatalab/MinerU</ns0:title>
     <ns0:link href="https://github.com/opendatalab/MinerU"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/opendatalab/MinerU"&gt;https://github.com/opendatalab/MinerU&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
@@ -166,10 +130,10 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:soxoj:maigret:1798675200</ns0:id>
+    <ns0:id>urn:github:soxoj:maigret:1798761600</ns0:id>
     <ns0:title>soxoj/maigret</ns0:title>
     <ns0:link href="https://github.com/soxoj/maigret"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/soxoj/maigret"&gt;https://github.com/soxoj/maigret&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
@@ -178,22 +142,22 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:uernamezzj:WorkBuddy-Prompt-Patcher:1798675200</ns0:id>
-    <ns0:title>uernamezzj/WorkBuddy-Prompt-Patcher</ns0:title>
-    <ns0:link href="https://github.com/uernamezzj/WorkBuddy-Prompt-Patcher"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:id>urn:github:stanfordnlp:dspy:1798761600</ns0:id>
+    <ns0:title>stanfordnlp/dspy</ns0:title>
+    <ns0:link href="https://github.com/stanfordnlp/dspy"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
-&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/uernamezzj/WorkBuddy-Prompt-Patcher"&gt;https://github.com/uernamezzj/WorkBuddy-Prompt-Patcher&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/stanfordnlp/dspy"&gt;https://github.com/stanfordnlp/dspy&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
 &lt;hr&gt;
-&lt;div&gt;WorkBuddy desktop client system prompt backup/patching/customization tool&lt;/div&gt;
+&lt;div&gt;DSPy: The framework for programming—not prompting—language models&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:unslothai:unsloth:1798675200</ns0:id>
+    <ns0:id>urn:github:unslothai:unsloth:1798761600</ns0:id>
     <ns0:title>unslothai/unsloth</ns0:title>
     <ns0:link href="https://github.com/unslothai/unsloth"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/unslothai/unsloth"&gt;https://github.com/unslothai/unsloth&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
@@ -202,15 +166,27 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:yushui2022:Moltskin-Browser:1798675200</ns0:id>
+    <ns0:id>urn:github:yushui2022:Moltskin-Browser:1798761600</ns0:id>
     <ns0:title>yushui2022/Moltskin-Browser</ns0:title>
     <ns0:link href="https://github.com/yushui2022/Moltskin-Browser"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/yushui2022/Moltskin-Browser"&gt;https://github.com/yushui2022/Moltskin-Browser&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
 &lt;hr&gt;
 &lt;div&gt;Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:zhayujie:CowAgent:1798761600</ns0:id>
+    <ns0:title>zhayujie/CowAgent</ns0:title>
+    <ns0:link href="https://github.com/zhayujie/CowAgent"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/zhayujie/CowAgent"&gt;https://github.com/zhayujie/CowAgent&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; python&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Open-source personal AI assistant &amp; Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.&lt;/div&gt;
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

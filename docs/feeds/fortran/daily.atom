@@ -5,15 +5,27 @@
   <ns0:link href="https://aazw.github.io/github-trending-feeds/feeds/fortran/daily.atom" rel="self"/>
   <ns0:link href="https://aazw.github.io/github-trending-feeds/" rel="alternate"/>
   <ns0:icon>https://github.githubassets.com/favicons/favicon.svg</ns0:icon>
-  <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+  <ns0:updated>2027-01-01T00:00:00</ns0:updated>
   <ns0:author>
     <ns0:name>aazw</ns0:name>
   </ns0:author>
   <ns0:entry>
-    <ns0:id>urn:github:OpenFAST:openfast:1798675200</ns0:id>
+    <ns0:id>urn:github:ElmerCSC:elmerfem:1798761600</ns0:id>
+    <ns0:title>ElmerCSC/elmerfem</ns0:title>
+    <ns0:link href="https://github.com/ElmerCSC/elmerfem"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/ElmerCSC/elmerfem"&gt;https://github.com/ElmerCSC/elmerfem&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; fortran&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Official git repository of Elmer FEM software&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:OpenFAST:openfast:1798761600</ns0:id>
     <ns0:title>OpenFAST/openfast</ns0:title>
     <ns0:link href="https://github.com/OpenFAST/openfast"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/OpenFAST/openfast"&gt;https://github.com/OpenFAST/openfast&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; fortran&lt;/div&gt;
@@ -22,10 +34,34 @@
 &lt;/div&gt;</ns0:content>
   </ns0:entry>
   <ns0:entry>
-    <ns0:id>urn:github:fortran-lang:stdlib:1798675200</ns0:id>
+    <ns0:id>urn:github:Reference-LAPACK:lapack:1798761600</ns0:id>
+    <ns0:title>Reference-LAPACK/lapack</ns0:title>
+    <ns0:link href="https://github.com/Reference-LAPACK/lapack"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/Reference-LAPACK/lapack"&gt;https://github.com/Reference-LAPACK/lapack&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; fortran&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;LAPACK development repository&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:cp2k:cp2k:1798761600</ns0:id>
+    <ns0:title>cp2k/cp2k</ns0:title>
+    <ns0:link href="https://github.com/cp2k/cp2k"/>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
+    <ns0:content type="html">&lt;div&gt;
+&lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/cp2k/cp2k"&gt;https://github.com/cp2k/cp2k&lt;/a&gt;&lt;/div&gt;
+&lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; fortran&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;Quantum chemistry and solid state physics software package&lt;/div&gt;
+&lt;/div&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>urn:github:fortran-lang:stdlib:1798761600</ns0:id>
     <ns0:title>fortran-lang/stdlib</ns0:title>
     <ns0:link href="https://github.com/fortran-lang/stdlib"/>
-    <ns0:updated>2026-12-31T00:00:00</ns0:updated>
+    <ns0:updated>2027-01-01T00:00:00</ns0:updated>
     <ns0:content type="html">&lt;div&gt;
 &lt;div&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://github.com/fortran-lang/stdlib"&gt;https://github.com/fortran-lang/stdlib&lt;/a&gt;&lt;/div&gt;
 &lt;div&gt;&lt;strong&gt;Language:&lt;/strong&gt; fortran&lt;/div&gt;
